@@ -93,11 +93,6 @@ def heading(fig, title, sub=None, x=0.32):
         text_in(fig, x, 0.52, sub, fontsize=9, color=INK2)
 
 
-def footer(fig, s, x=0.32):
-    W, H = fig._wh
-    fig.text(x / W, 0.14 / H, s, fontsize=7.5, color=MUTED, va="bottom")
-
-
 def save(fig, name):
     os.makedirs(OUT, exist_ok=True)
     fig.savefig(os.path.join(OUT, f"{name}.svg"), metadata={"Date": None, "Creator": None})
@@ -182,8 +177,8 @@ def fig_banner(recs, today):
 
 # ---------------------------------------------------------------- 2 loop (definition)
 def fig_loop():
-    fig = fig_card(9, 3.25)
-    heading(fig, "One step of a robot-use agent", "A model M inside a harness H acts through an interface I and reads what the world W returns.")
+    fig = fig_card(9, 3.0)
+    heading(fig, "One step of a robot-use agent")
     ax = ax_in(fig, 0.3, 0.2, 8.4, 2.3)
     ax.set_xlim(0, 8.4)
     ax.set_ylim(0, 2.3)
@@ -261,8 +256,7 @@ def fig_timeline(recs, hand, today):
     FH = 5.3
     fig = fig_card(9, FH)
     n_total = len(papers)
-    heading(fig, "Robot-use agent papers over time",
-            f"{n_total} papers by first arXiv version, stacked by README section. Data to {last}.")
+    heading(fig, "Robot-use agent papers over time", f"{n_total} papers, stacked by section.")
     # legend, two rows
     lx, ly = 0.32, 0.86
     for i, (_, en, _) in enumerate(B.SVG_CATS):
@@ -273,7 +267,7 @@ def fig_timeline(recs, hand, today):
                                           transform=fig.transFigure, facecolor=P[i], edgecolor="none"))
         text_in(fig, x + 0.17, yy - 0.015, en, fontsize=8.3, color=INK2)
     # left panel: per year
-    axL = ax_in(fig, 0.62, 0.74, 1.55, FH - 2.37)
+    axL = ax_in(fig, 0.62, 0.52, 1.55, FH - 2.15)
     xL = np.arange(len(years))
     bottom = np.zeros(len(years))
     for c in range(nc):
@@ -293,7 +287,7 @@ def fig_timeline(recs, hand, today):
         axL.annotate(name, (j, yv + top * 0.02), (j, yv + top * 0.22), ha="center", fontsize=7.2, color=INK,
                      arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.7))
     # right panel: per month, smooth stacked area
-    axR = ax_in(fig, 2.62, 0.74, 6.1, FH - 2.37)
+    axR = ax_in(fig, 2.62, 0.52, 6.1, FH - 2.15)
     x = np.arange(len(months))
     xf = np.linspace(0, len(months) - 1, 600)
     # interpolate each stacked boundary (monotone cubic, so no curve rises above its own data points),
@@ -327,8 +321,6 @@ def fig_timeline(recs, hand, today):
         axR.annotate(f"{name}\n{d[:7]}", (j, yv + top * 0.01), (j, ty), ha="center", va="bottom", fontsize=7, color=INK,
                      linespacing=1.15, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.7))
         axR.plot([j], [yv], "o", ms=3.2, color=INK, zorder=5)
-    partial = f" {months[-1]} is partial ({int(tot[-1])} papers up to {last})." if last[8:10] < "28" else ""
-    footer(fig, "Pins: earliest hand-checked core system in each year (before 2025) or quarter." + partial)
     save(fig, "timeline")
 
 
@@ -368,15 +360,13 @@ def bez(ax, p0, p1, c, lw):
 
 def fig_taxonomy(recs):
     t, cnt = label_counts(recs)
-    src = Counter(r.get("tag_source") for r in t)
     rows = sum(len(a[3]) for a in AXES)
     rh, gh = 0.235, 0.2
     body = rows * rh + (len(AXES) - 1) * gh
-    H = body + 1.45
+    H = body + 1.25
     fig = fig_card(9, H)
-    heading(fig, "Five-axis taxonomy, with paper counts",
-            f"{len(t)} tagged papers: {src['hand']} hand-checked, {src['manual']} judged by hand from the abstract, {src['auto']} keyword-tagged.")
-    ax = ax_in(fig, 0, 0.42, 9, body + 0.2)
+    heading(fig, "Five-axis taxonomy, with paper counts", f"{len(t)} tagged papers.")
+    ax = ax_in(fig, 0, 0.22, 9, body + 0.2)
     ax.set_xlim(0, 9)
     ax.set_ylim(-0.1, body + 0.1)
     ax.axis("off")
@@ -406,28 +396,25 @@ def fig_taxonomy(recs):
             ax.add_patch(FancyBboxPatch((6.75, yy - 0.065), max(w, 0.02), 0.13, boxstyle="round,pad=0,rounding_size=0.03", facecolor=c, edgecolor="none"))
             ax.text(6.75 + max(w, 0.02) + 0.07, yy, str(v), fontsize=8, va="center", color=INK)
         y -= n * rh + gh
-    footer(fig, "One A3 and one A5 label per paper; a paper can carry several A1, A2 and A4 labels. Labels n/a and ? are not drawn.")
     save(fig, "taxonomy_map")
 
 
 # ---------------------------------------------------------------- 5 A3 x A5 heat map
 def fig_heatmap(recs):
     t = tagged_papers(recs)
-    src = Counter(r.get("tag_source") for r in t)
     rows = [a for a in B.A5_ORDER if any(B.a5k(r) == a for r in t)]
     cols = B.A3_ORDER
     Mx = np.array([[sum(1 for r in t if B.a5k(r) == a5 and B.a3k(r) == a3) for a3 in cols] for a5 in rows])
     rname = {"∅": "nothing", "Ctx": "context / store", "Har": "harness", "W": "weights", "Co": "co-evolution",
              "?": "not determinable", "n/a": "does not apply"}
     cname = {"S2": "agent only", "S2→S1": "agent calls\na skill", "S1→S2": "agent on\ndemand", "S2▷S1": "agent reviews\nthe policy", "n/a": "does not\napply"}
-    H = 1.15 + 0.5 * len(rows) + 2.3
+    H = 1.15 + 0.5 * len(rows) + 1.83
     fig = fig_card(9, H)
-    heading(fig, "Who moves the robot (A3) vs. what improves (A5)",
-            f"Paper counts over {len(t)} tagged papers ({src['hand']} hand-checked, {src['manual']} judged by hand, {src['auto']} keyword-tagged).")
+    heading(fig, "Who moves the robot (A3) vs. what improves (A5)", f"Paper counts over {len(t)} tagged papers.")
     cw, chh = 0.95, 0.5
     gw = cw * len(cols)
     gh_ = chh * len(rows)
-    left, bottom = 2.25, 0.62
+    left, bottom = 2.25, 0.35
     ax = ax_in(fig, left, bottom, gw, gh_)
     cmap = LinearSegmentedColormap.from_list("b", BLUE_RAMP)
     norm = PowerNorm(0.5, vmin=0, vmax=Mx.max())
@@ -474,7 +461,6 @@ def fig_heatmap(recs):
     fig.text((left + 0.16) / 9, ytop_lab / H, "A3 control hierarchy  (columns; bars = column totals)", va="center", fontsize=8.3, color=INK2)
     fig.patches.append(Rectangle(((left + gw + 0.12) / 9, (bottom + gh_ + 0.35) / H), 0.1 / 9, 0.1 / H, transform=fig.transFigure, facecolor=AXIS_COLOR["A5"]))
     fig.text((left + gw + 0.28) / 9, (bottom + gh_ + 0.4) / H, "A5 improvement\nlocus (rows,\nbars = totals)", va="center", fontsize=7.6, color=INK2, linespacing=1.15)
-    footer(fig, "Hand-checked, hand-judged and keyword tags are pooled; keyword tags are a first guess. Same counts as the table below it.")
     save(fig, "a3_a5_heatmap")
 
 
@@ -510,12 +496,13 @@ def fig_benchmarks(recs):
             if t != "benchmark":
                 cnt[t][p] += 1
     rh = 0.46
-    H = 1.6 + rh * len(rows) + 0.5
+    b0 = 0.3
+    H = 1.6 + rh * len(rows) + b0
     fig = fig_card(9, H)
     heading(fig, "Benchmarks by date and by what else they are tagged with",
-            f"{len(bs)} entries in the Benchmarks section. Circle area = number of benchmarks.")
+            f"{len(bs)} benchmarks. Circle area = number of benchmarks.")
     left, cw = 2.35, 0.66
-    ax = ax_in(fig, left, 0.5, cw * len(cols) + 1.0, rh * len(rows))
+    ax = ax_in(fig, left, b0, cw * len(cols) + 1.0, rh * len(rows))
     ax.set_xlim(0, len(cols) + 1.0 / cw)
     ax.set_ylim(0, len(rows))
     ax.axis("off")
@@ -538,13 +525,12 @@ def fig_benchmarks(recs):
         tot = sum(cnt[row].values())
         ax.text(len(cols) + 0.35, yy, str(tot), va="center", fontsize=8.5, color=INK, fontweight="semibold")
         lab = "All benchmarks" if row == "all" else "also " + TOPIC_NAME.get(row, row)
-        fig.text((left - 0.15) / 9, (0.5 + yy * rh) / H, lab, ha="right", va="center", fontsize=8.6,
+        fig.text((left - 0.15) / 9, (b0 + yy * rh) / H, lab, ha="right", va="center", fontsize=8.6,
                  color=INK if row == "all" else INK2, fontweight="semibold" if row == "all" else "normal")
     for j, c in enumerate(cols):
-        fig.text((left + (j + 0.5) * cw) / 9, (0.5 + rh * len(rows) + 0.2) / H, c.replace("2026 ", "2026\n") if c.startswith("2026") else c,
+        fig.text((left + (j + 0.5) * cw) / 9, (b0 + rh * len(rows) + 0.2) / H, c.replace("2026 ", "2026\n") if c.startswith("2026") else c,
                  ha="center", va="bottom", fontsize=8.2, color=INK2, linespacing=1.15)
-    fig.text((left + (len(cols) + 0.35) * cw) / 9, (0.5 + rh * len(rows) + 0.2) / H, "total", ha="left", va="bottom", fontsize=8.2, color=INK2)
-    footer(fig, "Rows use the topic tags in data/papers.json; one benchmark can appear in several rows. Dates are first arXiv versions.")
+    fig.text((left + (len(cols) + 0.35) * cw) / 9, (b0 + rh * len(rows) + 0.2) / H, "total", ha="left", va="bottom", fontsize=8.2, color=INK2)
     save(fig, "benchmarks")
 
 
@@ -558,14 +544,13 @@ def fig_leaderboard(lb):
     bench = next(b for b in lb["benchmarks"] if b["name"].startswith("RoboDojo (official"))
     es = bench["entries"]
     n = len(es)
-    H = 1.55 + 0.27 * n + 0.55
+    H = 1.55 + 0.27 * n + 0.38
     fig = fig_card(9, H)
-    heading(fig, "RoboDojo official leaderboard: agent entries",
-            f"{es[0]['subset']}. In the board's order. Accessed {lb.get('accessed')}; {bench.get('note', '').split(';')[0].lower()}.")
+    heading(fig, "RoboDojo official leaderboard: agent entries", f"{es[0]['subset']}.")
     levels = Counter(e.get("info_level", "n/d") for e in es)
     lvl_col = {"I0": P[0], "I1": P[2], "I2": P[1], "I3": P[7]}
     one = len(levels) == 1
-    ax = ax_in(fig, 2.75, 0.62, 5.4, 0.27 * n)
+    ax = ax_in(fig, 2.75, 0.45, 5.4, 0.27 * n)
     for i, e in enumerate(es):
         sc, sr = num_pair(e["score"])
         yy = n - 1 - i
@@ -594,11 +579,6 @@ def fig_leaderboard(lb):
     fig.lines.append(plt.Line2D([(lx + 2.15) / W], [1 - ly / H], marker="o", ms=6.5, markerfacecolor="#ffffff",
                                 markeredgecolor=P[6] if one else INK2, markeredgewidth=1.5, transform=fig.transFigure))
     text_in(fig, lx + 2.27, ly - 0.07, "avg. success rate (%)", fontsize=8.2, color=INK2)
-    if one:
-        lv = next(iter(levels))
-        text_in(fig, lx + 4.1, ly - 0.07, f"info level: {lv} for all {n}", fontsize=8.2, color=INK2)
-    footer(fig, f"Source: {es[0]['source_url']} ({es[0]['source_label']}). The board does not state information levels; "
-                "do not compare with paper-reported numbers.")
     save(fig, "leaderboard_robodojo")
 
 
@@ -617,20 +597,18 @@ def stars_num(r):
 def fig_repos(recs, k=15):
     tools = [r for r in recs if r["section"] == "tools" and r.get("github")]
     top = sorted(tools, key=stars_num, reverse=True)[:k]
-    fetched = max((r["github"][0].get("fetched") or "") for r in tools)
     kinds = [("project", "harness / framework", P[0]), ("tool", "tool / utility", P[1]), ("environment", "environment / sandbox", P[2])]
     kc = {a: c for a, _, c in kinds}
-    H = 1.45 + 0.27 * len(top) + 0.5
+    H = 1.05 + 0.27 * len(top) + 0.42
     fig = fig_card(9, H)
-    heading(fig, f"Most-starred open-source projects in the list (top {len(top)})",
-            f"GitHub stars as fetched on {fetched}, from the Harnesses & tools section ({len(tools)} repositories).")
+    heading(fig, f"Most-starred open-source projects in the list (top {len(top)})")
     lx = 0.32
     for _, lab, c in kinds:
-        fig.patches.append(FancyBboxPatch((lx / 9, 1 - 0.95 / H), 0.11 / 9, 0.11 / H, boxstyle="round,pad=0,rounding_size=0.004",
+        fig.patches.append(FancyBboxPatch((lx / 9, 1 - 0.73 / H), 0.11 / 9, 0.11 / H, boxstyle="round,pad=0,rounding_size=0.004",
                                           transform=fig.transFigure, facecolor=c, edgecolor="none"))
-        text_in(fig, lx + 0.17, 0.82, lab, fontsize=8.3, color=INK2)
+        text_in(fig, lx + 0.17, 0.60, lab, fontsize=8.3, color=INK2)
         lx += 0.17 + len(lab) * 0.068 + 0.35
-    ax = ax_in(fig, 2.75, 0.6, 5.6, 0.27 * len(top))
+    ax = ax_in(fig, 2.75, 0.42, 5.6, 0.27 * len(top))
     n = len(top)
     vals = [stars_num(r) for r in top]
     for i, r in enumerate(top):
@@ -650,7 +628,6 @@ def fig_repos(recs, k=15):
     ax.set_axisbelow(True)
     ax.spines["left"].set_visible(False)
     ax.spines["bottom"].set_color(BASE)
-    footer(fig, "Stars change daily; the README table has live badges. Source: data/papers.json (github.stars).")
     save(fig, "top_repos")
 
 
@@ -694,13 +671,13 @@ def fig_weights(recs):
     rows_max = max((len(v) + ncol - 1) // ncol for v in per.values())
     sq, gap = 0.2, 0.05
     used = sorted({g for v in per.values() for g in v})
-    H = 1.55 + rows_max * (sq + gap) + 0.95
+    base = 0.7
+    H = 1.55 + rows_max * (sq + gap) + base
     fig = fig_card(9, H)
     heading(fig, "Open checkpoints linked from the list, by year",
-            f"{len(ws)} unique Hugging Face links. One square = one checkpoint or collection, coloured by the section of the work that released it.")
+            f"{len(ws)} Hugging Face checkpoints. One square = one checkpoint or collection, coloured by section.")
     colw = ncol * (sq + gap) + 0.55
     x0 = (9 - colw * len(cols) + 0.55) / 2
-    base = 0.95
     for j, c in enumerate(cols):
         xs = x0 + j * colw
         for k, g in enumerate(per[c]):
@@ -726,7 +703,6 @@ def fig_weights(recs):
                                           transform=fig.transFigure, facecolor=groups[g][2], edgecolor="none"))
         text_in(fig, lx + 0.17, ly - 0.015, lab, fontsize=8.2, color=INK2)
         lx += w
-    footer(fig, "Year = first arXiv version of the releasing paper; n.d. = released with an undated project. Source: data/papers.json (links.weights).")
     save(fig, "open_weights")
 
 

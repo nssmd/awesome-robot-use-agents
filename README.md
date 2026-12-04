@@ -15,7 +15,6 @@ English · [中文](README_zh.md)
 
 
 <p align="center"><img src="assets/timeline.svg" alt="Papers per month by first arXiv version" width="900"></p>
-<p align="center"><sub>Papers per month from 2025 and per year before that, by first arXiv version and stacked by section. Pins mark the earliest hand-checked core system in each period.</sub></p>
 
 ## Definition
 
@@ -29,7 +28,6 @@ A robot-use agent (RUA) is a tuple (M, H, I, W): a foundation model M runs insid
 | **P4** | Improvement can live outside the weights | skills, code libraries, memory and the harness itself can improve with experience |
 
 <p align="center"><img src="assets/rua_loop.svg" alt="Diagram of one robot-use agent step: harness with model, interface, world, and the return path" width="900"></p>
-<p align="center"><sub>One step of a robot-use agent and where P1 to P4 apply.</sub></p>
 
 ## Taxonomy at a glance
 
@@ -42,16 +40,12 @@ A robot-use agent (RUA) is a tuple (M, H, I, W): a foundation model M runs insid
 | **A5 Improvement locus** | What changes with experience? | ∅ nothing · Ctx context or store · Har harness · W weights · Co model and harness co-evolve |
 
 <p align="center"><img src="assets/taxonomy_map.svg" alt="Five-axis taxonomy tree with the number of papers for each label" width="900"></p>
-<p align="center"><sub>Papers per label. A paper has one A3 and one A5 label and can have several A1, A2 and A4 labels.</sub></p>
 
-Tags: **bold** with ✔︎ = checked by hand (26 core systems). Plain = judged by hand from the full abstract where the keyword rules could not decide (292 records, `tag_source: manual` in the data). `code` = assigned from the abstract by the keyword rules in [`scripts/taxonomy_rules.py`](scripts/taxonomy_rules.py); treat these as a first guess and send corrections. `n/a` = the axis does not apply (surveys, benchmarks, datasets, simulators, hardware, end-to-end policies). `?` = the abstract does not say.
+Entries show their A1 · A3 · A5 labels; ✔︎ marks the 26 hand-checked core systems.
 
 <p align="center"><img src="assets/a3_a5_heatmap.svg" alt="Heat map of paper counts, A5 improvement locus by A3 control hierarchy" width="900"></p>
-<p align="center"><sub>A3 × A5 counts over all tagged papers. Hand-checked, hand-judged and keyword tags are pooled; the table below has the same numbers.</sub></p>
 
 <details><summary>Show the counts as a table</summary>
-
-Paper counts by improvement locus (rows) and control hierarchy (columns), over all tagged papers.
 
 | A5 \ A3 | S2 | S2→S1 | S1→S2 | S2▷S1 | n/a | Σ |
 |---|---:|---:|---:|---:|---:|---:|
@@ -65,9 +59,6 @@ Paper counts by improvement locus (rows) and control hierarchy (columns), over a
 </details>
 
 ## Core RUA systems
-
-Labels follow the taxonomy above; "Evaluated on" is as reported by each paper.
-
 
 ### Precursors: language-model planning and program synthesis
 
@@ -122,7 +113,7 @@ Labels follow the taxonomy above; "Evaluated on" is as reported by each paper.
 
 ## Papers by taxonomy
 
-Method papers that are not in one of the sections below, grouped first by what improves with experience (A5) and then by who moves the robot (A3). Papers whose improvement locus is the harness (Har), the weights (W) or both (Co) are listed in full under [Self-improvement & RSI](#self-improvement--rsi) and [Training](#training-open-rua-models). The two tables at the end count every paper by A3 and by A1 and link to the full lists in [TAXONOMY_INDEX.md](TAXONOMY_INDEX.md).
+Method papers not covered by the topical sections below, grouped by improvement locus (A5) and then control hierarchy (A3).
 
 ### By improvement locus (A5)
 
@@ -251,11 +242,11 @@ Method papers that are not in one of the sections below, grouped first by what i
 
 #### Har · the harness improves
 
-28 more papers with this locus are listed in full under [Self-improvement & RSI](#self-improvement--rsi).
+28 more in [Self-improvement & RSI](#self-improvement--rsi).
 
-5 more papers with this locus are listed in full under [Benchmarks](#benchmarks).
+5 more in [Benchmarks](#benchmarks).
 
-3 more papers with this locus are listed in full under [Articles & perspectives](#articles--perspectives).
+3 more in [Articles & perspectives](#articles--perspectives).
 
 #### W · the weights improve
 
@@ -263,23 +254,23 @@ Method papers that are not in one of the sections below, grouped first by what i
 
 - **RT-H: Action Hierarchies Using Language** <sub>2024-03-04</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2403.01823-b31b1b)](https://arxiv.org/abs/2403.01823) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://rt-hierarchy.github.io)<br>RT-H inserts language motions like "move arm forward" between task and action; this lets dissimilar tasks share data, and people can correct the policy in words and train it on those corrections. <sub>A1 n/a · A3 n/a · A5 W</sub>
 
-53 more papers with this locus are listed in full under [Training open RUA models](#training-open-rua-models).
+53 more in [Training open RUA models](#training-open-rua-models).
 
-46 more papers with this locus are listed in full under [Self-improvement & RSI](#self-improvement--rsi).
+46 more in [Self-improvement & RSI](#self-improvement--rsi).
 
-18 more papers with this locus are listed in full under [Benchmarks](#benchmarks).
+18 more in [Benchmarks](#benchmarks).
 
-2 more papers with this locus are listed in full under [Multi-robot & mobile](#multi-robot--mobile).
+2 more in [Multi-robot & mobile](#multi-robot--mobile).
 
-2 more papers with this locus are listed in full under [Articles & perspectives](#articles--perspectives).
+2 more in [Articles & perspectives](#articles--perspectives).
 
-2 more papers with this locus are listed in full under [Datasets](#datasets).
+2 more in [Datasets](#datasets).
 
 #### Co · model and harness co-evolve
 
-8 more papers with this locus are listed in full under [Self-improvement & RSI](#self-improvement--rsi).
+8 more in [Self-improvement & RSI](#self-improvement--rsi).
 
-1 more papers with this locus are listed in full under [Benchmarks](#benchmarks).
+1 more in [Benchmarks](#benchmarks).
 
 #### n/a · axis does not apply (survey, benchmark, dataset, simulator, hardware)
 
@@ -340,7 +331,7 @@ Earlier work that robot-use agents build on: LLM planning and program synthesis,
 
 ## Self-improvement & RSI
 
-Agents whose skills, memory, harness or weights change with experience, including recursive self-improvement (RSI) of the harness. Grouped by improvement locus.
+Agents whose skills, memory, harness or weights change with experience, including recursive self-improvement (RSI) of the harness.
 
 #### Co · model and harness co-evolve (8)
 
@@ -530,8 +521,6 @@ Agents whose skills, memory, harness or weights change with experience, includin
 
 ## Training open RUA models
 
-Supervised fine-tuning, reinforcement learning and distillation of models for robot use; many of them release weights.
-
 <details><summary><b>Show 63 entries</b></summary>
 
 - **ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation** <sub>2026-12-02</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2612.03729-b31b1b)](https://arxiv.org/abs/2612.03729) [![Code](https://img.shields.io/github/stars/Gamma-Robot/ActiveMoMa?label=Code&logo=github)](https://github.com/Gamma-Robot/ActiveMoMa) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://activemoma.github.io/) [![HF](https://img.shields.io/badge/HF-weights-ffbf00)](https://huggingface.co/GammaRobotics/ActiveMoMa) [![HF](https://img.shields.io/badge/HF-data-ff9d00)](https://huggingface.co/datasets/GammaRobotics/ActiveMoMa-Data)<br>ActiveMoMa supervises an 8B student agent's recovery with the executed outcomes of candidate retries from its own failure states, teaching it when to retry or replan; 72.4% on six unseen household tasks. <sub>A1 `T` · A3 `S2` · A5 `W`</sub>
@@ -602,8 +591,6 @@ Supervised fine-tuning, reinforcement learning and distillation of models for ro
 
 ## Safety & recovery
 
-Safety guardrails, attacks and red-teaming, verification, failure detection and recovery.
-
 <details><summary><b>Show 44 entries</b></summary>
 
 - **Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation** <sub>2026-11-24</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2611.32533-b31b1b)](https://arxiv.org/abs/2611.32533)<br>The agent calls a learned manipulation policy only when needed and decides when to reason, when to recover and when to hand fine-grained execution to the policy. <sub>A1 **S** · A3 **S1→S2** · A5 **∅** ✔︎</sub>
@@ -654,8 +641,6 @@ Safety guardrails, attacks and red-teaming, verification, failure detection and 
 </details>
 
 ## Multi-robot & mobile
-
-Multi-robot coordination, and robot-use agents on mobile, legged, humanoid and aerial platforms.
 
 #### Multi-robot coordination (14)
 
@@ -731,10 +716,7 @@ Multi-robot coordination, and robot-use agents on mobile, legged, humanoid and a
 
 ## Benchmarks
 
-Benchmarks, arenas and evaluation suites. *What it stresses* says what each one mainly tests.
-
 <p align="center"><img src="assets/benchmarks.svg" alt="Bubble grid of benchmarks by period and co-occurring topic tag" width="900"></p>
-<p align="center"><sub>Benchmarks per period. The lower rows count benchmarks that also carry another topic tag.</sub></p>
 
 
 <details open><summary><b>Show 135 entries</b></summary>
@@ -881,16 +863,11 @@ Benchmarks, arenas and evaluation suites. *What it stresses* says what each one 
 
 ## Leaderboard snapshot
 
-Numbers are quoted from the cited paper abstract or the official leaderboard page (accessed 2026-12-03) and are not recomputed. Rows with different information levels (I0–I3) or task subsets are not comparable; do not rank across them. `n/d` means the level cannot be determined from the source.
-
 <p align="center"><img src="assets/leaderboard_robodojo.svg" alt="Dot chart of RoboDojo official leaderboard agent entries, average score and success rate" width="900"></p>
-<p align="center"><sub>Agent entries on the official RoboDojo board, simulation track (accessed 2026-12-03). The board does not state information levels.</sub></p>
 
 #### RoboDojo (official leaderboard, simulation track, agent entries)
 
-<sub>Board data updated 2026-12-02; all agent-type entries, in the board's score order. The board does not state the information level of each entry.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | HexaShell (HexaFuture) | 89.8 / 87.52 | avg. score / avg. success rate (%) | RoboDojo-Sim, all six dimensions | n/d | [official leaderboard](https://robodojo-benchmark.com/leaderboard) |
 | Mibot-RUA (Xiaomi Robotics) | 83.94 / 79.33 | avg. score / avg. success rate (%) | RoboDojo-Sim, all six dimensions | n/d | [official leaderboard](https://robodojo-benchmark.com/leaderboard) |
@@ -909,9 +886,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 #### RoboDojo (paper-reported)
 
-<sub>Self-reported in abstracts; subsets, seeds and episode counts differ between rows.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | Auriga (GPT-6 Astra) | 57.7% (64.0 score) | success rate (score) | RoboDojo leaderboard evaluation | n/d | [arXiv:2611.01112](https://arxiv.org/abs/2611.01112) |
 | JustRUA lean harness (GPT-6 Astra) | 29.7 → 50.3 | RoboDojo score | RoboDojo simulation benchmark | ≤I1 (no learned policy, no task-specific tuning) | [arXiv:2611.16009](https://arxiv.org/abs/2611.16009) |
@@ -925,9 +900,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 #### LIBERO-PRO (paper-reported)
 
-<sub>Self-reported in abstracts; task subsets (80 tasks, perturbation types, Long) differ between rows.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | OpenRUA (Claude Code, Claude Opus 5) | 87.0% | success rate (%) | LIBERO-PRO | I0 (native interface, no bespoke primitives or task-specific training) | [arXiv:2610.02459](https://arxiv.org/abs/2610.02459) |
 | HexaShell (GPT-6 Astra) | 78.3% | success rate (%) | LIBERO-PRO | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
@@ -943,9 +916,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 #### RoboTwin 2.0 (official leaderboard, policy reference rows)
 
-<sub>Board updated 2026-12-02; top 3 eligible entries under the board's default ranking ((easy+hard)/2, used only for ordering). These are VLA/WAM policies, shown as an S1 reference for the agent numbers below.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | Noe-0-Preview (Noematrix, policy) | 94.3 / 87.44 | success rate (%): clean2clean / clean2random | 50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain | I2 (trained on in-domain demos) | [official leaderboard](https://robotwin-platform.github.io/leaderboard) |
 | HumanWAM-Goal (Open-HumanWAM Team (DAGroup, PKU), policy) | 92.66 / 86.5 | success rate (%): clean2clean / clean2random | 50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain | I2 (trained on in-domain demos) | [official leaderboard](https://robotwin-platform.github.io/leaderboard) |
@@ -953,9 +924,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 #### RoboTwin 2.0 (paper-reported)
 
-<sub>Self-reported in abstracts; clean vs. randomized settings and task counts differ.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | HexaShell (GPT-6 Astra) | 82.2% | success rate (%) | RoboTwin 2.0 | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
 | Boundary-Aware Policy Learning | 98.4% | success rate (%) | randomized RoboTwin 2.0 scenes | n/d | [arXiv:2611.32238](https://arxiv.org/abs/2611.32238) |
@@ -966,9 +935,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 #### RoboCasa365 (paper-reported)
 
-<sub>Self-reported in abstracts; splits (overall, Composite-Unseen, scene samples) differ.</sub>
-
-| System | Score | Metric | Task subset | Info level | Source |
+| System | Score | Metric | Task subset | [Info level](#how-to-report-results) | Source |
 |---|---:|---|---|:---:|---|
 | HexaShell (GPT-6 Astra) | 59.3% | success rate (%) | RoboCasa365 | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
 | Auriga (frozen harness) | 73.2% | success rate (%) | RoboCasa365 | n/d | [arXiv:2611.01112](https://arxiv.org/abs/2611.01112) |
@@ -980,10 +947,7 @@ Numbers are quoted from the cited paper abstract or the official leaderboard pag
 
 ## Open models & weights
 
-Open checkpoints released with robot-use agent papers and projects. Each Hugging Face link was checked to resolve.
-
 <p align="center"><img src="assets/open_weights.svg" alt="Unit chart of open checkpoints by year, coloured by section" width="900"></p>
-<p align="center"><sub>Hugging Face checkpoints linked from the list, by year of the work that released them.</sub></p>
 
 | Weights | Released with | Links |
 |---|---|---|
@@ -1028,10 +992,7 @@ Open checkpoints released with robot-use agent papers and projects. Each Hugging
 
 ## Open-source harnesses & tools
 
-Harnesses, runtimes, MCP servers, simulators and utilities. ★ is the star count from the GitHub API or shields.io on 2026-12-04; the badges are live.
-
 <p align="center"><img src="assets/top_repos.svg" alt="Bar chart of the most-starred repositories in the list" width="900"></p>
-<p align="center"><sub>The 15 repositories in Harnesses &amp; tools with the most GitHub stars on 2026-12-03.</sub></p>
 
 #### harness / framework (29)
 
@@ -1139,8 +1100,6 @@ Harnesses, runtimes, MCP servers, simulators and utilities. ★ is the star coun
 
 ## Datasets
 
-Datasets of robot-use trajectories, tool calls and demonstrations, and dataset papers.
-
 | Dataset | Date | What it contains | Links |
 |---|---|---|---|
 | **[DemoFoundry](https://arxiv.org/abs/2611.34671)** | 2026-11-25 | DemoFoundry has coding agents reconstruct task geometry and write control programs run in a physics simulator; a video renderer then turns the proxy videos into photorealistic demonstrations with aligned actions. | [![arXiv](https://img.shields.io/badge/arXiv-2611.34671-b31b1b)](https://arxiv.org/abs/2611.34671) [![Code](https://img.shields.io/github/stars/RobbinW/DemoFoundry?label=Code&logo=github)](https://github.com/RobbinW/DemoFoundry) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://robbinw.github.io/DemoFoundry-Web) [![HF](https://img.shields.io/badge/HF-weights-ffbf00)](https://huggingface.co/RobbinWang123/demofoundry-h3) [![HF](https://img.shields.io/badge/HF-data-ff9d00)](https://huggingface.co/datasets/RobbinWang123/DemoFoundry) |
@@ -1153,8 +1112,6 @@ Datasets of robot-use trajectories, tool calls and demonstrations, and dataset p
 | **[Guava-Agent-4B training data](https://arxiv.org/abs/2606.18363)** | 2026-06-16 | Training data for Guava-Agent-4B: 1,934 simulated manipulation trajectories logging observations, tool calls and execution feedback, 743 of them recoveries from injected errors. | [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://guava-harness.github.io/) |
 
 ## Articles & perspectives
-
-Blog posts, perspective papers, evaluation reports and talks.
 
 #### Blogs, reports & talks (14)
 
@@ -1205,8 +1162,6 @@ Blog posts, perspective papers, evaluation reports and talks.
 </details>
 
 ## Social demos
-
-Demonstrations of general-purpose agents driving robots, mostly posted on X. They are reported by their authors and not peer-reviewed.
 
 <details><summary><b>Show 61 entries</b></summary>
 
@@ -1278,8 +1233,6 @@ Demonstrations of general-purpose agents driving robots, mostly posted on X. The
 
 ## Related surveys
 
-Surveys and reviews of agentic, embodied and robot-use systems.
-
 <details><summary><b>Show 20 entries</b></summary>
 
 - **Towards Agentic Embodied Intelligence** <sub>2026-11-30</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2611.40518-b31b1b)](https://arxiv.org/abs/2611.40518) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://agenticei.github.io/AEI-Survey-page/)<br>Survey arguing that end-to-end sensorimotor policies drift over long horizons and cannot recover from errors in place; it reviews agentic embodied systems across six areas, from models and infrastructure to evaluation. <sub>A1 n/a · A3 n/a · A5 n/a</sub>
@@ -1307,7 +1260,7 @@ Surveys and reviews of agentic, embodied and robot-use systems.
 
 ## How to report results
 
-Published RUA numbers are often not comparable because systems get different amounts of task information. We suggest giving the information level and the metric with every number:
+Give the information level and the metric with every number:
 
 | Level | The agent receives |
 |---|---|
@@ -1318,7 +1271,7 @@ Published RUA numbers are often not comparable because systems get different amo
 
 Metrics: pass@1, unbiased pass@k, pass^k (all k trials succeed), cumulative coverage CC_R over R revision rounds, the paraphrase gap, cost per success and wall-clock latency. Give the task subset and the number of episodes, and do not rank numbers from different levels together.
 
-Reporting card, to copy into a paper or PR:
+Reporting card:
 
 ```text
 System:            <name>            Model(s): <decision model / skill policy>
@@ -1331,23 +1284,14 @@ Cost & latency:    <$ or tokens per success>, <wall-clock per episode>
 
 ## Contributing
 
-1. Add or fix a record in [`data/papers.json`](data/papers.json) (or add the arXiv id to `data/review_queue.json` and run `python3 scripts/update.py --accept <id>`).
-2. Write a one-line summary in your own words and, if you can, A1–A5 labels.
-3. Run `python3 scripts/build_readme.py` (and `scripts/make_figures.py` if the counts changed) and open a PR with the regenerated files.
-4. Only add public work that can be checked. Leaderboard numbers must come from a paper or an official leaderboard, with a link, metric, subset and, if known, information level.
-
-Maintainers refresh metadata with `scripts/fetch_arxiv.py`, `scripts/fetch_github.py` and `scripts/check_links.py` (rate-limited and cached), then run `scripts/build_data.py`, `scripts/build_readme.py` and `scripts/make_figures.py` (needs matplotlib and scipy). `scripts/update.py` searches arXiv for new candidates with queries such as "robot-use agent", "coding agent robot", "harness robot manipulation" and "embodied agent tool use", and puts them in a review queue.
+Add or fix a record in [`data/papers.json`](data/papers.json), run `python3 scripts/build_readme.py` and open a PR.
 
 ## Acknowledgements
 
-This list started from two community lists. We reuse their facts (titles, links, dates) and write our own summaries and tags. Thanks to their maintainers and contributors:
-
-- [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent): articles, papers, open-source projects, social demos, datasets and benchmarks. Licensed under the MIT License (Copyright (c) the Awesome-Robot-Use-Agent contributors); the MIT notice applies to any material reused from it.
-- [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent): papers on general-purpose RUAs, dual-system architectures, self-evolving agents, runtimes and multi-robot coordination (no license stated; only bibliographic facts and links are reused).
-- The term *robot-use agent* follows Phillip Isola's essay [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html).
+Built on [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) (MIT License, Copyright (c) the Awesome-Robot-Use-Agent contributors) and [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent). The term *robot-use agent* follows Phillip Isola's essay [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html).
 
 Related awesome lists: [Awesome AI 3D Modeling & Robotics](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) · [Awesome Robot Use Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) · [Awesome-Real2Sim](https://github.com/Real2SimHub/Awesome-Real2Sim) · [Awesome Frontier Models as Robot Policies](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · [Agentic Robotics (Datawhale)](https://datawhalechina.github.io/agentic-robotics/)
 
 ## License
 
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) for our own text and data; material reused from kairunwen/Awesome-Robot-Use-Agent remains under its MIT License.
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); material from kairunwen/Awesome-Robot-Use-Agent stays under MIT.

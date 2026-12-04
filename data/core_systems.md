@@ -1,6 +1,3 @@
-Labels follow the taxonomy above; "Evaluated on" is as reported by each paper.
-
-
 ### Precursors: language-model planning and program synthesis
 
 | System | Year | Decision model | A1 | A2 | A3 | A4 | A5 | Evaluated on |

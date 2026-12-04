@@ -17,7 +17,6 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 
 
 <p align="center"><img src="assets/timeline.svg" alt="按 arXiv 首版日期统计的每月论文数" width="900"></p>
-<p align="center"><sub>2025 年起按月、此前按年统计的论文数（arXiv 首版日期），按章节堆叠。标注点是每个时段里最早的人工核对核心系统。</sub></p>
 
 ## 定义
 
@@ -31,7 +30,6 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 | **P4** | 改进可以发生在权重之外 | 技能、代码库、记忆乃至 harness 本身都能随经验改进 |
 
 <p align="center"><img src="assets/rua_loop.svg" alt="机器人使用智能体的一步：含模型的 harness、接口、外部世界，以及返回路径" width="900"></p>
-<p align="center"><sub>机器人使用智能体的一步，以及 P1 到 P4 各自对应的位置。</sub></p>
 
 ## 分类法速览
 
@@ -44,16 +42,12 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 | **A5 改进位置** | 什么随经验改变？ | ∅ 无 · Ctx 上下文或存储 · Har harness · W 权重 · Co 模型与 harness 共同演化 |
 
 <p align="center"><img src="assets/taxonomy_map.svg" alt="五轴分类树，附每个标签的论文数" width="900"></p>
-<p align="center"><sub>每个标签的论文数。每篇论文只有一个 A3 和一个 A5 标签，A1、A2、A4 可以有多个。</sub></p>
 
-标签说明：**粗体**加 ✔︎ 表示人工核对（26 个核心系统）；普通文本表示关键词规则判断不了、读完整摘要后人工判定（292 条，数据中为 `tag_source: manual`）；`代码体`表示由 [`scripts/taxonomy_rules.py`](scripts/taxonomy_rules.py) 根据摘要自动给出，只作初步参考，欢迎指正。`n/a` 表示该轴不适用（综述、基准、数据集、仿真器、硬件、端到端策略）；`?` 表示摘要里没有相关信息。
+条目后列出 A1 · A3 · A5 标签；✔︎ 表示 26 个人工核对的核心系统。
 
 <p align="center"><img src="assets/a3_a5_heatmap.svg" alt="热力图：A5 改进位置 × A3 控制层级的论文数" width="900"></p>
-<p align="center"><sub>全部已标注论文的 A3 × A5 计数，人工核对、人工判定和关键词标签合并统计；下方表格是同一组数字。</sub></p>
 
 <details><summary>以表格查看</summary>
-
-全部已标注论文按改进位置（行）和控制层级（列）计数。
 
 | A5 \ A3 | S2 | S2→S1 | S1→S2 | S2▷S1 | n/a | Σ |
 |---|---:|---:|---:|---:|---:|---:|
@@ -67,9 +61,6 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 </details>
 
 ## 核心 RUA 系统
-
-标签遵循上方分类法（以下表格为人工核对的标注）；“Evaluated on” 为各论文自述的评测设置。
-
 
 ### 先导工作：语言模型规划与程序合成
 
@@ -124,7 +115,7 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 
 ## 按分类法组织的论文
 
-不属于下面各专题的方法论文。先按随经验改进的部分（A5）分组，再按由谁驱动机器人（A3）分组。改进位置是 harness（Har）、权重（W）或两者（Co）的论文，完整条目在[自我改进与 RSI](#自我改进与-rsi)和[训练](#训练开放-rua-模型)两节。最后两张表按 A3 和 A1 统计全部论文，完整列表见 [TAXONOMY_INDEX_zh.md](TAXONOMY_INDEX_zh.md)。
+不属于下面各专题的方法论文，先按改进位置（A5）、再按控制层级（A3）分组。
 
 ### 按改进位置（A5）
 
@@ -253,11 +244,11 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 
 #### Har · harness 改进
 
-另有 28 篇这一类的论文，完整条目在[自我改进与 RSI](#自我改进与-rsi)。
+另有 28 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
-另有 5 篇这一类的论文，完整条目在[基准](#基准)。
+另有 5 篇见[基准](#基准)。
 
-另有 3 篇这一类的论文，完整条目在[文章与观点](#文章与观点)。
+另有 3 篇见[文章与观点](#文章与观点)。
 
 #### W · 模型权重改进
 
@@ -265,23 +256,23 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 
 - **RT-H: Action Hierarchies Using Language** <sub>2024-03-04</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2403.01823-b31b1b)](https://arxiv.org/abs/2403.01823) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://rt-hierarchy.github.io)<br>RT-H inserts language motions like "move arm forward" between task and action; this lets dissimilar tasks share data, and people can correct the policy in words and train it on those corrections. <sub>A1 n/a · A3 n/a · A5 W</sub>
 
-另有 53 篇这一类的论文，完整条目在[训练开放 RUA 模型](#训练开放-rua-模型)。
+另有 53 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
 
-另有 46 篇这一类的论文，完整条目在[自我改进与 RSI](#自我改进与-rsi)。
+另有 46 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
-另有 18 篇这一类的论文，完整条目在[基准](#基准)。
+另有 18 篇见[基准](#基准)。
 
-另有 2 篇这一类的论文，完整条目在[多机器人与移动平台](#多机器人与移动平台)。
+另有 2 篇见[多机器人与移动平台](#多机器人与移动平台)。
 
-另有 2 篇这一类的论文，完整条目在[文章与观点](#文章与观点)。
+另有 2 篇见[文章与观点](#文章与观点)。
 
-另有 2 篇这一类的论文，完整条目在[数据集](#数据集)。
+另有 2 篇见[数据集](#数据集)。
 
 #### Co · 模型与 harness 共同演化
 
-另有 8 篇这一类的论文，完整条目在[自我改进与 RSI](#自我改进与-rsi)。
+另有 8 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
-另有 1 篇这一类的论文，完整条目在[基准](#基准)。
+另有 1 篇见[基准](#基准)。
 
 #### n/a · 不适用（综述、基准、数据集、仿真器、硬件）
 
@@ -342,7 +333,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 自我改进与 RSI
 
-技能、记忆、harness 或权重会随经验变化的智能体，包括对 harness 的递归自我改进（RSI）。按改进位置分组。
+技能、记忆、harness 或权重会随经验变化的智能体，包括对 harness 的递归自我改进（RSI）。
 
 #### Co · 模型与 harness 共同演化 (8)
 
@@ -532,8 +523,6 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 训练开放 RUA 模型
 
-用监督微调、强化学习和蒸馏训练面向机器人使用的模型，其中不少公开了权重。
-
 <details><summary><b>展开 63 条</b></summary>
 
 - **ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation** <sub>2026-12-02</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2612.03729-b31b1b)](https://arxiv.org/abs/2612.03729) [![Code](https://img.shields.io/github/stars/Gamma-Robot/ActiveMoMa?label=Code&logo=github)](https://github.com/Gamma-Robot/ActiveMoMa) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://activemoma.github.io/) [![HF](https://img.shields.io/badge/HF-weights-ffbf00)](https://huggingface.co/GammaRobotics/ActiveMoMa) [![HF](https://img.shields.io/badge/HF-data-ff9d00)](https://huggingface.co/datasets/GammaRobotics/ActiveMoMa-Data)<br>ActiveMoMa supervises an 8B student agent's recovery with the executed outcomes of candidate retries from its own failure states, teaching it when to retry or replan; 72.4% on six unseen household tasks. <sub>A1 `T` · A3 `S2` · A5 `W`</sub>
@@ -604,8 +593,6 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 安全与恢复
 
-安全护栏、攻击与红队测试、验证、失败检测与恢复。
-
 <details><summary><b>展开 44 条</b></summary>
 
 - **Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation** <sub>2026-11-24</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2611.32533-b31b1b)](https://arxiv.org/abs/2611.32533)<br>The agent calls a learned manipulation policy only when needed and decides when to reason, when to recover and when to hand fine-grained execution to the policy. <sub>A1 **S** · A3 **S1→S2** · A5 **∅** ✔︎</sub>
@@ -656,8 +643,6 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 </details>
 
 ## 多机器人与移动平台
-
-多机器人协作，以及移动、足式、人形和空中平台上的机器人使用智能体。
 
 #### 多机器人协作 (14)
 
@@ -733,10 +718,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 基准
 
-基准、竞技场和评测套件。“考察重点”一列说明每个基准主要测什么。
-
 <p align="center"><img src="assets/benchmarks.svg" alt="气泡图：各时段的基准数量，以及同时带有其他主题标签的基准" width="900"></p>
-<p align="center"><sub>各时段的基准数量。下面几行统计同时带有其他主题标签的基准。</sub></p>
 
 
 <details open><summary><b>展开 135 条</b></summary>
@@ -883,16 +865,11 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 排行榜快照
 
-数字直接引自所列论文的摘要或官方榜单页面（访问于 2026-12-03），没有重新计算。信息等级（I0–I3）或任务子集不同的行不能相互比较，请不要跨行排名。`n/d` 表示从来源无法判断信息等级。
-
 <p align="center"><img src="assets/leaderboard_robodojo.svg" alt="点图：RoboDojo 官方榜单上智能体条目的平均分和成功率" width="900"></p>
-<p align="center"><sub>RoboDojo 官方榜单仿真赛道的智能体条目（访问于 2026-12-03）。榜单没有给出信息等级。</sub></p>
 
 #### RoboDojo (official leaderboard, simulation track, agent entries)
 
-<sub>Board data updated 2026-12-02; all agent-type entries, in the board's score order. The board does not state the information level of each entry.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | HexaShell (HexaFuture) | 89.8 / 87.52 | avg. score / avg. success rate (%) | RoboDojo-Sim, all six dimensions | n/d | [official leaderboard](https://robodojo-benchmark.com/leaderboard) |
 | Mibot-RUA (Xiaomi Robotics) | 83.94 / 79.33 | avg. score / avg. success rate (%) | RoboDojo-Sim, all six dimensions | n/d | [official leaderboard](https://robodojo-benchmark.com/leaderboard) |
@@ -911,9 +888,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 #### RoboDojo (paper-reported)
 
-<sub>Self-reported in abstracts; subsets, seeds and episode counts differ between rows.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | Auriga (GPT-6 Astra) | 57.7% (64.0 score) | success rate (score) | RoboDojo leaderboard evaluation | n/d | [arXiv:2611.01112](https://arxiv.org/abs/2611.01112) |
 | JustRUA lean harness (GPT-6 Astra) | 29.7 → 50.3 | RoboDojo score | RoboDojo simulation benchmark | ≤I1 (no learned policy, no task-specific tuning) | [arXiv:2611.16009](https://arxiv.org/abs/2611.16009) |
@@ -927,9 +902,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 #### LIBERO-PRO (paper-reported)
 
-<sub>Self-reported in abstracts; task subsets (80 tasks, perturbation types, Long) differ between rows.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | OpenRUA (Claude Code, Claude Opus 5) | 87.0% | success rate (%) | LIBERO-PRO | I0 (native interface, no bespoke primitives or task-specific training) | [arXiv:2610.02459](https://arxiv.org/abs/2610.02459) |
 | HexaShell (GPT-6 Astra) | 78.3% | success rate (%) | LIBERO-PRO | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
@@ -945,9 +918,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 #### RoboTwin 2.0 (official leaderboard, policy reference rows)
 
-<sub>Board updated 2026-12-02; top 3 eligible entries under the board's default ranking ((easy+hard)/2, used only for ordering). These are VLA/WAM policies, shown as an S1 reference for the agent numbers below.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | Noe-0-Preview (Noematrix, policy) | 94.3 / 87.44 | success rate (%): clean2clean / clean2random | 50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain | I2 (trained on in-domain demos) | [official leaderboard](https://robotwin-platform.github.io/leaderboard) |
 | HumanWAM-Goal (Open-HumanWAM Team (DAGroup, PKU), policy) | 92.66 / 86.5 | success rate (%): clean2clean / clean2random | 50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain | I2 (trained on in-domain demos) | [official leaderboard](https://robotwin-platform.github.io/leaderboard) |
@@ -955,9 +926,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 #### RoboTwin 2.0 (paper-reported)
 
-<sub>Self-reported in abstracts; clean vs. randomized settings and task counts differ.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | HexaShell (GPT-6 Astra) | 82.2% | success rate (%) | RoboTwin 2.0 | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
 | Boundary-Aware Policy Learning | 98.4% | success rate (%) | randomized RoboTwin 2.0 scenes | n/d | [arXiv:2611.32238](https://arxiv.org/abs/2611.32238) |
@@ -968,9 +937,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 #### RoboCasa365 (paper-reported)
 
-<sub>Self-reported in abstracts; splits (overall, Composite-Unseen, scene samples) differ.</sub>
-
-| 系统 | 分数 | 指标 | 任务子集 | 信息等级 | 来源 |
+| 系统 | 分数 | 指标 | 任务子集 | [信息等级](#如何报告结果) | 来源 |
 |---|---:|---|---|:---:|---|
 | HexaShell (GPT-6 Astra) | 59.3% | success rate (%) | RoboCasa365 | ≤I1 (no task-specific input) | [arXiv:2610.23479](https://arxiv.org/abs/2610.23479) |
 | Auriga (frozen harness) | 73.2% | success rate (%) | RoboCasa365 | n/d | [arXiv:2611.01112](https://arxiv.org/abs/2611.01112) |
@@ -982,10 +949,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 开放模型与权重
 
-随机器人使用智能体论文和项目发布的公开权重。每个 Hugging Face 链接都确认可以打开。
-
 <p align="center"><img src="assets/open_weights.svg" alt="单位图：按年份统计的公开权重，按所属章节着色" width="900"></p>
-<p align="center"><sub>列表中链接的 Hugging Face 权重，按发布它的工作的年份统计。</sub></p>
 
 | 权重 | 所属工作 | 链接 |
 |---|---|---|
@@ -1030,10 +994,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 开源 harness 与工具
 
-Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 从 GitHub API 或 shields.io 取得的数字；徽章实时更新。
-
 <p align="center"><img src="assets/top_repos.svg" alt="条形图：列表中 GitHub 星标最多的仓库" width="900"></p>
-<p align="center"><sub>开源工具一节中 GitHub 星标最多的 15 个仓库（2026-12-03 的数据）。</sub></p>
 
 #### harness / 框架 (29)
 
@@ -1141,8 +1102,6 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 
 ## 数据集
 
-机器人使用轨迹、工具调用和示范数据集，以及数据集论文。
-
 | 数据集 | 日期 | 内容 | 链接 |
 |---|---|---|---|
 | **[DemoFoundry](https://arxiv.org/abs/2611.34671)** | 2026-11-25 | DemoFoundry has coding agents reconstruct task geometry and write control programs run in a physics simulator; a video renderer then turns the proxy videos into photorealistic demonstrations with aligned actions. | [![arXiv](https://img.shields.io/badge/arXiv-2611.34671-b31b1b)](https://arxiv.org/abs/2611.34671) [![Code](https://img.shields.io/github/stars/RobbinW/DemoFoundry?label=Code&logo=github)](https://github.com/RobbinW/DemoFoundry) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://robbinw.github.io/DemoFoundry-Web) [![HF](https://img.shields.io/badge/HF-weights-ffbf00)](https://huggingface.co/RobbinWang123/demofoundry-h3) [![HF](https://img.shields.io/badge/HF-data-ff9d00)](https://huggingface.co/datasets/RobbinWang123/DemoFoundry) |
@@ -1155,8 +1114,6 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 | **[Guava-Agent-4B training data](https://arxiv.org/abs/2606.18363)** | 2026-06-16 | Training data for Guava-Agent-4B: 1,934 simulated manipulation trajectories logging observations, tool calls and execution feedback, 743 of them recoveries from injected errors. | [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://guava-harness.github.io/) |
 
 ## 文章与观点
-
-博客、观点论文、评测报告和讲座。
 
 #### 博客、报告与讲座 (14)
 
@@ -1207,8 +1164,6 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 </details>
 
 ## 社区演示
-
-通用智能体操作机器人的演示，大多发在 X 上，由作者自己发布，未经同行评审。
 
 <details><summary><b>展开 61 条</b></summary>
 
@@ -1280,8 +1235,6 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 
 ## 相关综述
 
-关于智能体、具身系统和机器人使用系统的综述。
-
 <details><summary><b>展开 20 条</b></summary>
 
 - **Towards Agentic Embodied Intelligence** <sub>2026-11-30</sub><br>[![arXiv](https://img.shields.io/badge/arXiv-2611.40518-b31b1b)](https://arxiv.org/abs/2611.40518) [![Project](https://img.shields.io/badge/Project-page-1f6feb)](https://agenticei.github.io/AEI-Survey-page/)<br>Survey arguing that end-to-end sensorimotor policies drift over long horizons and cannot recover from errors in place; it reviews agentic embodied systems across six areas, from models and infrastructure to evaluation. <sub>A1 n/a · A3 n/a · A5 n/a</sub>
@@ -1309,7 +1262,7 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 
 ## 如何报告结果
 
-已发表的 RUA 数字常常不能直接比较，因为各系统拿到的任务信息不一样。建议每个数字都注明信息等级和指标：
+每个数字都注明信息等级和指标：
 
 | 等级 | 智能体获得的信息 |
 |---|---|
@@ -1320,7 +1273,7 @@ Harness、运行时、MCP 服务器、仿真器和工具。★ 是 2026-12-04 �
 
 指标：pass@1、无偏 pass@k、pass^k（k 次全部成功）、R 轮修订后的累计覆盖率 CC_R、改写差距（paraphrase gap）、每次成功的成本和实际耗时。请写明任务子集和回合数，不同等级的数字不要放在一起排名。
 
-报告卡，可直接贴到论文或 PR 里：
+报告卡：
 
 ```text
 System:            <name>            Model(s): <decision model / skill policy>
@@ -1333,23 +1286,14 @@ Cost & latency:    <$ or tokens per success>, <wall-clock per episode>
 
 ## 参与贡献
 
-1. 在 [`data/papers.json`](data/papers.json) 中新增或修正条目（或把 arXiv id 加入 `data/review_queue.json` 后运行 `python3 scripts/update.py --accept <id>`）。
-2. 用自己的话写一句摘要，能给的话再加上 A1–A5 标签。
-3. 运行 `python3 scripts/build_readme.py`（数量有变化时再运行 `scripts/make_figures.py`），把重新生成的文件一起提交 PR。
-4. 只收录公开、可以核实的工作。排行榜数字必须出自论文或官方榜单，并附上链接、指标、子集，以及能确定时的信息等级。
-
-维护者先用 `scripts/fetch_arxiv.py`、`scripts/fetch_github.py`、`scripts/check_links.py`（限速并缓存）刷新元数据，再运行 `scripts/build_data.py`、`scripts/build_readme.py` 和 `scripts/make_figures.py`（需要 matplotlib 和 scipy）。`scripts/update.py` 用 “robot-use agent”“coding agent robot”“harness robot manipulation”“embodied agent tool use” 等查询在 arXiv 上找新论文，放进待审队列。
+在 [`data/papers.json`](data/papers.json) 中新增或修正条目，运行 `python3 scripts/build_readme.py` 后提交 PR。
 
 ## 致谢
 
-本列表起步于两个社区列表。我们复用其中的事实信息（标题、链接、日期），摘要和标签由我们自己撰写。感谢它们的维护者和贡献者：
-
-- [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent)：文章、论文、开源项目、社区演示、数据集和基准。采用 MIT 许可证（Copyright (c) the Awesome-Robot-Use-Agent contributors），复用其内容的部分适用该 MIT 声明。
-- [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent)：通用 RUA、双系统架构、自我演化智能体、运行时和多机器人协作方面的论文（未声明许可证，只复用书目信息和链接）。
-- *robot-use agent* 一词沿用 Phillip Isola 的文章 [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html)。
+本列表基于 [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent)（MIT 许可证，Copyright (c) the Awesome-Robot-Use-Agent contributors）和 [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent)。*robot-use agent* 一词沿用 Phillip Isola 的文章 [Robot-Use Agents](https://web.mit.edu/phillipi/www/writing/robot-use-agents.html)。
 
 相关 awesome 列表：[Awesome AI 3D Modeling & Robotics](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [Awesome Astra Embodied AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) · [Awesome Robot Use Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) · [Awesome-Real2Sim](https://github.com/Real2SimHub/Awesome-Real2Sim) · [Awesome Frontier Models as Robot Policies](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · [Agentic Robotics (Datawhale)](https://datawhalechina.github.io/agentic-robotics/)
 
 ## 许可证
 
-我们自己撰写的文字与数据采用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；复用自 kairunwen/Awesome-Robot-Use-Agent 的内容仍遵循其 MIT 许可证。
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)；来自 kairunwen/Awesome-Robot-Use-Agent 的内容仍为 MIT 许可证。

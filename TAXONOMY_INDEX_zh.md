@@ -1,6 +1,6 @@
 # 全部已标注论文的分类索引
 
-由 `scripts/build_readme.py` 根据 `data/papers.json` 生成。关键词标签来自 `scripts/taxonomy_rules.py`；人工核对的核心系统和读摘要后人工判定的标签都有标注。返回 [README](README_zh.md)。
+返回 [README](README_zh.md)。
 
 ## 按控制层级索引（A3）
 
