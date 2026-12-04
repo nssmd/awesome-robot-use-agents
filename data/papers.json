@@ -18311,7 +18311,7 @@
   "links": {
    "paper": "https://arxiv.org/abs/2610.12424",
    "project": [
-    "https://lab.noematrix.ai/blog/2-roborsi-research-preview/"
+    "https://lab.noematrix.ai/blog/2-roborsi/"
    ],
    "code": [
     "https://github.com/nssmd/RoboRSI"
@@ -18342,20 +18342,33 @@
   ],
   "tags": {
    "A1": [
-    "C"
+    "C",
+    "T"
    ],
-   "A2": [],
+   "A2": [
+    "I",
+    "P"
+   ],
    "A3": [
     "S2"
    ],
    "A4": [
-    "E"
+    "H",
+    "E",
+    "L"
    ],
    "A5": [
     "Ctx"
    ]
   },
-  "tag_source": "auto",
+  "tag_source": "hand",
+  "hand": {
+   "name": "RoboRSI",
+   "year": "2026",
+   "decision_model": "GPT-5.6-SOL",
+   "evaluated_on": "LIBERO, LIBERO-PRO, LIBERO-Plus, RoboTwin, real robot",
+   "group": "Self-improving and trained robot-use agents"
+  },
   "topics": [
    "mobile",
    "selfimprove"

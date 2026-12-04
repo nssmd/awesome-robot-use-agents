@@ -46,5 +46,6 @@
 | System | Year | Decision model | A1 | A2 | A3 | A4 | A5 | Evaluated on |
 |---|---|---|---|---|---|---|---|---|
 | [HexaAnything](https://arxiv.org/abs/2609.35432) | 2026 | coding agent + VLA/WAM tools | C,S | P,G | S2→S1 | E,L | Co | RoboCasa365, PhyBench, real |
+| [RoboRSI](https://arxiv.org/abs/2610.12424) | 2026 | GPT-5.6-SOL | C,T | I,P | S2 | H,E,L | Ctx | LIBERO, LIBERO-PRO, LIBERO-Plus, RoboTwin, real robot |
 | [CaPtain](https://arxiv.org/abs/2610.40799) | 2026 | CaPtain-4B (Qwen3.5-4B) | C | P,G | S2 | H | W | LIBERO(-PRO), SimplerEnv, CaP-Bench, real |
 | [SenseNova-RoboRSI](https://github.com/OpenSenseNova/SenseNova-RoboRSI) | 2026 | GPT-6 Astra; RoboRSI-27B | C,S | I,P | S2▷S1 | H,D,E | Co | RoboDojo, RoboCasa365, LIBERO-PRO, others; real |

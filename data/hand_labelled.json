@@ -312,6 +312,19 @@
   "group": "Self-improving and trained robot-use agents"
  },
  {
+  "name": "RoboRSI",
+  "url": "https://arxiv.org/abs/2610.12424",
+  "year": "2026",
+  "decision_model": "GPT-5.6-SOL",
+  "A1": "C,T",
+  "A2": "I,P",
+  "A3": "S2",
+  "A4": "H,E,L",
+  "A5": "Ctx",
+  "evaluated_on": "LIBERO, LIBERO-PRO, LIBERO-Plus, RoboTwin, real robot",
+  "group": "Self-improving and trained robot-use agents"
+ },
+ {
   "name": "CaPtain",
   "url": "https://arxiv.org/abs/2610.40799",
   "year": "2026",
