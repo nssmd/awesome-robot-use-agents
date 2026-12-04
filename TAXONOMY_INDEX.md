@@ -548,7 +548,7 @@ Back to [README](README.md).
 - [HARBOR: A Harness Framework for Agentic Robot Reinforcement Learning](https://arxiv.org/abs/2606.08610) <sub>2026-06-07 · A1 C · A3 S2▷S1 · A5 Ctx · judged by hand</sub>
 - [DrEureka: Language Model Guided Sim-To-Real Transfer](https://arxiv.org/abs/2406.01967) <sub>2024-06-04 · A1 C · A3 S2▷S1 · A5 W · judged by hand</sub>
 
-### n/a · no agent control hierarchy (survey, benchmark, dataset, simulator, hardware, end-to-end policy)
+### n/a
 
 - [RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.02012) <sub>2026-12-01 · A1 n/a · A3 n/a · A5 n/a · judged by hand</sub>
 - [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) <sub>2026-11-30 · A1 n/a · A3 n/a · A5 n/a · judged by hand</sub>

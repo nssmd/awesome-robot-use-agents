@@ -79,7 +79,7 @@ L = {
                      "n/a": "n/a · axis does not apply (survey, benchmark, dataset, simulator, hardware)"},
         "a3_names": {"S2": "S2 · agent only", "S2→S1": "S2→S1 · agent calls a learned skill", "S1→S2": "S1→S2 · agent on demand",
                      "S2▷S1": "S2▷S1 · agent reviews / steers the policy",
-                     "n/a": "n/a · no agent control hierarchy (survey, benchmark, dataset, simulator, hardware, end-to-end policy)"},
+                     "n/a": "n/a"},
         "a1_names": {"T": "T · tool calls", "C": "C · code / programs", "N": "N · native stack (terminal, ROS 2)",
                      "S": "S · learned-skill (VLA) invocation", "?": "? · not determinable from the abstract",
                      "n/a": "n/a · axis does not apply (survey, benchmark, dataset, simulator, hardware, end-to-end policy)"},
@@ -136,7 +136,7 @@ L = {
                      "n/a": "n/a · 不适用（综述、基准、数据集、仿真器、硬件）"},
         "a3_names": {"S2": "S2 · 仅智能体", "S2→S1": "S2→S1 · 智能体调用学习到的技能", "S1→S2": "S1→S2 · 按需调用智能体",
                      "S2▷S1": "S2▷S1 · 智能体审查 / 引导策略",
-                     "n/a": "n/a · 无智能体控制层级（综述、基准、数据集、仿真器、硬件、端到端策略）"},
+                     "n/a": "n/a"},
         "a1_names": {"T": "T · 工具调用", "C": "C · 代码 / 程序", "N": "N · 原生软件栈（终端、ROS 2）",
                      "S": "S · 调用学习到的技能（VLA）", "?": "? · 摘要中无法判断",
                      "n/a": "n/a · 不适用（综述、基准、数据集、仿真器、硬件、端到端策略）"},
@@ -321,7 +321,7 @@ def tag_str(r, axes=("A1", "A3", "A5")):
         v = ",".join(t.get(a) or []) or "–"
         parts.append(f"{a} **{v}**" if hand else f"{a} {v}" if src == "manual" else f"{a} `{v}`")
     s = " · ".join(parts)
-    return f"<sub>{s}{' ✔︎' if hand else ''}</sub>"
+    return f"<sub>{s}</sub>"
 
 
 def primary_url(r):
@@ -406,8 +406,6 @@ def build(lang, recs, leaderboard, core_md):
     n_hand = sum(1 for r in recs if r.get("tag_source") == "hand")
     md.append('<div align="center">\n')
     md.append(f'<img src="assets/banner.svg" alt="{xesc(S["fig"]["banner"])}" width="900">\n')
-    if lang == "zh":
-        md.append(f"{S['title']}：{S['tagline']}\n")
     b = [
         "[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)",
         f"![Papers](https://img.shields.io/badge/papers-{n_papers}-b31b1b?style=flat-square)",
@@ -432,7 +430,6 @@ def build(lang, recs, leaderboard, core_md):
     md.append(f"## {H['taxonomy']}\n")
     md.append((TAX_EN if lang == "en" else TAX_ZH) + "\n")
     md.append(figure(lang, "taxonomy_map"))
-    md.append(S["tag_legend"].format(n_hand=n_hand) + "\n")
     # matrix: figure, with the same counts as a table underneath
     tagged = [r for r in recs if r["type"] in ("paper", "report") and r.get("tags")]
     md.append(figure(lang, "a3_a5_heatmap"))
@@ -456,7 +453,6 @@ def build(lang, recs, leaderboard, core_md):
 
     # Papers by taxonomy
     md.append(f"## {H['papers']}\n")
-    md.append(S["papers_intro"] + "\n")
     md.append(f"### {S['by_a5']}\n")
     tax = sec["taxonomy"]
     for a5 in A5_ORDER:
@@ -482,7 +478,6 @@ def build(lang, recs, leaderboard, core_md):
     fnd = sort_date(sec["foundations"])
     if fnd:
         md.append(f"### {S['foundations']} ({len(fnd)})\n")
-        md.append(S["foundations_intro"] + "\n")
         md.append(details([entry(r) for r in fnd], lang))
     # indices: compact table here, full lists in TAXONOMY_INDEX(.md|_zh.md) to keep README < 512 KB
     idx_file = "TAXONOMY_INDEX.md" if lang == "en" else "TAXONOMY_INDEX_zh.md"
@@ -506,7 +501,6 @@ def build(lang, recs, leaderboard, core_md):
 
     # Self-improvement
     md.append(f"## {H['selfimprove']}\n")
-    md.append(S["selfimprove_intro"] + "\n")
     si = sec["selfimprove"]
     for a5 in ["Co", "Har", "W", "Ctx", "∅", "?", "n/a"]:
         g = sort_date([r for r in si if a5k(r) == a5])
