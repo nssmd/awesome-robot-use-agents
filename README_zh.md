@@ -15,10 +15,6 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 
 </div>
 
-- 论文标题和首版日期取自 arxiv.org。代码仓库用 GitHub API 或 shields.io 检查，其他链接用 HTTP 请求检查；失效链接已删除，记录在 [CHECK.md](CHECK.md)。
-- 每篇论文有三个标签：A1 动作接口、A3 控制层级、A5 改进位置。**粗体**标签经过人工核对（26 个核心系统），普通文本是读摘要后人工判定的，`代码体`标签由[关键词规则](scripts/taxonomy_rules.py)自动给出。
-- [排行榜快照](#排行榜快照)只引用已发表的数字；来源写明信息等级（I0–I3）时一并列出。
-- 全部内容由 [`data/papers.json`](data/papers.json) 生成。[`scripts/update.py`](scripts/update.py) 会在 arXiv 上检索新论文，放进待审队列。
 
 <p align="center"><img src="assets/timeline.svg" alt="按 arXiv 首版日期统计的每月论文数" width="900"></p>
 <p align="center"><sub>2025 年起按月、此前按年统计的论文数（arXiv 首版日期），按章节堆叠。标注点是每个时段里最早的人工核对核心系统。</sub></p>

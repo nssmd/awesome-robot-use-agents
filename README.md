@@ -13,10 +13,6 @@ English · [中文](README_zh.md)
 
 </div>
 
-- Titles and first-version dates are taken from arxiv.org. Repositories were checked with the GitHub API or shields.io and other links with an HTTP request; dead links were removed and are listed in [CHECK.md](CHECK.md).
-- Each paper has three tags: A1 action interface, A3 control hierarchy and A5 improvement locus. **Bold** tags were checked by hand (26 core systems), plain tags were judged by hand from the abstract, and `code` tags come from [keyword rules](scripts/taxonomy_rules.py).
-- The [leaderboard snapshot](#leaderboard-snapshot) only quotes published numbers and gives the information level (I0–I3) when the source states it.
-- All of it is generated from [`data/papers.json`](data/papers.json). [`scripts/update.py`](scripts/update.py) searches arXiv for new candidates and puts them in a review queue.
 
 <p align="center"><img src="assets/timeline.svg" alt="Papers per month by first arXiv version" width="900"></p>
 <p align="center"><sub>Papers per month from 2025 and per year before that, by first arXiv version and stacked by section. Pins mark the earliest hand-checked core system in each period.</sub></p>

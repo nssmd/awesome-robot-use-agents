@@ -492,7 +492,6 @@ def build(lang, recs, leaderboard, core_md):
     md.append("<br>\n".join(f"**{g}** &nbsp; " + " · ".join(f"[{t}](#{a})" for t, a in items) for g, items in S["nav_groups"]) + "\n")
     md.append(("English · " + other if lang == "en" else other + " · 中文") + "\n")
     md.append("</div>\n")
-    md.extend(f"- {w.format(n_hand=n_hand)}" for w in S["why"])
     md.append("")
     md.append(figure(lang, "timeline"))
 
