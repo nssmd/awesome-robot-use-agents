@@ -144,13 +144,13 @@
   "summary": "In Atomic Policy a VLM and a PDDL solver plan a sequence of learned skills, and a harness steers each by language or visual pointing and checks its outcome before the next phase."
  },
  "arxiv:2611.32533": {
-  "summary": "Lets an agent invoke a learned manipulation policy only on demand, deciding when to reason, recover or hand control over for efficient fine-grained execution."
+  "summary": "The agent calls a learned manipulation policy only when needed and decides when to reason, when to recover and when to hand fine-grained execution to the policy."
  },
  "arxiv:2611.32245": {
   "summary": "Skill envelopes record the 3D volume a frozen VLA skill sweeps, so code can find and clear blocking residue at skill seams; on LIBERO-Goal, 3-4 step drawer chains go from 29.7% to 93.8% success."
  },
  "arxiv:2611.32238": {
-  "summary": "Trains manipulation policies with explicit handoff boundaries, so an orchestrating agent knows from which start states each policy is reliable before invoking it."
+  "summary": "Trains manipulation policies with explicit handoff boundaries, so the orchestrating agent knows from which start states each policy is reliable before calling it."
  },
  "arxiv:2611.32186": {
   "summary": "SkillHarness has a vision-language harness choose among plug-and-play RL locomotion skills, checking geometric feasibility and revising earlier choices from execution feedback, so robots cross unseen terrain without retraining the policies."
@@ -415,7 +415,7 @@
   "summary": "A review arguing that a system should adjust how much it relies on an LLM as evidence of the LLM's reliability accumulates, using classical estimation and decision methods plus an independent verifier for rare costly errors."
  },
  "arxiv:2611.16009": {
-  "summary": "Compares design choices of GPT-6 robot-use agents, namely harness, action interface, experience reuse, and scene geometry, finding a lean harness alone raises the RoboDojo simulation score substantially."
+  "summary": "Compares design choices for GPT-6 robot-use agents (harness, action interface, experience reuse, scene geometry) and finds that a lean harness alone raises the RoboDojo simulation score substantially."
  },
  "arxiv:2611.15317": {
   "summary": "BiPOP has an LLM translate instructions into PDDL and a temporal partial-order planner schedule the two arms under reachability and synchronization constraints; it runs end to end on the bimanual robot NICOL."
@@ -579,7 +579,7 @@
   "stresses": "embodied agent robustness to minimal-context instructions (ambient context illusion)"
  },
  "arxiv:2611.01560": {
-  "summary": "Releases a unified open-weight harness for robot-use agents that supports further training; an out-of-the-box Qwen3.8-Flash-Next scores 31.39 on RoboDojo, above GPT-6 Astra-RoboProbe's 28.97."
+  "summary": "Releases one harness for robot-use agents built on open-weight models, which also supports further training; Qwen3.8-Flash-Next used as is scores 31.39 on RoboDojo, against 28.97 for GPT-6 Astra-RoboProbe."
  },
  "arxiv:2611.01581": {
   "summary": "An LLM agent writes exoskeleton assistance policies as control code and revises them after trials with human users; across three tasks, biceps and triceps activation fall 29.4% and 35.2%."
@@ -613,7 +613,7 @@
   "summary": "META-Robot adds action-level predicates to a code-writing robot agent so it can judge its own outcomes, find what it cannot yet do, and grow both its skills and its evaluation criteria."
  },
  "arxiv:2610.40799": {
-  "summary": "Post-trains a small open VLM into a robot-use agent that writes code against low-level perception, measurement, and guarded-motion primitives, guided by a physics critic."
+  "summary": "Post-trains a small open VLM to write code against low-level perception, measurement and guarded-motion primitives, guided by a physics critic."
  },
  "arxiv:2610.39446": {
   "summary": "EvoLife gives a multimodal navigation agent four kinds of movement action, the option to ask for help, and persistent spatial memory; retained experience raises R2R revisit SPL from 82.23% to 93.31%."
@@ -651,7 +651,7 @@
   "summary": "VISTA's meta-agent tests each proposed harness change with fresh rollouts and records versions in a harness graph; on LIBERO-Pro, RoboCasa and RoboTwin it reaches higher success with fewer rollouts than static reflection."
  },
  "arxiv:2610.35604": {
-  "summary": "Connects diagnosis, grounded action, and persistent experience in a training-free harness that allocates control between a robot policy and an agent under fixed model weights."
+  "summary": "A training-free harness that links failure diagnosis, grounded actions and persistent experience, and decides when the robot policy or the agent is in control; model weights stay fixed."
  },
  "arxiv:2610.35172": {
   "summary": "RetroNav, a training-free navigation agent, ties scene memory to records of past attempts; when an evaluator calls for a retry, a Retrospection Agent writes an evidence-based brief for the next try."
@@ -749,7 +749,7 @@
   "summary": "AgenticRoboRL post-trains robot planners with SFT and multi-turn RL, using harness-specific adapters while execution stays fixed; on LIBERO-PRO a 9B planner goes from 18.1% to 71.0% without external memory."
  },
  "arxiv:2610.27613": {
-  "summary": "Adds tactile experience to an embodied task agent through in-context learning, pairing recorded movements with camera views and bilateral tactile observations from expert demonstrations for fine manipulation."
+  "summary": "Adds touch to an embodied task agent through in-context learning: expert demonstrations pair recorded movements with camera views and bilateral tactile observations for fine manipulation."
  },
  "arxiv:2610.27618": {
   "summary": "JARVIS asks robots to build LEGO models from stepwise visual manuals alone, with 236,679 tasks over 8,987 scenes and a 50-task interactive suite; scores across nine models fall sharply as the assembly horizon grows.",
@@ -799,7 +799,7 @@
   "stresses": "robustness of manipulation policies under distribution shifts and runtime interventions"
  },
  "arxiv:2610.23479": {
-  "summary": "Gives a VLM robot coding agent a thin task-agnostic harness of 14 tools for motion, perception and state, called from one Python cell per turn."
+  "summary": "A thin, task-agnostic harness of 14 tools for motion, perception and state, which a VLM robot coding agent calls from one Python cell per turn."
  },
  "arxiv:2610.23098": {
   "summary": "InstAgent writes a heterogeneous robot team's plan as agentic behavior trees with explicit handoffs and dependencies, revises them from execution feedback and saves successful revisions for later tasks; it was tested on 20 real multi-robot tasks."
@@ -839,7 +839,7 @@
   "stresses": "which discrete decisions single-pass models can handle versus reasoning models"
  },
  "arxiv:2610.22471": {
-  "summary": "Evaluates a frontier model on 12 benchmarks spanning tabletop manipulation, humanoids, mobile platforms and dexterous hands, using in-context learning from demonstrations, and discusses implications for embodied intelligence."
+  "summary": "Tests a frontier model on 12 benchmarks (tabletop manipulation, humanoids, mobile platforms, dexterous hands) with in-context learning from demonstrations, and discusses what the results mean for embodied intelligence."
  },
  "benchmark:robo use leaderboard": {
   "summary": "A live leaderboard ranking coding-agent harnesses and VLA policies by how many simulated robot tasks they solve, with 95% Wilson intervals; agents such as Claude Code drive the robot through the shell.",
@@ -1079,13 +1079,13 @@
   "summary": "MobiAgent runs a VLM planner over atomic skills executed by flow-matching experts, while an outer loop mines deployment rollouts for new skills and fine-tunes them; RoboCasa success climbs from 7.50% to 27.50%."
  },
  "arxiv:2610.02459": {
-  "summary": "Gives off-the-shelf coding agents only terminal access to a robot's ROS 2 interface, showing that zero-abstraction harnesses can act as zero-shot visuomotor policies."
+  "summary": "Gives off-the-shelf coding agents nothing but terminal access to a robot's ROS 2 interface, and shows that this zero-abstraction harness can act as a zero-shot visuomotor policy."
  },
  "arxiv:2610.02204": {
   "summary": "RPG builds practice tasks in simulation from an offline dataset and, without weight updates, writes and revises symbolic skills and the system prompt; success on 22 held-out tasks rose from 28.6% to 95.0%."
  },
  "arxiv:2610.01939": {
-  "summary": "Composes robot primitives, including VLA policies, into Python cells that retry locally and return only requested observations, raising success from 63.1% to 71.7% with 65% fewer input tokens."
+  "summary": "Wraps robot primitives, VLA policies included, in Python cells that retry locally and return only the observations asked for; success goes from 63.1% to 71.7% with 65% fewer input tokens."
  },
  "arxiv:2610.01178": {
   "summary": "Recova has an agent diagnose failures and test corrective programs in a digital twin, trains separate task and recovery policies with DAgger, and calls recoveries during deployment; real-robot success rises from 23.8% to 87.5%."
@@ -1169,7 +1169,7 @@
   "summary": "NavHarness, a training-free navigation harness, checks maps and task records against new observations and carries corrected experience across sessions; with GPT-6 Astra it reaches 83.7 s-SR on GOAT-Bench."
  },
  "arxiv:2609.35432": {
-  "summary": "Recasts policy representation as revisable executable code with explicit state and progress, letting self-evolving coding agents improve physical-world behavior from experience beyond VLA and world-action models."
+  "summary": "Writes the policy as revisable executable code with explicit state and progress, so a self-evolving coding agent can improve physical-world behavior from experience; the paper contrasts this with VLA and world-action models."
  },
  "arxiv:2609.36171": {
   "summary": "SkillWeaver has a VLM agent call and parameterize RL-trained contact-rich skills in simulation, using verifier-guided tree search to collect 39.1K demonstrations across 14.1K scenes that are distilled into visuomotor policies."
@@ -1611,7 +1611,7 @@
   "summary": "Mimir keeps world memory (object locations, states, evidence) apart from task memory (goal agenda, progress, failures) and binds the active goal to recalled objects before each action; it reaches 86.0% on the EB-Habitat long-horizon subset."
  },
  "arxiv:2608.03924": {
-  "summary": "Introduces an embodied task agent where a planner picks one tool call at a time, with OpenETA providing open-source tools, memory, replayable trajectories and a Codex plugin."
+  "summary": "An embodied task agent in which a planner picks one tool call at a time; OpenETA supplies open-source tools, memory, replayable trajectories and a Codex plugin."
  },
  "arxiv:2608.11246": {
   "summary": "Thea gives an agentic loop robot capabilities as callable tools, a persistent scene graph as context, and evaluation 'exit codes' that decide when an action ends, whether it worked and why it failed."
@@ -1799,10 +1799,10 @@
   "stresses": "VLA robustness to paraphrased instructions in actions and object references"
  },
  "arxiv:2603.26997": {
-  "summary": "Connects the OpenClaw agent runtime to ROS 2 so any foundation model can perceive and act on any ROS robot through capability discovery and normalized observations."
+  "summary": "Connects the OpenClaw agent runtime to ROS 2 through capability discovery and normalized observations, so that any foundation model can perceive and act on any ROS robot."
  },
  "arxiv:2603.22435": {
-  "summary": "Provides CaP-Gym, where agents control robots by writing programs over perception and control primitives, and CaP-Bench to compare frontier language and vision-language models.",
+  "summary": "CaP-Gym, where agents control robots by writing programs over perception and control primitives, and CaP-Bench, which compares frontier language and vision-language models on it.",
   "stresses": "coding agents writing robot-control programs for manipulation from perception primitives"
  },
  "arxiv:2603.12939": {
@@ -1843,10 +1843,10 @@
   "summary": "A Hugging Face and NVIDIA tutorial that hooks Nemotron models, the NeMo Agent Toolkit and Pipecat up to the Reachy Mini desktop robot, which takes voice and camera input and acts through ReAct tool calls."
  },
  "gh:stacx-lab/kinex": {
-  "summary": "Connects coding agents to robots and simulators through device, tool, and skill layers on top of the Pi coding agent, with RoboTwin-style simulator workflows documented."
+  "summary": "Connects coding agents to robots and simulators through device, tool and skill layers built on the Pi coding agent; RoboTwin-style simulator workflows are documented."
  },
  "gh:opensensenova/sensenova-roborsi": {
-  "summary": "Provides a shared runtime for evaluating embodied agents, recording execution traces and revising harness components such as prompts and tools while model weights stay fixed."
+  "summary": "A shared runtime that evaluates embodied agents, records execution traces and revises harness parts such as prompts and tools while the model weights stay fixed."
  },
  "arxiv:2511.00917": {
   "summary": "MAESTRO has a VLM coding agent write robot programs against a curated library of perception, planning and control tools inside a plan-act-replan loop; zero-shot, it matches or beats VLA models on a tabletop comparison without teleoperation data."
@@ -1866,7 +1866,7 @@
   "stresses": "VLA generalization beyond memorization under object, state, instruction, environment perturbations"
  },
  "arxiv:2510.03342": {
-  "summary": "Reports a multi-embodiment VLA with a Motion Transfer mechanism learned from heterogeneous robot data, paired with an embodied reasoning model for thinking before acting."
+  "summary": "A multi-embodiment VLA with a Motion Transfer mechanism learned from data of different robots, paired with an embodied reasoning model that thinks before acting."
  },
  "arxiv:2509.22195": {
   "summary": "VLM2VLA writes low-level actions as natural language so a VLM can become a VLA through LoRA alone and keep its VQA ability; it was tested in over 800 real-robot experiments."
@@ -1942,7 +1942,7 @@
   "summary": "RoboGuard has a shielded LLM turn safety rules into temporal-logic specifications for the scene, then repairs unsafe plans by control synthesis; under jailbreak attacks, unsafe execution drops from over 92% to below 3%."
  },
  "arxiv:2502.19417": {
-  "summary": "Stacks a high-level VLM that interprets complex prompts and feedback on top of a low-level VLA, enabling open-ended instruction following such as making a vegetarian sandwich."
+  "summary": "A high-level VLM reads complex prompts and user feedback and directs a low-level VLA, for open-ended instructions such as making a vegetarian sandwich."
  },
  "arxiv:2502.13143": {
   "summary": "SoFar describes object orientation in words, such as a USB's plug-in direction, predicts it with PointSO trained on OrienText300K, and gives VLM agents 48.7% zero-shot success on Open6DOR."
@@ -2095,7 +2095,7 @@
   "summary": "A survey of how LLMs are used in robotics, grouped into perception, decision-making, control and interaction, ending with open challenges."
  },
  "arxiv:2310.12931": {
-  "summary": "Writes reward functions as code with a coding LLM, improving them in context from training feedback, and solves tasks such as dexterous pen spinning."
+  "summary": "A coding LLM writes reward functions as code and revises them in context from training feedback; solved tasks include dexterous pen spinning."
  },
  "arxiv:2310.13065": {
   "summary": "RoboTool chains four LLM modules (Analyzer, Planner, Calculator, Coder) to turn language instructions into Python that has robots use tools creatively, in simulation and on real robots."
@@ -2119,7 +2119,7 @@
   "summary": "RT-2 writes robot actions as text tokens and co-fine-tunes a vision-language model on robot trajectories and web data, so it follows commands absent from robot data and can pick a rock as an improvised hammer."
  },
  "arxiv:2307.05973": {
-  "summary": "Has LLMs and vision-language models write code composing 3D value maps, which a motion planner uses to synthesize manipulation trajectories zero-shot."
+  "summary": "LLMs and vision-language models write code that composes 3D value maps; a motion planner turns the maps into manipulation trajectories zero-shot."
  },
  "arxiv:2307.06135": {
   "summary": "SayPlan has an LLM search a collapsed 3D scene graph for task-relevant parts and replan from simulator feedback, with a classical path planner handling routes, in environments of up to 3 floors and 36 rooms."
@@ -2148,7 +2148,7 @@
   "stresses": "declarative and procedural knowledge transfer in lifelong robot learning"
  },
  "arxiv:2305.16291": {
-  "summary": "Drives a Minecraft agent with an automatic curriculum, a growing library of executable code skills, and iterative prompting using environment feedback."
+  "summary": "A Minecraft agent with an automatic curriculum, a growing library of executable code skills and prompting that iterates on environment feedback."
  },
  "arxiv:2303.14158": {
   "summary": "BundleSDF tracks the 6-DoF pose of an unknown rigid object in monocular RGB-D video while learning a neural object field of its shape and appearance, given only a first-frame mask."
@@ -2169,19 +2169,19 @@
   "summary": "ReAct prompts language models to alternate reasoning traces with actions; with one or two examples it beats imitation and RL methods by 34% and 10% absolute success on ALFWorld and WebShop."
  },
  "arxiv:2209.11302": {
-  "summary": "Prompts LLMs with program-like specifications of available actions and objects to generate situated task plans that robots can execute."
+  "summary": "Prompts an LLM with program-like listings of the available actions and objects, so it writes situated task plans that a robot can execute."
  },
  "arxiv:2209.07753": {
-  "summary": "Repurposes code-writing LLMs to write robot policy code that calls perception outputs and control APIs, from natural language commands."
+  "summary": "A code-writing LLM turns natural-language commands into robot policy code that calls perception outputs and control APIs."
  },
  "arxiv:2207.05608": {
-  "summary": "Feeds environment feedback such as success detection and scene descriptions back to an LLM as an inner monologue for closed-loop robot planning."
+  "summary": "Feeds environment feedback such as success detection and scene descriptions back to an LLM as an inner monologue, for closed-loop robot planning."
  },
  "arxiv:2207.04429": {
   "summary": "LM-Nav builds language-guided navigation entirely from pre-trained models (GPT-3, CLIP and the ViNG navigation model), with no fine-tuning or language-annotated robot data; a real robot follows long outdoor routes from instructions."
  },
  "arxiv:2204.01691": {
-  "summary": "Grounds LLM instructions in learned skill affordance value functions, so robots select actions that are both useful and feasible in the current scene."
+  "summary": "Scores LLM-proposed steps with learned skill value functions, so the robot picks actions that are useful for the instruction and feasible in the current scene."
  },
  "project:ros 2": {
   "summary": "ROS 2 is the second-generation Robot Operating System, middleware for building modular robot software; the linked 2022 paper describes how it is built and where it is deployed."
@@ -2448,16 +2448,16 @@
   "summary": "A GitHub reading list on robot-use agents that collects papers and links about tool-driven control of robots, embodied runtimes and robots that improve themselves."
  },
  "related-list:awesome real2sim": {
-  "summary": "Awesome-Real2Sim is a curated GitHub list of real-to-sim papers, grouped by what gets reconstructed (physical and scene twins, sim-ready assets) and how it is simulated, plus benchmarks and surveys."
+  "summary": "Awesome-Real2Sim is a GitHub list of real-to-sim papers, grouped by what gets reconstructed (physical and scene twins, sim-ready assets) and how it is simulated, plus benchmarks and surveys."
  },
  "related-list:awesome frontier models as robot policies": {
-  "summary": "A curated list with benchmark leaderboards on frontier LLMs and VLMs that act directly as robot policies or sit inside harnesses, including real-world evaluations."
+  "summary": "A list with benchmark leaderboards on frontier LLMs and VLMs that act directly as robot policies or sit inside harnesses, including real-world evaluations."
  },
  "related-list:agentic robotics datawhale": {
   "summary": "Datawhale's open Chinese tutorial and online book on robot-use agents, with simulation labs that go from task execution to skill evolution and policy learning; an alpha release under CC BY-NC-SA 4.0."
  },
  "related-list:awesome ai 3d modeling robotics": {
-  "summary": "A curated list of AI model examples for 3D modeling, industrial design and CAD, plus some for robot control."
+  "summary": "A list of AI model examples for 3D modeling, industrial design and CAD, plus some for robot control."
  },
  "related-list:awesome astra embodied ai": {
   "summary": "A GitHub list collecting resources on how GPT-6 Astra is used in embodied AI and robotics."

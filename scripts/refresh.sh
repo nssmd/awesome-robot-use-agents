@@ -35,3 +35,4 @@ python3 scripts/fetch_leaderboards.py
 python3 scripts/build_data.py
 python3 scripts/check_overlap.py --max-ratio 0.12
 python3 scripts/build_readme.py
+"${VIZ_PYTHON:-python3}" scripts/make_figures.py   # needs matplotlib and scipy
