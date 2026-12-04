@@ -1,0 +1,574 @@
+{
+ "accessed": "2026-12-03",
+ "benchmarks": [
+  {
+   "name": "RoboDojo (official leaderboard, simulation track, agent entries)",
+   "note": "Board data updated 2026-12-02; all agent-type entries, in the board's score order. The board does not state the information level of each entry.",
+   "entries": [
+    {
+     "system": "HexaShell (HexaFuture)",
+     "score": "89.8 / 87.52",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "Mibot-RUA (Xiaomi Robotics)",
+     "score": "83.94 / 79.33",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "BennuFork (RoboScience)",
+     "score": "80.09 / 73.38",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "SOLVE (NVIDIA)",
+     "score": "79.4975 / 74.96125",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "ME_Brain_RSI (Li Auto Inc.)",
+     "score": "77.15 / 68.71",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "Q0-Preview (Qoo Tech)",
+     "score": "74.2 / 68.87",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "Agent-as-Policy (Realworld Labs)",
+     "score": "62.36 / 54.88",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "PyRUA-Lean (PKU DAGroup)",
+     "score": "55.26 / 50.35",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "HexaShell-Preview (HexaFuture)",
+     "score": "53.18 / 46.85",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "JoyAI-VL (Joy Future Academy)",
+     "score": "48.44 / 42.07",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "EmbodiedEvo (Einsia.AI)",
+     "score": "45.08 / 38.95",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "GPT-6-Astra (RoboDojo Team)",
+     "score": "28.97 / 22.48",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "DeepSeek-Flash (RoboDojo Team)",
+     "score": "2.99 / 1.92",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    },
+    {
+     "system": "GPT-5.5 (RoboDojo Team)",
+     "score": "1.13 / .88",
+     "metric": "avg. score / avg. success rate (%)",
+     "subset": "RoboDojo-Sim, all six dimensions",
+     "info_level": "n/d",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robodojo-benchmark.com/leaderboard"
+    }
+   ]
+  },
+  {
+   "name": "RoboDojo (paper-reported)",
+   "note": "Self-reported in abstracts; subsets, seeds and episode counts differ between rows.",
+   "entries": [
+    {
+     "system": "Auriga (GPT-6 Astra)",
+     "score": "57.7% (64.0 score)",
+     "metric": "success rate (score)",
+     "subset": "RoboDojo leaderboard evaluation",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.01112",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.01112",
+     "quote": "Developed across 13 cross-task capability iterations and frozen for evaluation, Auriga ranks first on the RoboDojo leaderboard with a 57.7% success rate (64.0 Score), more than doubling the reference harness on the same model, and remains first under scene randomization while learned policies drop by up to 33.9%."
+    },
+    {
+     "system": "JustRUA lean harness (GPT-6 Astra)",
+     "score": "29.7 → 50.3",
+     "metric": "RoboDojo score",
+     "subset": "RoboDojo simulation benchmark",
+     "info_level": "≤I1 (no learned policy, no task-specific tuning)",
+     "source_label": "arXiv:2611.16009",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.16009",
+     "quote": "Even with no learned policy, self-improvement loop or task-specific tuning, this simple harness raises the score on the RoboDojo simulation benchmark substantially, from 29.7 to 50.3."
+    },
+    {
+     "system": "uni-robot-agent (Qwen3.8-Flash-Next)",
+     "score": "31.39",
+     "metric": "RoboDojo score",
+     "subset": "RoboDojo",
+     "info_level": "≤I2 (no privileged inputs)",
+     "source_label": "arXiv:2611.01560",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.01560",
+     "quote": "Without privileged inputs, an out-of-the-box Qwen3.8-Flash-Next achieves a RoboDojo Score of 31.39, surpassing the published GPT-6 Astra-RoboProbe result of 28.97 and many VLA/WAM baselines, and performs competitively on 19 real-world tasks."
+    },
+    {
+     "system": "HexaShell (GPT-6 Astra)",
+     "score": "69.9%",
+     "metric": "success rate (%)",
+     "subset": "RoboDojo",
+     "info_level": "≤I1 (no task-specific input)",
+     "source_label": "arXiv:2610.23479",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.23479",
+     "quote": "With GPT-6-Astra and no task-specific input, HexaShell reaches success rates of 69.9% on RoboDojo, 59.3% on RoboCasa365, 78.3% on LIBERO-PRO and 82.2% on RoboTwin 2.0."
+    },
+    {
+     "system": "RoboDoctor",
+     "score": "57.10 (49.44% SR)",
+     "metric": "five-dimension mean score (native success rate)",
+     "subset": "curated archive of 54 RoboDojo-Sim task entries",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.35604",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.35604",
+     "quote": "On a curated archive of 54 RoboDojo-Sim task entries, RoboDoctor achieves a five-dimension mean score of 57.10, with a native success rate of 49.44%."
+    },
+    {
+     "system": "SOLVE",
+     "score": "74.5%",
+     "metric": "success rate (%)",
+     "subset": "RoboDojo",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.34750",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.34750",
+     "quote": "SOLVE reaches state-of-the-art performance of 74.5% on RoboDojo and 84.5% on RoboLab, with only $1.7 per episode on average, 12x less than previous dense-control agent policies."
+    },
+    {
+     "system": "SimplEvo (GPT-6 Astra)",
+     "score": "69.63% (75.32 score)",
+     "metric": "success rate (score)",
+     "subset": "RoboDojo leaderboard",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.11509",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.11509",
+     "quote": "On EBench, SimplEvo lifts the success rate (SR) of GPT-6-Astra under direct control from 46.7% to 81.7%, and tops the RoboDojo leaderboard with 69.63% SR and a score of 75.32."
+    },
+    {
+     "system": "KARD, RSI version (GPT-6 Astra)",
+     "score": "87.60/100 (82.8% SR)",
+     "metric": "mean score (success rate)",
+     "subset": "270 local episodes, 54 task variants",
+     "info_level": "I3 (median of two practice episodes on the tasks)",
+     "source_label": "arXiv:2612.01893",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2612.01893",
+     "quote": "In local evaluation across 270 RoboDojo episodes (54 task variants), the RSI version of KARD with GPT-6 Astra achieves a mean score of 87.60/100 (82.8% success rate) from a median of two practice episodes and reuses standard-layout skills unmodified on 11 of 12 randomized variants."
+    },
+    {
+     "system": "EmbodiedEvo",
+     "score": "44.48 (37.82% SR)",
+     "metric": "average score (success rate)",
+     "subset": "RoboDojo-Sim",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.18867",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.18867",
+     "quote": "On RoboDojo-Sim, EmbodiedEvo achieves an average score of 44.48 and a success rate of 37.82\\%, surpassing all officially verified results."
+    }
+   ]
+  },
+  {
+   "name": "LIBERO-PRO (paper-reported)",
+   "note": "Self-reported in abstracts; task subsets (80 tasks, perturbation types, Long) differ between rows.",
+   "entries": [
+    {
+     "system": "OpenRUA (Claude Code, Claude Opus 5)",
+     "score": "87.0%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO",
+     "info_level": "I0 (native interface, no bespoke primitives or task-specific training)",
+     "source_label": "arXiv:2610.02459",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.02459",
+     "quote": "With Claude Code powered by Claude Opus 5, OpenRUA achieves success rates of 99.0% on CaP-Bench and 87.0% on LIBERO-PRO, demonstrating that an off-the-shelf coding agent can serve as a zero-shot visuomotor policy through the robot's native interface, without bespoke primitives or task-specific training."
+    },
+    {
+     "system": "HexaShell (GPT-6 Astra)",
+     "score": "78.3%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO",
+     "info_level": "≤I1 (no task-specific input)",
+     "source_label": "arXiv:2610.23479",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.23479",
+     "quote": "With GPT-6-Astra and no task-specific input, HexaShell reaches success rates of 69.9% on RoboDojo, 59.3% on RoboCasa365, 78.3% on LIBERO-PRO and 82.2% on RoboTwin 2.0."
+    },
+    {
+     "system": "CaPtain-4B (open weights)",
+     "score": "78.5%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.40799",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.40799",
+     "quote": "From Qwen3.5-4B (0% zero-shot), CaPtain-4B reaches 73.8% on held-out LIBERO (55.4% after SFT) and 78.5% on LIBERO-PRO, the best open-weight agent without a VLA skill, above several frontier-model agents."
+    },
+    {
+     "system": "PyRUA-Lean Coder v0.1-4B (open weights)",
+     "score": "18.8% → 44.1%",
+     "metric": "success rate (%)",
+     "subset": "unseen LIBERO-PRO task instances",
+     "info_level": "I2 (GRPO on 45 LIBERO-PRO instances)",
+     "source_label": "arXiv:2610.01939",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.01939",
+     "quote": "Based on the PyRUA-Lean framework, we train PyRUA-Lean Coder v0.1-4B, an open 4B model, with GRPO on 45 LIBERO-PRO instances; it improves from 18.8% to 44.1% on unseen task instances, surpassing the Qwen3.5-27B base model."
+    },
+    {
+     "system": "ASPIRE (Claude Opus 5.5)",
+     "score": "99%",
+     "metric": "average success (%)",
+     "subset": "all 80 LIBERO-Pro tasks",
+     "info_level": "n/d",
+     "source_label": "arXiv:2607.00272",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2607.00272",
+     "quote": "With Claude Opus 5.5, ASPIRE nearly saturates these benchmarks, achieving 99% average success across all 80 LIBERO-Pro tasks and 100% success on representative Robosuite and BEHAVIOR-1K tasks."
+    },
+    {
+     "system": "REA",
+     "score": "95.9%",
+     "metric": "success rate (%)",
+     "subset": "3,000 episodes over 60 LIBERO-Pro tasks",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.42053",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.42053",
+     "quote": "Evaluated on 3,000 test episodes across 60 LIBERO-Pro tasks, REA reaches 95.9% success and beats the best single-agent baseline in its own policy pool (94.7%) while reducing control steps by 25% and control time by 17%."
+    },
+    {
+     "system": "RegHarness (single low-cost model)",
+     "score": "87.8% (158/180)",
+     "metric": "success rate (%)",
+     "subset": "paired LIBERO-PRO trials",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.33739",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.33739",
+     "quote": "Using a single low-cost model across all run-time roles, RegHarness achieves an 87.8% success rate (158/180) on paired LIBERO-PRO trials, compared with 39.4% for RATs, and a 72.0% success rate on MolmoSpaces trials."
+    },
+    {
+     "system": "CaAP",
+     "score": "53.9%",
+     "metric": "average zero-shot success (%)",
+     "subset": "LIBERO-PRO",
+     "info_level": "≤I1 (zero-shot)",
+     "source_label": "arXiv:2611.40563",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.40563",
+     "quote": "On LIBERO-PRO, CaAP achieves 53.9% average zero-shot success, about three times that of the strongest code-based baseline, CaP-Agent0 (18.0%), and 10.3 percentage points above the strongest evaluated vision-language-action baseline."
+    },
+    {
+     "system": "MotorMind",
+     "score": "66.7% / 53.8%",
+     "metric": "success rate (%): base suites / perturbations",
+     "subset": "LIBERO-PRO",
+     "info_level": "≤I1 (no task-specific policy training)",
+     "source_label": "arXiv:2609.38078",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2609.38078",
+     "quote": "Without task-specific policy training, coding agents, or additional grounding tools such as SAM3, MotorMind achieves 66.7% success on the base LIBERO-PRO suites and 53.8% under perturbations, compared with at most 13.3% and 19.2%, respectively, for the prior zero-shot methods we evaluate."
+    },
+    {
+     "system": "AgenticRoboRL 9B planner",
+     "score": "18.1% → 71.0%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO, no external memory",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.28589",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.28589",
+     "quote": "On LIBERO-PRO, AgenticRoboRL raises the success rate of a 9B-parameter planner from 18.1% to 71.0% without external memory, approaching the 72.1% achieved by Codex (GPT-5.5) with external memory."
+    },
+    {
+     "system": "Robo-MOPD 9B planner",
+     "score": "72.9%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.30997",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.30997",
+     "quote": "Experiments on LIBERO-PRO and RoboCasa365 show that a single 9B Robo-MOPD planner reaches 72.9% and 44.8% success (58.9% average), surpassing all consolidated baselines in average success and both 9B specialists on their respective benchmarks."
+    }
+   ]
+  },
+  {
+   "name": "RoboTwin 2.0 (official leaderboard, policy reference rows)",
+   "note": "Board updated 2026-12-02; top 3 eligible entries under the board's default ranking ((easy+hard)/2, used only for ordering). These are VLA/WAM policies, shown as an S1 reference for the agent numbers below.",
+   "entries": [
+    {
+     "system": "Noe-0-Preview (Noematrix, policy)",
+     "score": "94.3 / 87.44",
+     "metric": "success rate (%): clean2clean / clean2random",
+     "subset": "50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain",
+     "info_level": "I2 (trained on in-domain demos)",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robotwin-platform.github.io/leaderboard"
+    },
+    {
+     "system": "HumanWAM-Goal (Open-HumanWAM Team (DAGroup, PKU), policy)",
+     "score": "92.66 / 86.5",
+     "metric": "success rate (%): clean2clean / clean2random",
+     "subset": "50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain",
+     "info_level": "I2 (trained on in-domain demos)",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robotwin-platform.github.io/leaderboard"
+    },
+    {
+     "system": "CloudRobo-WM (CloudRobo Team, policy)",
+     "score": "95.28 / 82.68",
+     "metric": "success rate (%): clean2clean / clean2random",
+     "subset": "50 tasks, 100 trials/task under demo_clean and demo_randomized, setting=cotrain",
+     "info_level": "I2 (trained on in-domain demos)",
+     "source_label": "official leaderboard",
+     "source_type": "official",
+     "source_url": "https://robotwin-platform.github.io/leaderboard"
+    }
+   ]
+  },
+  {
+   "name": "RoboTwin 2.0 (paper-reported)",
+   "note": "Self-reported in abstracts; clean vs. randomized settings and task counts differ.",
+   "entries": [
+    {
+     "system": "HexaShell (GPT-6 Astra)",
+     "score": "82.2%",
+     "metric": "success rate (%)",
+     "subset": "RoboTwin 2.0",
+     "info_level": "≤I1 (no task-specific input)",
+     "source_label": "arXiv:2610.23479",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.23479",
+     "quote": "With GPT-6-Astra and no task-specific input, HexaShell reaches success rates of 69.9% on RoboDojo, 59.3% on RoboCasa365, 78.3% on LIBERO-PRO and 82.2% on RoboTwin 2.0."
+    },
+    {
+     "system": "Boundary-Aware Policy Learning",
+     "score": "98.4%",
+     "metric": "success rate (%)",
+     "subset": "randomized RoboTwin 2.0 scenes",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.32238",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.32238",
+     "quote": "Across RoboTwin 2.0 and RoboDojo, our system outperforms the strongest baseline by over 26 percentage points, reaching 98.4% success in randomized RoboTwin 2.0 scenes, while further reducing its API cost and execution time by 41.3% and 37.5%, respectively."
+    },
+    {
+     "system": "RoboScript (World In-Context Learning)",
+     "score": "83.4%",
+     "metric": "mean success (%), clean + randomized",
+     "subset": "all 50 RoboTwin 2.0 tasks",
+     "info_level": "I2 (one demonstration per task, no gradient updates)",
+     "source_label": "arXiv:2611.12885",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.12885",
+     "quote": "On all 50 tasks of RoboTwin 2.0, RoboScript reaches 83.4% mean success across clean and randomized settings with one demonstration per task and no gradient updates, exceeding the strongest trained action policy by over 20 points."
+    },
+    {
+     "system": "KARD (GPT-6 Astra)",
+     "score": "95.0%",
+     "metric": "average success (%)",
+     "subset": "10 RoboTwin 2.0 tasks, no demonstrations",
+     "info_level": "n/d",
+     "source_label": "arXiv:2612.01893",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2612.01893",
+     "quote": "Without demonstrations, KARD also achieves 95.0% average success across 10 RoboTwin 2.0 tasks and improves the open-weight Qwen3.8-Flash-Next on RoboDojo from 31.4 to 36.8."
+    },
+    {
+     "system": "Harness VLA",
+     "score": "58.4%",
+     "metric": "success rate (%)",
+     "subset": "RoboTwin clean-to-randomized (C2R)",
+     "info_level": "n/d",
+     "source_label": "arXiv:2607.08448",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2607.08448",
+     "quote": "Across perturbed tabletop, household kitchen, and clean-to-randomized bimanual manipulation, Harness VLA improves over the strongest relevant baselines by 38.6 and 25.4 percentage points on LIBERO-Pro and RoboCasa365, respectively, and reaches 58.4% on RoboTwin C2R."
+    },
+    {
+     "system": "TinyAstral 4B student",
+     "score": "62.8%",
+     "metric": "success rate (%)",
+     "subset": "RoboTwin",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.41216",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.41216",
+     "quote": "On RoboTwin, harness evolution raises the teacher's success from 33.4% to 63.6%; the final 4B student reaches 62.8%."
+    }
+   ]
+  },
+  {
+   "name": "RoboCasa365 (paper-reported)",
+   "note": "Self-reported in abstracts; splits (overall, Composite-Unseen, scene samples) differ.",
+   "entries": [
+    {
+     "system": "HexaShell (GPT-6 Astra)",
+     "score": "59.3%",
+     "metric": "success rate (%)",
+     "subset": "RoboCasa365",
+     "info_level": "≤I1 (no task-specific input)",
+     "source_label": "arXiv:2610.23479",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.23479",
+     "quote": "With GPT-6-Astra and no task-specific input, HexaShell reaches success rates of 69.9% on RoboDojo, 59.3% on RoboCasa365, 78.3% on LIBERO-PRO and 82.2% on RoboTwin 2.0."
+    },
+    {
+     "system": "Auriga (frozen harness)",
+     "score": "73.2%",
+     "metric": "success rate (%)",
+     "subset": "RoboCasa365",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.01112",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.01112",
+     "quote": "On RoboCasa365, the same frozen harness reaches a 73.2% success rate, outperforming VLA-assisted agents by up to 23.1% on composite tasks."
+    },
+    {
+     "system": "EmbodiedRSI",
+     "score": "77.0% / 71.3%",
+     "metric": "success rate (%): overall / Composite-Unseen",
+     "subset": "RoboCasa365",
+     "info_level": "n/d",
+     "source_label": "arXiv:2610.10498",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2610.10498",
+     "quote": "On RoboCasa365, EmbodiedRSI reaches 77.0% overall success and 71.3% on Composite-Unseen, compared with 40.1% for the best baseline."
+    },
+    {
+     "system": "InteractVLA (with RSI)",
+     "score": "89.4%",
+     "metric": "success rate (%)",
+     "subset": "RoboCasa365",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.22584",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.22584",
+     "quote": "Making the VLA controllable not only boosts online agentic tool use, but also unlocks effective recursive self-improvement (RSI), achieving state-of-the-art performance of 99.4\\% on LIBERO-Plus, 48.62\\% on RoboDojo, and 89.4\\% on RoboCasa365."
+    },
+    {
+     "system": "GPT-6 Astra + frozen Xiaomi-Robotics-1",
+     "score": "57.5% → 70.5%",
+     "metric": "success rate (%)",
+     "subset": "200 RoboCasa365 scenes",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.30550",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.30550",
+     "quote": "On 200 RoboCasa365 scenes, \\ours{} with GPT-6 Astra raises the success rate of frozen Xiaomi-Robotics-1 from \\textbf{\\color{blue}57.5\\%} to \\textbf{\\color{blue}70.5\\%} and preserves \\textbf{\\color{blue}90.4\\%} of its standalone successes (104/115) while rescuing 37 of 85 failures."
+    },
+    {
+     "system": "Distilled standalone policy (no harness at inference)",
+     "score": "62.2%",
+     "metric": "success rate (%)",
+     "subset": "RoboCasa365, official protocol",
+     "info_level": "n/d",
+     "source_label": "arXiv:2609.39304",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2609.39304",
+     "quote": "Distilling the rollouts of that combination back into the policy with multi-teacher on-policy distillation yields a standalone policy at 62.2% on RoboCasa365 under the official protocol, 4.8 points above its starting point with no harness at inference; the evolved harness on top of the distilled policy reaches 71.2% on the RoboCasa365 leaderboard benchmark, 13.1 points above the best published entry, and the loop closes when harness evolution resumes on the stronger policy."
+    },
+    {
+     "system": "Robo-MOPD 9B planner",
+     "score": "44.8%",
+     "metric": "success rate (%)",
+     "subset": "RoboCasa365",
+     "info_level": "n/d",
+     "source_label": "arXiv:2611.30997",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2611.30997",
+     "quote": "Experiments on LIBERO-PRO and RoboCasa365 show that a single 9B Robo-MOPD planner reaches 72.9% and 44.8% success (58.9% average), surpassing all consolidated baselines in average success and both 9B specialists on their respective benchmarks."
+    }
+   ]
+  }
+ ]
+}

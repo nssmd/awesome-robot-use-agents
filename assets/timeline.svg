@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Robot-use agent papers per month</title><desc id="d">Stacked bars by README section; 601 papers with arXiv dates; generated 2026-12-03.</desc>
+<rect width="960" height="420" fill="#fcfcfb" rx="8"/>
+<text x="56" y="30" font-size="17" font-weight="600" fill="#0b0b0b">Robot-use agent papers per month</text>
+<text x="56" y="50" font-size="12" fill="#52514e">601 papers · first arXiv version · stacked by section · 2026-12-03</text>
+<rect x="56" y="63" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="70" y="72" font-size="11.5" fill="#52514e">Methods (by taxonomy)</text>
+<rect x="233.0" y="63" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="247.0" y="72" font-size="11.5" fill="#52514e">Self-improvement &amp; RSI</text>
+<rect x="417.0" y="63" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="431.0" y="72" font-size="11.5" fill="#52514e">Training RUA models</text>
+<rect x="580.0" y="63" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="594.0" y="72" font-size="11.5" fill="#52514e">Safety &amp; recovery</text>
+<rect x="729.0" y="63" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="743.0" y="72" font-size="11.5" fill="#52514e">Multi-robot &amp; mobile</text>
+<rect x="56" y="81" width="10" height="10" rx="2" fill="#008300"/>
+<text x="70" y="90" font-size="11.5" fill="#52514e">Benchmarks</text>
+<rect x="156.0" y="81" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="170.0" y="90" font-size="11.5" fill="#52514e">Datasets</text>
+<rect x="242.0" y="81" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="256.0" y="90" font-size="11.5" fill="#52514e">Surveys &amp; perspectives</text>
+<line x1="56" x2="936" y1="364.0" y2="364.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="368.0" font-size="11" fill="#7a7974" text-anchor="end">0</text>
+<line x1="56" x2="936" y1="336.0" y2="336.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="340.0" font-size="11" fill="#7a7974" text-anchor="end">20</text>
+<line x1="56" x2="936" y1="308.0" y2="308.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="312.0" font-size="11" fill="#7a7974" text-anchor="end">40</text>
+<line x1="56" x2="936" y1="280.0" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="284.0" font-size="11" fill="#7a7974" text-anchor="end">60</text>
+<line x1="56" x2="936" y1="252.0" y2="252.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="256.0" font-size="11" fill="#7a7974" text-anchor="end">80</text>
+<line x1="56" x2="936" y1="224.0" y2="224.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="228.0" font-size="11" fill="#7a7974" text-anchor="end">100</text>
+<line x1="56" x2="936" y1="196.0" y2="196.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="200.0" font-size="11" fill="#7a7974" text-anchor="end">120</text>
+<line x1="56" x2="936" y1="168.0" y2="168.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="172.0" font-size="11" fill="#7a7974" text-anchor="end">140</text>
+<line x1="56" x2="936" y1="140.0" y2="140.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="144.0" font-size="11" fill="#7a7974" text-anchor="end">160</text>
+<line x1="56" x2="936" y1="112.0" y2="112.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="48" y="116.0" font-size="11" fill="#7a7974" text-anchor="end">180</text>
+<rect x="61.1" y="330.4" width="26.4" height="33.6" fill="#2a78d6" rx="1.5"><title>≤2024 · Methods (by taxonomy): 24</title></rect>
+<rect x="61.1" y="317.8" width="26.4" height="10.6" fill="#eb6834" rx="1.5"><title>≤2024 · Self-improvement &amp; RSI: 9</title></rect>
+<rect x="61.1" y="299.6" width="26.4" height="16.2" fill="#1baf7a" rx="1.5"><title>≤2024 · Training RUA models: 13</title></rect>
+<rect x="61.1" y="292.6" width="26.4" height="5.0" fill="#eda100" rx="1.5"><title>≤2024 · Safety &amp; recovery: 5</title></rect>
+<rect x="61.1" y="282.8" width="26.4" height="7.8" fill="#e87ba4" rx="1.5"><title>≤2024 · Multi-robot &amp; mobile: 7</title></rect>
+<rect x="61.1" y="263.2" width="26.4" height="17.6" fill="#008300" rx="1.5"><title>≤2024 · Benchmarks: 14</title></rect>
+<rect x="61.1" y="256.2" width="26.4" height="5.0" fill="#e34948" rx="3"><title>≤2024 · Surveys &amp; perspectives: 5</title></rect>
+<text x="74.3" y="251.2" font-size="10" fill="#52514e" text-anchor="middle">77</text>
+<text x="74.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">≤2024</text>
+<rect x="97.8" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2025-02 · Methods (by taxonomy): 1</title></rect>
+<rect x="97.8" y="361.2" width="26.4" height="0.5" fill="#1baf7a" rx="1.5"><title>2025-02 · Training RUA models: 1</title></rect>
+<rect x="97.8" y="359.8" width="26.4" height="0.5" fill="#e87ba4" rx="1.5"><title>2025-02 · Multi-robot &amp; mobile: 1</title></rect>
+<rect x="97.8" y="358.4" width="26.4" height="0.5" fill="#008300" rx="3"><title>2025-02 · Benchmarks: 1</title></rect>
+<text x="111.0" y="353.4" font-size="10" fill="#52514e" text-anchor="middle">4</text>
+<text x="111.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/02</text>
+<rect x="134.5" y="361.2" width="26.4" height="2.8" fill="#2a78d6" rx="1.5"><title>2025-03 · Methods (by taxonomy): 2</title></rect>
+<rect x="134.5" y="359.8" width="26.4" height="0.5" fill="#eb6834" rx="1.5"><title>2025-03 · Self-improvement &amp; RSI: 1</title></rect>
+<rect x="134.5" y="358.4" width="26.4" height="0.5" fill="#1baf7a" rx="1.5"><title>2025-03 · Training RUA models: 1</title></rect>
+<rect x="134.5" y="357.0" width="26.4" height="0.5" fill="#eda100" rx="1.5"><title>2025-03 · Safety &amp; recovery: 1</title></rect>
+<rect x="134.5" y="355.6" width="26.4" height="0.5" fill="#008300" rx="3"><title>2025-03 · Benchmarks: 1</title></rect>
+<text x="147.7" y="350.6" font-size="10" fill="#52514e" text-anchor="middle">6</text>
+<text x="147.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/03</text>
+<rect x="171.1" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="3"><title>2025-04 · Methods (by taxonomy): 1</title></rect>
+<text x="184.3" y="357.6" font-size="10" fill="#52514e" text-anchor="middle">1</text>
+<text x="184.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/04</text>
+<rect x="207.8" y="361.2" width="26.4" height="2.8" fill="#2a78d6" rx="1.5"><title>2025-05 · Methods (by taxonomy): 2</title></rect>
+<rect x="207.8" y="359.8" width="26.4" height="0.5" fill="#eb6834" rx="1.5"><title>2025-05 · Self-improvement &amp; RSI: 1</title></rect>
+<rect x="207.8" y="358.4" width="26.4" height="0.5" fill="#eda100" rx="1.5"><title>2025-05 · Safety &amp; recovery: 1</title></rect>
+<rect x="207.8" y="357.0" width="26.4" height="0.5" fill="#e87ba4" rx="1.5"><title>2025-05 · Multi-robot &amp; mobile: 1</title></rect>
+<rect x="207.8" y="355.6" width="26.4" height="0.5" fill="#008300" rx="3"><title>2025-05 · Benchmarks: 1</title></rect>
+<text x="221.0" y="350.6" font-size="10" fill="#52514e" text-anchor="middle">6</text>
+<text x="221.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/05</text>
+<rect x="244.5" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2025-06 · Methods (by taxonomy): 1</title></rect>
+<rect x="244.5" y="361.2" width="26.4" height="0.5" fill="#eda100" rx="1.5"><title>2025-06 · Safety &amp; recovery: 1</title></rect>
+<rect x="244.5" y="358.4" width="26.4" height="0.8" fill="#008300" rx="3"><title>2025-06 · Benchmarks: 2</title></rect>
+<text x="257.7" y="353.4" font-size="10" fill="#52514e" text-anchor="middle">4</text>
+<text x="257.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/06</text>
+<rect x="281.1" y="362.6" width="26.4" height="1.4" fill="#1baf7a" rx="1.5"><title>2025-07 · Training RUA models: 1</title></rect>
+<rect x="281.1" y="361.2" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2025-07 · Surveys &amp; perspectives: 1</title></rect>
+<text x="294.3" y="356.2" font-size="10" fill="#52514e" text-anchor="middle">2</text>
+<text x="294.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/07</text>
+<rect x="317.8" y="362.6" width="26.4" height="1.4" fill="#e34948" rx="3"><title>2025-08 · Surveys &amp; perspectives: 1</title></rect>
+<text x="331.0" y="357.6" font-size="10" fill="#52514e" text-anchor="middle">1</text>
+<text x="331.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/08</text>
+<rect x="354.5" y="362.6" width="26.4" height="1.4" fill="#eb6834" rx="1.5"><title>2025-09 · Self-improvement &amp; RSI: 1</title></rect>
+<rect x="354.5" y="361.2" width="26.4" height="0.5" fill="#1baf7a" rx="1.5"><title>2025-09 · Training RUA models: 1</title></rect>
+<rect x="354.5" y="359.8" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2025-09 · Surveys &amp; perspectives: 1</title></rect>
+<text x="367.7" y="354.8" font-size="10" fill="#52514e" text-anchor="middle">3</text>
+<text x="367.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/09</text>
+<rect x="391.1" y="361.2" width="26.4" height="2.8" fill="#2a78d6" rx="1.5"><title>2025-10 · Methods (by taxonomy): 2</title></rect>
+<rect x="391.1" y="358.4" width="26.4" height="0.8" fill="#008300" rx="1.5"><title>2025-10 · Benchmarks: 2</title></rect>
+<rect x="391.1" y="357.0" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2025-10 · Surveys &amp; perspectives: 1</title></rect>
+<text x="404.3" y="352.0" font-size="10" fill="#52514e" text-anchor="middle">5</text>
+<text x="404.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/10</text>
+<rect x="427.8" y="362.6" width="26.4" height="1.4" fill="#eda100" rx="3"><title>2025-11 · Safety &amp; recovery: 1</title></rect>
+<text x="441.0" y="357.6" font-size="10" fill="#52514e" text-anchor="middle">1</text>
+<text x="441.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/11</text>
+<text x="477.7" y="359.0" font-size="10" fill="#52514e" text-anchor="middle">0</text>
+<text x="477.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">25/12</text>
+<rect x="501.1" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2026-01 · Methods (by taxonomy): 1</title></rect>
+<rect x="501.1" y="361.2" width="26.4" height="0.5" fill="#1baf7a" rx="3"><title>2026-01 · Training RUA models: 1</title></rect>
+<text x="514.3" y="356.2" font-size="10" fill="#52514e" text-anchor="middle">2</text>
+<text x="514.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/01</text>
+<rect x="537.8" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2026-02 · Methods (by taxonomy): 1</title></rect>
+<rect x="537.8" y="361.2" width="26.4" height="0.5" fill="#eb6834" rx="1.5"><title>2026-02 · Self-improvement &amp; RSI: 1</title></rect>
+<rect x="537.8" y="359.8" width="26.4" height="0.5" fill="#1baf7a" rx="3"><title>2026-02 · Training RUA models: 1</title></rect>
+<text x="551.0" y="354.8" font-size="10" fill="#52514e" text-anchor="middle">3</text>
+<text x="551.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/02</text>
+<rect x="574.5" y="362.6" width="26.4" height="1.4" fill="#eb6834" rx="1.5"><title>2026-03 · Self-improvement &amp; RSI: 1</title></rect>
+<rect x="574.5" y="361.2" width="26.4" height="0.5" fill="#1baf7a" rx="1.5"><title>2026-03 · Training RUA models: 1</title></rect>
+<rect x="574.5" y="357.0" width="26.4" height="2.2" fill="#eda100" rx="1.5"><title>2026-03 · Safety &amp; recovery: 3</title></rect>
+<rect x="574.5" y="355.6" width="26.4" height="0.5" fill="#e87ba4" rx="1.5"><title>2026-03 · Multi-robot &amp; mobile: 1</title></rect>
+<rect x="574.5" y="351.4" width="26.4" height="2.2" fill="#008300" rx="3"><title>2026-03 · Benchmarks: 3</title></rect>
+<text x="587.7" y="346.4" font-size="10" fill="#52514e" text-anchor="middle">9</text>
+<text x="587.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/03</text>
+<rect x="611.1" y="359.8" width="26.4" height="4.2" fill="#eb6834" rx="1.5"><title>2026-04 · Self-improvement &amp; RSI: 3</title></rect>
+<rect x="611.1" y="358.4" width="26.4" height="0.5" fill="#e87ba4" rx="1.5"><title>2026-04 · Multi-robot &amp; mobile: 1</title></rect>
+<rect x="611.1" y="357.0" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2026-04 · Surveys &amp; perspectives: 1</title></rect>
+<text x="624.3" y="352.0" font-size="10" fill="#52514e" text-anchor="middle">5</text>
+<text x="624.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/04</text>
+<rect x="647.8" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2026-05 · Methods (by taxonomy): 1</title></rect>
+<rect x="647.8" y="358.4" width="26.4" height="2.2" fill="#eb6834" rx="1.5"><title>2026-05 · Self-improvement &amp; RSI: 3</title></rect>
+<rect x="647.8" y="357.0" width="26.4" height="0.5" fill="#1baf7a" rx="1.5"><title>2026-05 · Training RUA models: 1</title></rect>
+<rect x="647.8" y="355.6" width="26.4" height="0.5" fill="#e87ba4" rx="1.5"><title>2026-05 · Multi-robot &amp; mobile: 1</title></rect>
+<rect x="647.8" y="352.8" width="26.4" height="0.8" fill="#008300" rx="3"><title>2026-05 · Benchmarks: 2</title></rect>
+<text x="661.0" y="347.8" font-size="10" fill="#52514e" text-anchor="middle">8</text>
+<text x="661.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/05</text>
+<rect x="684.5" y="361.2" width="26.4" height="2.8" fill="#2a78d6" rx="1.5"><title>2026-06 · Methods (by taxonomy): 2</title></rect>
+<rect x="684.5" y="354.2" width="26.4" height="5.0" fill="#eb6834" rx="1.5"><title>2026-06 · Self-improvement &amp; RSI: 5</title></rect>
+<rect x="684.5" y="351.4" width="26.4" height="0.8" fill="#1baf7a" rx="1.5"><title>2026-06 · Training RUA models: 2</title></rect>
+<rect x="684.5" y="348.6" width="26.4" height="0.8" fill="#eda100" rx="1.5"><title>2026-06 · Safety &amp; recovery: 2</title></rect>
+<rect x="684.5" y="345.8" width="26.4" height="0.8" fill="#e87ba4" rx="1.5"><title>2026-06 · Multi-robot &amp; mobile: 2</title></rect>
+<rect x="684.5" y="341.6" width="26.4" height="2.2" fill="#008300" rx="1.5"><title>2026-06 · Benchmarks: 3</title></rect>
+<rect x="684.5" y="340.2" width="26.4" height="0.5" fill="#6250d6" rx="3"><title>2026-06 · Datasets: 1</title></rect>
+<text x="697.7" y="335.2" font-size="10" fill="#52514e" text-anchor="middle">17</text>
+<text x="697.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/06</text>
+<rect x="721.1" y="358.4" width="26.4" height="5.6" fill="#2a78d6" rx="1.5"><title>2026-07 · Methods (by taxonomy): 4</title></rect>
+<rect x="721.1" y="351.4" width="26.4" height="5.0" fill="#eb6834" rx="1.5"><title>2026-07 · Self-improvement &amp; RSI: 5</title></rect>
+<rect x="721.1" y="345.8" width="26.4" height="3.6" fill="#1baf7a" rx="1.5"><title>2026-07 · Training RUA models: 4</title></rect>
+<rect x="721.1" y="340.2" width="26.4" height="3.6" fill="#e87ba4" rx="1.5"><title>2026-07 · Multi-robot &amp; mobile: 4</title></rect>
+<rect x="721.1" y="338.8" width="26.4" height="0.5" fill="#008300" rx="1.5"><title>2026-07 · Benchmarks: 1</title></rect>
+<rect x="721.1" y="337.4" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2026-07 · Surveys &amp; perspectives: 1</title></rect>
+<text x="734.3" y="332.4" font-size="10" fill="#52514e" text-anchor="middle">19</text>
+<text x="734.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/07</text>
+<rect x="757.8" y="354.2" width="26.4" height="9.8" fill="#2a78d6" rx="1.5"><title>2026-08 · Methods (by taxonomy): 7</title></rect>
+<rect x="757.8" y="350.0" width="26.4" height="2.2" fill="#eb6834" rx="1.5"><title>2026-08 · Self-improvement &amp; RSI: 3</title></rect>
+<rect x="757.8" y="348.6" width="26.4" height="0.5" fill="#eda100" rx="1.5"><title>2026-08 · Safety &amp; recovery: 1</title></rect>
+<rect x="757.8" y="347.2" width="26.4" height="0.5" fill="#e34948" rx="3"><title>2026-08 · Surveys &amp; perspectives: 1</title></rect>
+<text x="771.0" y="342.2" font-size="10" fill="#52514e" text-anchor="middle">12</text>
+<text x="771.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/08</text>
+<rect x="794.5" y="347.2" width="26.4" height="16.8" fill="#2a78d6" rx="1.5"><title>2026-09 · Methods (by taxonomy): 12</title></rect>
+<rect x="794.5" y="308.0" width="26.4" height="37.2" fill="#eb6834" rx="1.5"><title>2026-09 · Self-improvement &amp; RSI: 28</title></rect>
+<rect x="794.5" y="302.4" width="26.4" height="3.6" fill="#1baf7a" rx="1.5"><title>2026-09 · Training RUA models: 4</title></rect>
+<rect x="794.5" y="289.8" width="26.4" height="10.6" fill="#eda100" rx="1.5"><title>2026-09 · Safety &amp; recovery: 9</title></rect>
+<rect x="794.5" y="268.8" width="26.4" height="19.0" fill="#e87ba4" rx="1.5"><title>2026-09 · Multi-robot &amp; mobile: 15</title></rect>
+<rect x="794.5" y="249.2" width="26.4" height="17.6" fill="#008300" rx="1.5"><title>2026-09 · Benchmarks: 14</title></rect>
+<rect x="794.5" y="247.8" width="26.4" height="0.5" fill="#6250d6" rx="1.5"><title>2026-09 · Datasets: 1</title></rect>
+<rect x="794.5" y="243.6" width="26.4" height="2.2" fill="#e34948" rx="3"><title>2026-09 · Surveys &amp; perspectives: 3</title></rect>
+<text x="807.7" y="238.6" font-size="10" fill="#52514e" text-anchor="middle">86</text>
+<text x="807.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/09</text>
+<rect x="831.1" y="329.0" width="26.4" height="35.0" fill="#2a78d6" rx="1.5"><title>2026-10 · Methods (by taxonomy): 25</title></rect>
+<rect x="831.1" y="259.0" width="26.4" height="68.0" fill="#eb6834" rx="1.5"><title>2026-10 · Self-improvement &amp; RSI: 50</title></rect>
+<rect x="831.1" y="246.4" width="26.4" height="10.6" fill="#1baf7a" rx="1.5"><title>2026-10 · Training RUA models: 9</title></rect>
+<rect x="831.1" y="236.6" width="26.4" height="7.8" fill="#eda100" rx="1.5"><title>2026-10 · Safety &amp; recovery: 7</title></rect>
+<rect x="831.1" y="218.4" width="26.4" height="16.2" fill="#e87ba4" rx="1.5"><title>2026-10 · Multi-robot &amp; mobile: 13</title></rect>
+<rect x="831.1" y="168.0" width="26.4" height="48.4" fill="#008300" rx="1.5"><title>2026-10 · Benchmarks: 36</title></rect>
+<rect x="831.1" y="147.0" width="26.4" height="19.0" fill="#e34948" rx="3"><title>2026-10 · Surveys &amp; perspectives: 15</title></rect>
+<text x="844.3" y="142.0" font-size="10" fill="#52514e" text-anchor="middle">155</text>
+<text x="844.3" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/10</text>
+<rect x="867.8" y="337.4" width="26.4" height="26.6" fill="#2a78d6" rx="1.5"><title>2026-11 · Methods (by taxonomy): 19</title></rect>
+<rect x="867.8" y="280.0" width="26.4" height="55.4" fill="#eb6834" rx="1.5"><title>2026-11 · Self-improvement &amp; RSI: 41</title></rect>
+<rect x="867.8" y="254.8" width="26.4" height="23.2" fill="#1baf7a" rx="1.5"><title>2026-11 · Training RUA models: 18</title></rect>
+<rect x="867.8" y="236.6" width="26.4" height="16.2" fill="#eda100" rx="1.5"><title>2026-11 · Safety &amp; recovery: 13</title></rect>
+<rect x="867.8" y="222.6" width="26.4" height="12.0" fill="#e87ba4" rx="1.5"><title>2026-11 · Multi-robot &amp; mobile: 10</title></rect>
+<rect x="867.8" y="158.2" width="26.4" height="62.4" fill="#008300" rx="1.5"><title>2026-11 · Benchmarks: 46</title></rect>
+<rect x="867.8" y="156.8" width="26.4" height="0.5" fill="#6250d6" rx="1.5"><title>2026-11 · Datasets: 1</title></rect>
+<rect x="867.8" y="137.2" width="26.4" height="17.6" fill="#e34948" rx="3"><title>2026-11 · Surveys &amp; perspectives: 14</title></rect>
+<text x="881.0" y="132.2" font-size="10" fill="#52514e" text-anchor="middle">162</text>
+<text x="881.0" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/11</text>
+<rect x="904.5" y="362.6" width="26.4" height="1.4" fill="#2a78d6" rx="1.5"><title>2026-12 · Methods (by taxonomy): 1</title></rect>
+<rect x="904.5" y="358.4" width="26.4" height="2.2" fill="#eb6834" rx="1.5"><title>2026-12 · Self-improvement &amp; RSI: 3</title></rect>
+<rect x="904.5" y="352.8" width="26.4" height="3.6" fill="#1baf7a" rx="1.5"><title>2026-12 · Training RUA models: 4</title></rect>
+<rect x="904.5" y="350.0" width="26.4" height="0.8" fill="#e87ba4" rx="1.5"><title>2026-12 · Multi-robot &amp; mobile: 2</title></rect>
+<rect x="904.5" y="345.8" width="26.4" height="2.2" fill="#008300" rx="3"><title>2026-12 · Benchmarks: 3</title></rect>
+<text x="917.7" y="340.8" font-size="10" fill="#52514e" text-anchor="middle">13</text>
+<text x="917.7" y="382" font-size="10.5" fill="#7a7974" text-anchor="middle">26/12</text>
+<line x1="56" x2="936" y1="364" y2="364" stroke="#a3a29d" stroke-width="1"/>
+</svg>
