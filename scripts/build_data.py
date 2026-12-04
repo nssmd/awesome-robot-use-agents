@@ -10,7 +10,8 @@ Inputs (cache dir = $AWESOME_RUA_CACHE, default /data/v-boxiuli/awesome-rua-cach
 Repo inputs:
   data/hand_labelled.json   our 26 hand-labelled systems (exact labels from the survey)
   data/summaries.json       our one-line summaries {record_id: {"summary": ..., "stresses": ...}}
-  data/overrides.json       optional per-record manual fixes {record_id: {field: value}}
+  data/overrides.json       per-record manual fixes {record_id: {field: value}}; tags judged by hand from the
+                            abstract where the keyword rules gave "?" are stored here with tag_source "manual"
 """
 import difflib
 import json
@@ -442,6 +443,12 @@ def write_check_md():
     nc = [d for d in c["unverified"] if "not checked" in d["reason"] or "not yet fetched" in d["reason"]]
     L.append(f"\n## Not checked ({len(nc)})\n")
     L += [f"- <{d['url']}>" for d in nc] or ["- none"]
+    unk = [r for r in recs.values() if any("?" in (r.get("tags", {}).get(a) or []) for a in ("A1", "A3", "A5"))]
+    L.append(f"\n## Taxonomy tags left as \"?\" ({len(unk)})\n")
+    L.append("Judged by hand from the full abstract (or the project/demo text when there is no paper); the source gives no "
+             "information for these axes. Please send the label if you know it.\n")
+    L += [f"- `{r['id']}` {r['title']} — " + ", ".join(f"{a} ?" for a in ("A1", "A3", "A5") if "?" in (r["tags"].get(a) or []))
+          + (f" ({r['tag_note']})" if r.get("tag_note") else "") for r in unk] or ["- none"]
     open(os.path.join(ROOT, "CHECK.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 

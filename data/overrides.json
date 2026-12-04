@@ -1,0 +1,5559 @@
+{
+ "article:a bunch of robot harnesses": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "paper roundup; no single agent or interface"
+ },
+ "article:gpt 6 astra evaluation on robodojo": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "evaluation report on a benchmark; interface not described"
+ },
+ "article:gpt 6 astra on robotic manipulation": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post says same agent policy but not how it acts"
+ },
+ "article:introducing auto engineering for robotics": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "agents author skills and repair components; retain reusable skills and knowledge"
+ },
+ "arxiv:1703.06907": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception training method, no agent"
+ },
+ "arxiv:1912.01734": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of instruction-to-action demonstrations"
+ },
+ "arxiv:2010.03768": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agents act via text commands mapped to grounded actions"
+ },
+ "arxiv:2103.14127": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "grasp network; perception module"
+ },
+ "arxiv:2110.00534": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "dialogue dataset and benchmarks; no agent interface fixed"
+ },
+ "arxiv:2303.12153": {
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "L"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM selects skills from a learned library with Q-functions"
+ },
+ "arxiv:2303.14158": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only tracking and reconstruction"
+ },
+ "arxiv:2306.11706": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end policy; retrained on data it generates itself"
+ },
+ "arxiv:2306.15724": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: language planner replans skills after LLM failure explanation; fixed agent"
+ },
+ "arxiv:2307.00329": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM plans textual steps for low-level controllers; VLM monitors constraints"
+ },
+ "arxiv:2307.01928": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM planner picks next steps; works without fine-tuning"
+ },
+ "arxiv:2307.06135": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM plans high-level actions; classical path planner, no learned skills"
+ },
+ "arxiv:2308.12682": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM generates actions from a domain action set; heuristic search"
+ },
+ "arxiv:2309.16650": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception representation; no agent action layer"
+ },
+ "arxiv:2310.07263": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM generates action plans with feedback replanning"
+ },
+ "arxiv:2310.07889": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: fine-tuned LM selects a navigation action each step"
+ },
+ "arxiv:2311.07226": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "survey"
+ },
+ "arxiv:2312.08344": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only pose estimation model"
+ },
+ "arxiv:2312.08782": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: survey and meta-analysis"
+ },
+ "arxiv:2401.12963": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM instructions run by robot policies; data collected for robot learning"
+ },
+ "arxiv:2402.07872": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM selects among annotated candidate actions; no fine-tuning"
+ },
+ "arxiv:2402.08178": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of planners; no fixed agent interface or hierarchy"
+ },
+ "arxiv:2402.18796": {
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: planner calls modules incl. learned visuomotor picking"
+ },
+ "arxiv:2403.01823": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "single end-to-end policy; learns from language interventions on its rollouts"
+ },
+ "arxiv:2403.03949": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: end-to-end policy improved by RL in simulation"
+ },
+ "arxiv:2403.09227": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation benchmark and simulator"
+ },
+ "arxiv:2404.09228": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: survey"
+ },
+ "arxiv:2406.01967": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM writes reward functions; RL policy trained from them"
+ },
+ "arxiv:2406.11815": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end vision-action model; no agent decision layer"
+ },
+ "arxiv:2407.20635": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "VLM issues language tasks to a learned policy that improves from autonomous data"
+ },
+ "arxiv:2410.00371": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "failure-detection VLM module; does not act on robot"
+ },
+ "arxiv:2410.07166": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "evaluation framework for LLM modules; no robot action interface fixed"
+ },
+ "arxiv:2410.13691": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "attack paper across targets with different interfaces"
+ },
+ "arxiv:2411.00081": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark; agent interface not fixed in abstract"
+ },
+ "arxiv:2502.01536": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: end-to-end RL locomotion policy trained from its rollouts"
+ },
+ "arxiv:2502.13143": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM agent uses PointSO orientation model to output 6-DoF actions"
+ },
+ "arxiv:2503.07885": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM writes temporal-logic specifications used by control synthesis"
+ },
+ "arxiv:2503.08663": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "semantic safety benchmark and constitution generation"
+ },
+ "arxiv:2503.12533": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "L"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: Connector turns plans into commands for locomotion/manipulation skills; nothing learned online"
+ },
+ "arxiv:2506.12374": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM selects among candidate trajectories; fixed evaluator"
+ },
+ "arxiv:2507.10087": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "survey of foundation models in robotics"
+ },
+ "arxiv:2509.15155": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: end-to-end policy post-trained by autonomous practice"
+ },
+ "arxiv:2509.15965": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "RL training infrastructure, not an agent"
+ },
+ "arxiv:2603.02772": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM sets planner parameters and loss weights; recovery memory"
+ },
+ "arxiv:2603.11558": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent orchestrates learned policy primitives; policies refined on collected data"
+ },
+ "arxiv:2603.12939": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: training-free VLM planner picks actions; memory within episode only"
+ },
+ "arxiv:2604.07799": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: fixed layer dispatches versioned learned skill policies that get updated"
+ },
+ "arxiv:2604.08059": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "software-lifecycle governance of module upgrades; no agent action interface"
+ },
+ "arxiv:2604.26988": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM prompted for view selection and situation assessment feeding TAMP"
+ },
+ "arxiv:2605.10332": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: ALFWorld/EmbodiedBench action sets; skill bodies evolve, training-free"
+ },
+ "arxiv:2605.18729": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: heuristic library and long-term memory grow; no weight updates stated"
+ },
+ "arxiv:2605.18746": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agents choose which perception, locomotion or manipulation abilities to deploy"
+ },
+ "arxiv:2606.04226": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM plans sequences of skills whose preconditions are checked in simulation"
+ },
+ "arxiv:2606.08610": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agents set up sim, design rewards, train policies; reusable knowledge"
+ },
+ "arxiv:2606.10927": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end navigation model improved by real-world RL on own rollouts"
+ },
+ "arxiv:2606.28276": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "real-to-sim scene generation system; no agent"
+ },
+ "arxiv:2607.04434": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "policy benchmark; no agent layer"
+ },
+ "arxiv:2607.07459": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation world engine; no agent acting on a robot"
+ },
+ "arxiv:2607.14047": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: corrections stored in Corrective Memory and reused; acting mechanism unstated"
+ },
+ "arxiv:2607.27180": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: harnessed VLM issues an atomic skill command each step"
+ },
+ "arxiv:2608.22971": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: high-level planner selects executable skills after simulated lookahead"
+ },
+ "arxiv:2608.29896": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: main agent invokes skill interface; memory consolidation, no fine-tuning"
+ },
+ "arxiv:2608.30821": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "real-to-sim scene modeling; no robot control"
+ },
+ "arxiv:2609.08292": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "generic navigation benchmark; no fixed agent interface"
+ },
+ "arxiv:2609.08402": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: MLLM makes event-driven judgments over fixed actions; LoRA fine-tuning"
+ },
+ "arxiv:2609.08444": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM picks high-level actions; graph memory accumulates over the episode"
+ },
+ "arxiv:2609.10895": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: MLLM commits an action plan the harness executes"
+ },
+ "arxiv:2609.11225": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "agent invokes classical planning skills (PCT, EGO-Planner); hierarchical memory keeps knowledge"
+ },
+ "arxiv:2609.11737": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM agent organizations; no learned skills or action interface given"
+ },
+ "arxiv:2609.15976": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: persistent memory for VLM planners; acting interface not described"
+ },
+ "arxiv:2609.19138": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM proposes robot-tool actions; learns in context, no gradient updates"
+ },
+ "arxiv:2609.19315": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM generates symbolic actions checked by graph world model"
+ },
+ "arxiv:2609.19906": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent generates policy code; validated code kept in software archive"
+ },
+ "arxiv:2609.20056": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: high-level decisions orchestrate stochastic low-level skills; supervised retraining"
+ },
+ "arxiv:2609.20330": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "Tc"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: navigation agent explores; action interface not described"
+ },
+ "arxiv:2609.20388": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: sub-goals to local visual navigation; navigator type unstated"
+ },
+ "arxiv:2609.21229": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "data-generation pipeline; VLM extracts knowledge, does not act"
+ },
+ "arxiv:2609.21942": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "diagnosis benchmark for VLMs; no robot control interface"
+ },
+ "arxiv:2609.22538": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: planner selects parameterized skills; memory module reuses prior skill experience"
+ },
+ "arxiv:2609.23841": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: reasoners emit sensing waypoints the quadrotor flies; judge selects target"
+ },
+ "arxiv:2609.27612": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H",
+    "E"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: harness dispatches skills; RSI revises harness config, no weight updates"
+ },
+ "arxiv:2609.28530": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: persistent body model updated, weights frozen; action format unstated"
+ },
+ "arxiv:2609.30428": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM hypotheses grounded via language map; action format not described"
+ },
+ "arxiv:2609.32862": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: hierarchical atomic skills; context memory and skill system evolve"
+ },
+ "arxiv:2609.34969": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: typed selection over candidate action set; memory is within-episode"
+ },
+ "arxiv:2609.35965": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "TRISS: LLM scheduler assigns subtasks; shared memory accumulates team exploration"
+ },
+ "arxiv:2609.37583": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "fixed VLM picks subtasks and geometric strategies for fixed executor; knowledge store evolves"
+ },
+ "arxiv:2609.38905": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent guides data and updates of a learned manipulation policy"
+ },
+ "arxiv:2609.39166": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: frozen VLM chooses actions from belief; persistent object history"
+ },
+ "arxiv:2609.39915": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "H",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: Goal Agent issues adaptive goals executed by a Visuomotor Agent"
+ },
+ "arxiv:2610.01569": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "reason-act-observe SLM agent per UAV; knowledge kept as structured memory notes"
+ },
+ "arxiv:2610.02204": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "L"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: MLLM uses skill library; skills and system prompt revised"
+ },
+ "arxiv:2610.05964": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: intent mapped to robot-native gestures; long-term memory"
+ },
+ "arxiv:2610.07056": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark for behavioral cloning studies; no agent layer"
+ },
+ "arxiv:2610.07327": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: model selects typed candidate per BT node; separate system executes"
+ },
+ "arxiv:2610.07621": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "Tc"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM emits end-effector target and gripper commands to controller"
+ },
+ "arxiv:2610.07650": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: describes packet exchange, never how the edge agent acts"
+ },
+ "arxiv:2610.07969": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation data-generation engine, not a robot-acting agent"
+ },
+ "arxiv:2610.10388": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark comparing frontier agents and a π0.5 policy"
+ },
+ "arxiv:2610.12457": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: frozen model controls robot directly, action format unstated; no learning"
+ },
+ "arxiv:2610.12549": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent writes programs on robot APIs; refined programs carried sim to real"
+ },
+ "arxiv:2610.12561": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "memory benchmark; agents' action interface not fixed"
+ },
+ "arxiv:2610.12761": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLMs output symbolic task plans grounded by a verifier"
+ },
+ "arxiv:2610.12957": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "ReAct agent evaluated on BFCL function calling; weights trained by SFT and RL"
+ },
+ "arxiv:2610.13092": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "empirical study of decision models across agents; no fixed interface"
+ },
+ "arxiv:2610.13534": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: structured skill-level interface separates task reasoning from control"
+ },
+ "arxiv:2610.14224": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: harness edits recursively; action interface not described"
+ },
+ "arxiv:2610.15224": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM assigns robots parameterized subtasks; state summary rebuilt each call"
+ },
+ "arxiv:2610.15782": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: end-to-end navigation model fine-tuned on its own generated data"
+ },
+ "arxiv:2610.17089": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM selects navigation and interaction actions over an interaction graph"
+ },
+ "arxiv:2610.17657": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent calls skills executed by rule-based oracle; training-free"
+ },
+ "arxiv:2610.17881": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent configures reward and motion, trains and revises the policy from rollouts"
+ },
+ "arxiv:2610.18842": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: survey and framework of self-improvement methods"
+ },
+ "arxiv:2610.19913": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: dispatches each unit to learned policy models from a frozen registry"
+ },
+ "arxiv:2610.21586": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: framework passes point goals to X-NavDP policy; memory co-updated"
+ },
+ "arxiv:2610.22276": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "spatial perception model answering questions; no action interface"
+ },
+ "arxiv:2610.23849": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G",
+    "Tc"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end proprioceptive policies trained by RL from their own rollouts"
+ },
+ "arxiv:2610.24016": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM orchestrates perception and grasp skills; memory is within-episode only"
+ },
+ "arxiv:2610.25287": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LMs command end-effector poses directly; fixed models evaluated"
+ },
+ "arxiv:2610.26663": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of value models, not an agent interface"
+ },
+ "arxiv:2610.26848": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "LLM-as-policy; gains depend on history and reusable workspaces, action format unstated"
+ },
+ "arxiv:2610.27039": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: shared protocol specifies the agents' tool access"
+ },
+ "arxiv:2610.27045": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "survey monograph on physical AI"
+ },
+ "arxiv:2610.30043": {
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: frozen MLLM invokes executable skills run by robot policies; hierarchical memory"
+ },
+ "arxiv:2610.30197": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM planner emits validated JSON actions; fixed agent"
+ },
+ "arxiv:2610.30478": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract recommends external retrieval memory over weights; action format unstated"
+ },
+ "arxiv:2610.30587": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "local and cloud models are both agents; action interface unstated; no learning"
+ },
+ "arxiv:2610.32348": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM planner acts via motion planner, requests frames; episode memory"
+ },
+ "arxiv:2610.35051": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "meta-agent edits executable robot harnesses; model parameters fixed"
+ },
+ "arxiv:2610.35172": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract gives no action interface; memory and retry briefs accumulate"
+ },
+ "arxiv:2610.35385": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark comparing frontier agents; interface not fixed in abstract"
+ },
+ "arxiv:2610.39180": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: stored subgoal experiences; EmbodiedBench high-level action set"
+ },
+ "arxiv:2610.39446": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent picks from hybrid navigation action space; persistent spatial memory"
+ },
+ "arxiv:2610.41383": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: invokes learned skills; accepted experience drives offline policy updates"
+ },
+ "arxiv:2610.41868": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent generates programs; skills and evaluation criteria expand"
+ },
+ "arxiv:2611.02691": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract never says how the agent acts; it refines its simulation's physical parameters"
+ },
+ "arxiv:2611.03765": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark evaluating six existing embodied agents; interface not fixed"
+ },
+ "arxiv:2611.05058": {
+  "tags": {
+   "A1": [
+    "T",
+    "C"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM acts via symbolic geometry interface; online execution and policy synthesis"
+ },
+ "arxiv:2611.05320": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: coding agent writes scene, expert controller, judge; policies trained on output"
+ },
+ "arxiv:2611.08039": {
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM commands executed by learned tracker; VLM fine-tuned on trajectories"
+ },
+ "arxiv:2611.09847": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: CUA acts with fixed keyboard and mouse actions on rendered software"
+ },
+ "arxiv:2611.11509": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: MLLM direct control; improves via self-written text memories"
+ },
+ "arxiv:2611.11665": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "VLM only supplies movability priors to a classical planner"
+ },
+ "arxiv:2611.11688": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "failure monitor, no agent; its last-layer weights refit after each episode (not an agent: A5 n/a)"
+ },
+ "arxiv:2611.11690": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent chooses mixture formulations that the automated instruments dispense"
+ },
+ "arxiv:2611.11941": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: coding agent refines graph-based code; skills accumulate in the code"
+ },
+ "arxiv:2611.12139": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agents produce action plans for robotic execution; interface not described"
+ },
+ "arxiv:2611.12175": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark evaluating many embodied agents; interface not fixed"
+ },
+ "arxiv:2611.12409": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: planner selects symbolic actions with conditions; no learned policy mentioned"
+ },
+ "arxiv:2611.12654": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: model outputs typed plans executed by ROS 2 fleet; no learned skills"
+ },
+ "arxiv:2611.12983": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM stages set goals and execution details; outcomes update online memory"
+ },
+ "arxiv:2611.13039": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM planner sequences atomic skills executed by skill-conditioned VLA"
+ },
+ "arxiv:2611.13114": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent selects and executes identification methods; it does not move a robot"
+ },
+ "arxiv:2611.13732": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end action codec plus VLA policy, trained on demos"
+ },
+ "arxiv:2611.16374": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation benchmark for learned policies; no agent interface"
+ },
+ "arxiv:2611.16487": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "inference-side memory caching; abstract never says how actions are issued"
+ },
+ "arxiv:2611.16728": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: end-to-end cross-embodiment policy pretrained on demonstrations, no agent layer"
+ },
+ "arxiv:2611.16872": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: coding agents revise code policies, kept as reusable programs"
+ },
+ "arxiv:2611.17020": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "review of reliance strategies; no robot action interface"
+ },
+ "arxiv:2611.17060": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "dataset of scans and egocentric recordings; no agent"
+ },
+ "arxiv:2611.17160": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end omni model generating speech and motion; no agent decision layer"
+ },
+ "arxiv:2611.17598": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: X-Navarch deploys learned MELIOR per subtask; MELIOR adapted on twin data"
+ },
+ "arxiv:2611.17619": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "I",
+    "Tc"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: coding agents write object programs; learned hand policy, no agent control loop"
+ },
+ "arxiv:2611.18484": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "scoping review; no specific agent or action interface"
+ },
+ "arxiv:2611.19912": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent authorizes a bounded action set; evidence memory is per-episode"
+ },
+ "arxiv:2611.20100": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "H",
+    "D",
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "end-to-end decentralized VLA policies learned from human demonstrations"
+ },
+ "arxiv:2611.26971": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark for end-to-end manipulation policies; no agent layer"
+ },
+ "arxiv:2611.27467": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of frontier models; abstract does not fix an action format"
+ },
+ "arxiv:2611.27689": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: Actor acts via robot-control interface; harness refined, weights fixed"
+ },
+ "arxiv:2611.29558": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark for VLM agents; abstract does not fix how agents act"
+ },
+ "arxiv:2611.29912": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: agent picks areas/nodes, map supplies executable routes; memory reused"
+ },
+ "arxiv:2611.30047": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of 16 models; no fixed agent interface stated"
+ },
+ "arxiv:2611.31053": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: harness optimized around frozen execution policies; no weight updates"
+ },
+ "arxiv:2611.31115": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark varies 13 interfaces rather than fixing one"
+ },
+ "arxiv:2611.32186": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "L"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: VLM harness selects learned RL locomotion skills; execution feedback revises selection"
+ },
+ "arxiv:2611.32649": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: UIverse harness turns every environment into a UI the agent operates"
+ },
+ "arxiv:2611.32683": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark; evaluates several agents, does not fix the action interface"
+ },
+ "arxiv:2611.32803": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of team selection; no fixed robot action interface"
+ },
+ "arxiv:2611.33143": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of seven VLMs; no fixed action interface stated"
+ },
+ "arxiv:2611.34750": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D",
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: LLM outputs keyposes to planner; distills rules from reflection, training-free"
+ },
+ "arxiv:2611.39809": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "survey and conceptual framework; no single agent interface"
+ },
+ "arxiv:2611.40518": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "survey; no single agent or action interface"
+ },
+ "arxiv:2612.01893": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "I",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: coding agent writes Python; practice edits instructions and helpers, weights fixed"
+ },
+ "arxiv:2612.02012": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark of 11 models; abstract fixes no agent action interface"
+ },
+ "arxiv:2612.02557": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: model emits end-effector commands itself; RL post-training and distillation"
+ },
+ "arxiv:2612.03276": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "abstract: evaluated on EB-ALFRED/EB-Habitat high-level action sets; experience graph evolves"
+ },
+ "benchmark:aa robotics sim v0 1": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "coding-agent harnesses; notes, memory and code carried from practice episodes"
+ },
+ "benchmark:robowild": {
+  "tags": {
+   "A1": [
+    "T",
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: agents run in ReAct and coding-agent harnesses"
+ },
+ "benchmark:stationerybench": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark comparing an LLM agent and a VLA; interface not fixed"
+ },
+ "dataset:awesome embodied data pyramid": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "related awesome list of embodied data"
+ },
+ "dataset:datasets bot": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: dataset directory"
+ },
+ "dataset:guava agent 4b training data": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "dataset of trajectories"
+ },
+ "dataset:roboquest demonstrations": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "dataset of scripted demonstrations"
+ },
+ "dataset:show harness data": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "dataset of observation-action demonstrations"
+ },
+ "demo:akira sasaki robot dog training and design": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: coding, RL training and CAD loop; agent trains locomotion policy"
+ },
+ "demo:alpha rover robot cad around existing hardware": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "CAD design task; agent does not operate a robot"
+ },
+ "demo:andre infante fridge to sink can transfer": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: action interface is not disclosed"
+ },
+ "demo:artur ishmaev architectural painting and portrait": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post says Astra took control of the robot; interface not described"
+ },
+ "demo:axel video conditioned mobile manipulation": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: model issues end-effector or joint actions itself"
+ },
+ "demo:dhvanil camera guided brush calibration": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post shows Astra moving the arm; interface not described"
+ },
+ "demo:dmytro hrybov dexterous hand drawing": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: model generates MuJoCo setup and controller code"
+ },
+ "demo:dmytro hrybov six legged dual arm transport": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "model builds MuJoCo embodiment and writes the controller"
+ },
+ "demo:dmytro hrybov tendon hand model follow up": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulator model building only; no robot is controlled"
+ },
+ "demo:enactra madison square park reconstruction": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "scene building in Unreal Engine; no robot interaction"
+ },
+ "demo:eren chen balancing on a ball": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post gives no detail on how the model produced or drives the policy"
+ },
+ "demo:flood sung g1 cola bottle pickup": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: agent controls G1; how it acts is not stated"
+ },
+ "demo:flood sung g1 navigation": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: does not describe trajectory generation or tracking interface"
+ },
+ "demo:gpt policy eval": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "preview describes inputs and tasks, not how Astra commands the robot"
+ },
+ "demo:h four robot juggling": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: model built the MuJoCo demo; no real-time model control shown"
+ },
+ "demo:h thermalpastor g1 bicycle controller": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: Astra wrote and debugged the control code"
+ },
+ "demo:h thermalpastor g1 stair climbing failure": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: model repeatedly outputs 29 joint targets per call"
+ },
+ "demo:h thermalpastor two robot juggling": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: model orchestrates robots in MuJoCo; interface unstated"
+ },
+ "demo:hakim phun robodojo tasks": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: task clips only; control interface not stated"
+ },
+ "demo:jake fitzgerald tendon driven hand design": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "hardware design post; the model does not act on a robot"
+ },
+ "demo:jay chooi robocurve block placement puzzle insertion": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: agent requests end-effector poses through the move_to tool"
+ },
+ "demo:jay chooi robocurve roboharm": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "safety evaluation comparing three models; no single action interface"
+ },
+ "demo:jay chooi robocurve stationerybench": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: Astra outputs end-effector poses executed through IK"
+ },
+ "demo:jiafei duan tabletop control harness": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post names an LLM harness but not its action interface"
+ },
+ "demo:jiarui xu office scan to humanoid gym": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "scene reconstruction only; no robot is controlled"
+ },
+ "demo:jiawei gu humanclaw": {
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: fixed harness drives a pretrained motion generator"
+ },
+ "demo:k7agar instruction following manipulation": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "Astra plans; a fixed inverse-kinematics layer executes its targets"
+ },
+ "demo:k7agar standing a block upright": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post shows the outcome only; action interface unstated"
+ },
+ "demo:k7agar table wiping attempt": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post shows attempt only; action interface not described"
+ },
+ "demo:kaifeng zhang ethernet cable insertion": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post gives no detail on how Astra commands the robot"
+ },
+ "demo:kaifeng zhang keyboard typing": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "?"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post claims learning to type; interface and what changes unstated"
+ },
+ "demo:kingston kuan egocentric 3d hand pose": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: perception comparison only, no robot acting"
+ },
+ "demo:lingxiao guo robot demonstration real2sim": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "reconstruction task; agent does not control a robot"
+ },
+ "demo:lingxiao guo video to wuji hand retargeting": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post asks GPT-6 for real2sim and retargeting; interface unstated"
+ },
+ "demo:ludocomito color ordered stacking": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post does not say how the model acts on the robot"
+ },
+ "demo:ludocomito three layer pyramid and recovery": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background mentions system prompt and tool definitions"
+ },
+ "demo:ludovico comito carla driving planner": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: high-level planner in CARLA; output format not described"
+ },
+ "demo:markus wulfmeier robot perception evaluation": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception evaluation only; no agent action"
+ },
+ "demo:qineng wang interlocking parts and rope threading": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "demo shows solved puzzles; no detail on how Astra acts"
+ },
+ "demo:ramya iyer astra paints": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Ctx"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "VLM outputs stroke plans; failed images and written feedback carried across attempts"
+ },
+ "demo:siyuan huang articulated scene real2sim": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "real2sim scene reconstruction only; no robot is driven"
+ },
+ "demo:srinivas go1 blind stair locomotion": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: model outputs joint targets directly each call, no code"
+ },
+ "demo:srinivas go1 walking through direct actions": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "model outputs joint targets directly as structured actions each step"
+ },
+ "demo:techniahqrobot humanoid table climbing": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: clip only, no description of the control interface"
+ },
+ "demo:thijs so 101 brush painting": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "Har"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: model updates its own instructions; control mechanism not described"
+ },
+ "demo:vishal barcode flybody browser simulation": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: packages a simulator in a web page, no robot control"
+ },
+ "demo:wenli xiao tonghe zhang video conditioned robot imitation": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: Codex coding agent is prompted to drive the arm from a human video"
+ },
+ "demo:wentao zhu chengyang li sharpa pen spinning": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: agent codes Isaac Lab task and trains RL policy"
+ },
+ "demo:xiao hu dexgpt hand video retargeting": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: Astra wrote the entire tracking, retargeting and grasp pipeline"
+ },
+ "demo:yanjie ze robot hand rubik s cube": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post gives no action interface for Astra"
+ },
+ "demo:zhiyang frank dou kitchen twin": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post: Astra uses Blender tools to build assets; no robot control"
+ },
+ "demo:zhiyang frank dou wuji2 hand self righting": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "post only says Astra moved the hand from camera feedback"
+ },
+ "gh:behaviortree/behaviortree.cpp": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "generic execution library; no agent interface defined"
+ },
+ "gh:chungmin99/pyroki": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: kinematics and IK library"
+ },
+ "gh:concept-graphs/concept-graphs": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception module building 3D scene graphs"
+ },
+ "gh:facebookresearch/sam3": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only segmentation model"
+ },
+ "gh:fast-rua/making-rua-fast": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "Codex agent writes Python run by the robot.kernel execution kernel"
+ },
+ "gh:graspnet/anygrasp_sdk": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only grasp detection module"
+ },
+ "gh:horizonrobotics/embodiedgen": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation-world generator; does not control a robot"
+ },
+ "gh:hu-xiao-max/dexgpt": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "reconstruction and contact simulation environment; no agent control"
+ },
+ "gh:huggingface/lerobot": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "robot learning library"
+ },
+ "gh:idea-research/grounded-sam-2": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: perception pipeline, not a robot interface"
+ },
+ "gh:jianglongye/dexterous-astra": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: zero-shot controller scripts from Astra; harness not released"
+ },
+ "gh:kevinzakka/mink": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "kinematics library, not an agent"
+ },
+ "gh:lifelong-robot-learning/libero": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark and dataset"
+ },
+ "gh:lykycy123/robojev": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: JEV selects intent, XYZ motion and gripper commands"
+ },
+ "gh:lzr-s/flying-agent": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "README: vision model with tool calling uses flight tools"
+ },
+ "gh:nvidia-isaac/video_to_data": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "P",
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "data pipeline; its agent is explicitly not an online robot-control agent"
+ },
+ "gh:nvlabs/bundlesdf": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only tracking and reconstruction tool"
+ },
+ "gh:nvlabs/contact_graspnet": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only grasp predictor"
+ },
+ "gh:nvlabs/curobo": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "motion-planning library, not an agent"
+ },
+ "gh:nvlabs/foundationpose": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "perception-only pose estimator"
+ },
+ "gh:nvlabs/simfoundry": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation scene-generation toolkit"
+ },
+ "gh:openroboto-ai/jev-robot-control": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "README line: model comparison on xArm7; control interface not described"
+ },
+ "gh:physical-superintelligence-lab/simple": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulator testbed for learned policies"
+ },
+ "gh:pink-kinematics/pink": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "inverse-kinematics library, not an agent"
+ },
+ "gh:robocasa/robocasa": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation environment and dataset"
+ },
+ "gh:stanfordvl/behavior-1k": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulator and benchmark"
+ },
+ "gh:steerix-home/robo-jev": {
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "model emits typed decisions that a deterministic layer executes"
+ },
+ "gh:strands-labs/robots": {
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "robot tools for Strands Agents plus policy execution"
+ },
+ "gh:younghyopark/mjfit": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "simulation asset generator"
+ },
+ "learning:cmu ai agents 2026 what are agents and how do they work": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "general course lecture on AI agents, not a robot system"
+ },
+ "learning:real2sim2real": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "video walkthrough of papers"
+ },
+ "learning:stanford cs329a self improving ai agents course overview": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "course overview video, not a system"
+ },
+ "related-list:agentic robotics datawhale": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "tutorial and lab series, i.e. a related list/resource"
+ },
+ "related-list:awesome ai 3d modeling robotics": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "related awesome list"
+ },
+ "related-list:awesome astra embodied ai": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "related awesome list"
+ },
+ "related-list:awesome frontier models as robot policies": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "related awesome list"
+ },
+ "related-list:awesome real2sim": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "related awesome list"
+ },
+ "related-list:awesome robot use agent": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "source: related awesome list"
+ },
+ "report:cl o from robot use to robot dev agents": {
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "S2▷S1"
+   ],
+   "A4": [
+    "D"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "background: agent builds sim, teachers, data; post-trains deployed policies"
+ },
+ "report:flora an open model suite for scaling robotics data engines": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "video annotation and reward models; no agent acting on a robot"
+ },
+ "report:sceneagent 3d capture derived scenes with predictive physics for policy evaluation and training environments": {
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [
+    "G"
+   ],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "agentic pipeline producing simulation scenes, not robot control"
+ },
+ "report:transferring the intelligence of vlms to robotic control": {
+  "tags": {
+   "A1": [
+    "?"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "only the title is available; no method details"
+ }
+}
