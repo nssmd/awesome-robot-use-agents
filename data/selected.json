@@ -189,7 +189,7 @@
   },
   {
    "id": "arxiv:2610.30136",
-   "name": "Agentic WAM",
+   "name": "Agentic World Action Models",
    "group": "Hierarchies over learned skills",
    "date": "2026-10-21",
    "title": "Agentic World Action Models",
@@ -261,7 +261,7 @@
   },
   {
    "id": "arxiv:2610.22471",
-   "name": "GPT-6-Astra as Policy",
+   "name": "Has GPT-6-Astra Achieved Embodied Intelligence?",
    "group": "Agent harnesses and frontier models as policies",
    "date": "2026-10-15",
    "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
