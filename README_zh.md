@@ -16,7 +16,7 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 </div>
 
 
-<p align="center"><img src="assets/timeline.svg" alt="按 arXiv 首版日期统计的每月论文数" width="900"></p>
+<p align="center"><img src="assets/timeline.svg" alt="泳道时间线：按组排列的人工核对核心系统和星标最多的基准，附每月论文数" width="900"></p>
 
 ## 定义
 
@@ -29,7 +29,7 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 | **P3** | 智能体决定观察什么 | 它按需移动相机、调用感知工具、检查状态 |
 | **P4** | 改进可以发生在权重之外 | 技能、代码库、记忆乃至 harness 本身都能随经验改进 |
 
-<p align="center"><img src="assets/rua_loop.svg" alt="机器人使用智能体的一步：含模型的 harness、接口、外部世界，以及返回路径" width="900"></p>
+<p align="center"><img src="assets/rua_loop.svg" alt="机器人使用智能体的一步：含模型的 harness、接口、外部世界、返回路径，以及性质 P1 至 P4" width="900"></p>
 
 ## 分类法速览
 
@@ -41,11 +41,11 @@ Awesome Robot-Use Agents（机器人使用智能体，RUA）：收录通过工�
 | **A4 记忆与上下文** | 什么会被保留？ | H 回合历史 · D 示范 · E 经验 · L 技能或代码库 |
 | **A5 改进位置** | 什么随经验改变？ | ∅ 无 · Ctx 上下文或存储 · Har harness · W 权重 · Co 模型与 harness 共同演化 |
 
-<p align="center"><img src="assets/taxonomy_map.svg" alt="五轴分类树，附每个标签的论文数" width="900"></p>
+<p align="center"><img src="assets/taxonomy_map.svg" alt="五轴分类思维导图，附每个标签的论文数和作为示例的人工核对核心系统" width="900"></p>
 
 条目后列出 A1 · A3 · A5 标签；✔︎ 表示 26 个人工核对的核心系统。
 
-<p align="center"><img src="assets/a3_a5_heatmap.svg" alt="热力图：A5 改进位置 × A3 控制层级的论文数" width="900"></p>
+<p align="center"><img src="assets/a3_a5_heatmap.svg" alt="热力图：A5 改进位置 × A3 控制层级的论文数，附合计" width="900"></p>
 
 <details><summary>以表格查看</summary>
 
@@ -718,7 +718,7 @@ RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技�
 
 ## 基准
 
-<p align="center"><img src="assets/benchmarks.svg" alt="气泡图：各时段的基准数量，以及同时带有其他主题标签的基准" width="900"></p>
+<p align="center"><img src="assets/benchmarks.svg" alt="各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）" width="900"></p>
 
 
 <details open><summary><b>展开 135 条</b></summary>

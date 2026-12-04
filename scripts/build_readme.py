@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 TODAY = os.environ.get("AWESOME_RUA_DATE", date.today().isoformat())
 
-# categorical palette (validated reference order; light surface), shared with scripts/make_figures.py
+# categorical palette (validated reference order; light surface); the figures use their own palette in scripts/make_figures.py
 PALETTE = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
 SVG_CATS = [  # (section keys, label en, label zh)
     (("taxonomy", "foundations"), "Methods (by taxonomy)", "方法（按分类）"),
@@ -50,11 +50,11 @@ L = {
         ],
         "fig": {
             "banner": "Awesome Robot-Use Agents. An agent (model and harness) acts through an interface (tools, code, skills) on a robot and reads back tool returns and observations.",
-            "timeline": "Papers per month by first arXiv version",
-            "rua_loop": "Diagram of one robot-use agent step: harness with model, interface, world, and the return path",
-            "taxonomy_map": "Five-axis taxonomy tree with the number of papers for each label",
-            "a3_a5_heatmap": "Heat map of paper counts, A5 improvement locus by A3 control hierarchy",
-            "benchmarks": "Bubble grid of benchmarks by period and co-occurring topic tag",
+            "timeline": "Swim-lane timeline of the hand-checked core systems by group and the most-starred benchmarks, with papers per month",
+            "rua_loop": "Diagram of one robot-use agent step: harness with model, interface, world, the return path, and properties P1 to P4",
+            "taxonomy_map": "Mind-map of the five-axis taxonomy with the number of papers for each label and hand-checked core systems as examples",
+            "a3_a5_heatmap": "Heat map of paper counts, A5 improvement locus by A3 control hierarchy, with totals",
+            "benchmarks": "Benchmarks per release period, and a bubble grid of the topic tags they share",
             "leaderboard_robodojo": "Dot chart of RoboDojo official leaderboard agent entries, average score and success rate",
             "top_repos": "Bar chart of the most-starred repositories in the list",
             "open_weights": "Unit chart of open checkpoints by year, coloured by section",
@@ -109,11 +109,11 @@ L = {
         ],
         "fig": {
             "banner": "Awesome Robot-Use Agents。智能体（模型加 harness）通过接口（工具、代码、技能）操作机器人，再读回工具返回和观测。",
-            "timeline": "按 arXiv 首版日期统计的每月论文数",
-            "rua_loop": "机器人使用智能体的一步：含模型的 harness、接口、外部世界，以及返回路径",
-            "taxonomy_map": "五轴分类树，附每个标签的论文数",
-            "a3_a5_heatmap": "热力图：A5 改进位置 × A3 控制层级的论文数",
-            "benchmarks": "气泡图：各时段的基准数量，以及同时带有其他主题标签的基准",
+            "timeline": "泳道时间线：按组排列的人工核对核心系统和星标最多的基准，附每月论文数",
+            "rua_loop": "机器人使用智能体的一步：含模型的 harness、接口、外部世界、返回路径，以及性质 P1 至 P4",
+            "taxonomy_map": "五轴分类思维导图，附每个标签的论文数和作为示例的人工核对核心系统",
+            "a3_a5_heatmap": "热力图：A5 改进位置 × A3 控制层级的论文数，附合计",
+            "benchmarks": "各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）",
             "leaderboard_robodojo": "点图：RoboDojo 官方榜单上智能体条目的平均分和成功率",
             "top_repos": "条形图：列表中 GitHub 星标最多的仓库",
             "open_weights": "单位图：按年份统计的公开权重，按所属章节着色",

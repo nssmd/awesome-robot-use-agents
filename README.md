@@ -14,7 +14,7 @@ English · [中文](README_zh.md)
 </div>
 
 
-<p align="center"><img src="assets/timeline.svg" alt="Papers per month by first arXiv version" width="900"></p>
+<p align="center"><img src="assets/timeline.svg" alt="Swim-lane timeline of the hand-checked core systems by group and the most-starred benchmarks, with papers per month" width="900"></p>
 
 ## Definition
 
@@ -27,7 +27,7 @@ A robot-use agent (RUA) is a tuple (M, H, I, W): a foundation model M runs insid
 | **P3** | The agent chooses what to observe | it moves cameras, queries perception tools and checks state on demand |
 | **P4** | Improvement can live outside the weights | skills, code libraries, memory and the harness itself can improve with experience |
 
-<p align="center"><img src="assets/rua_loop.svg" alt="Diagram of one robot-use agent step: harness with model, interface, world, and the return path" width="900"></p>
+<p align="center"><img src="assets/rua_loop.svg" alt="Diagram of one robot-use agent step: harness with model, interface, world, the return path, and properties P1 to P4" width="900"></p>
 
 ## Taxonomy at a glance
 
@@ -39,11 +39,11 @@ A robot-use agent (RUA) is a tuple (M, H, I, W): a foundation model M runs insid
 | **A4 Memory & context** | What persists? | H episode history · D demonstrations · E experience · L skill or code library |
 | **A5 Improvement locus** | What changes with experience? | ∅ nothing · Ctx context or store · Har harness · W weights · Co model and harness co-evolve |
 
-<p align="center"><img src="assets/taxonomy_map.svg" alt="Five-axis taxonomy tree with the number of papers for each label" width="900"></p>
+<p align="center"><img src="assets/taxonomy_map.svg" alt="Mind-map of the five-axis taxonomy with the number of papers for each label and hand-checked core systems as examples" width="900"></p>
 
 Entries show their A1 · A3 · A5 labels; ✔︎ marks the 26 hand-checked core systems.
 
-<p align="center"><img src="assets/a3_a5_heatmap.svg" alt="Heat map of paper counts, A5 improvement locus by A3 control hierarchy" width="900"></p>
+<p align="center"><img src="assets/a3_a5_heatmap.svg" alt="Heat map of paper counts, A5 improvement locus by A3 control hierarchy, with totals" width="900"></p>
 
 <details><summary>Show the counts as a table</summary>
 
@@ -716,7 +716,7 @@ Agents whose skills, memory, harness or weights change with experience, includin
 
 ## Benchmarks
 
-<p align="center"><img src="assets/benchmarks.svg" alt="Bubble grid of benchmarks by period and co-occurring topic tag" width="900"></p>
+<p align="center"><img src="assets/benchmarks.svg" alt="Benchmarks per release period, and a bubble grid of the topic tags they share" width="900"></p>
 
 
 <details open><summary><b>Show 135 entries</b></summary>
