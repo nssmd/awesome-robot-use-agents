@@ -159,7 +159,7 @@ Back to [README](README.md).
 - [Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx · judged by hand</sub>
 - [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](https://arxiv.org/abs/2610.11322) <sub>2026-10-08 · A1 C · A3 S2 · A5 ∅</sub>
 - [SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation](https://arxiv.org/abs/2610.12457) <sub>2026-10-08 · A1 ? · A3 S2 · A5 ∅ · judged by hand</sub>
-- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · hand-checked</sub>
 - [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761) <sub>2026-10-08 · A1 T · A3 S2 · A5 ∅ · judged by hand</sub>
 - [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) <sub>2026-10-07 · A1 C · A3 S2 · A5 Ctx</sub>
 - [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409) <sub>2026-10-07 · A1 T,C · A3 S2 · A5 ∅</sub>
@@ -738,6 +738,7 @@ Back to [README](README.md).
 - [JoyInside-VLM-Agent: Product-Conditioned Multimodal Policy Learning for Embodied Agents](https://arxiv.org/abs/2610.12957) <sub>2026-10-09 · A1 T · A3 S2 · A5 W · judged by hand</sub>
 - [MAGMA-Bench: Evaluating Long-Horizon Embodied Agents under Dynamic Tasks and Execution Failures](https://arxiv.org/abs/2610.13534) <sub>2026-10-09 · A1 T · A3 S2 · A5 ∅ · judged by hand</sub>
 - [SuperNav: An Agentic Navigation System for Any Task in Any Scene](https://arxiv.org/abs/2610.12126) <sub>2026-10-08 · A1 T · A3 S2 · A5 W</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · hand-checked</sub>
 - [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761) <sub>2026-10-08 · A1 T · A3 S2 · A5 ∅ · judged by hand</sub>
 - [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409) <sub>2026-10-07 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime](https://arxiv.org/abs/2610.10787) <sub>2026-10-07 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
@@ -1000,7 +1001,7 @@ Back to [README](README.md).
 - [Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx · judged by hand</sub>
 - [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](https://arxiv.org/abs/2610.11322) <sub>2026-10-08 · A1 C · A3 S2 · A5 ∅</sub>
 - [Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement](https://arxiv.org/abs/2610.12369) <sub>2026-10-08 · A1 C,S · A3 S2→S1 · A5 Har</sub>
-- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · hand-checked</sub>
 - [RoboAware: Learning to Coordinate Embodied Skills from Counterfactual Outcomes](https://arxiv.org/abs/2610.11480) <sub>2026-10-08 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution](https://arxiv.org/abs/2610.10498) <sub>2026-10-07 · A1 C · A3 S2→S1 · A5 Co</sub>
 - [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) <sub>2026-10-07 · A1 C · A3 S2 · A5 Ctx</sub>
