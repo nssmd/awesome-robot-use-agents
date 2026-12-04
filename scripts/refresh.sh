@@ -34,5 +34,6 @@ python3 scripts/check_links.py --urls "$C/urls.txt" --out "$C/link_status.json"
 python3 scripts/fetch_leaderboards.py
 python3 scripts/build_data.py
 python3 scripts/check_overlap.py --max-ratio 0.12
+"${VIZ_PYTHON:-python3}" scripts/fetch_thumbs.py   # needs Pillow; first figure of each arXiv HTML page -> assets/thumbs/
 python3 scripts/build_readme.py
 "${VIZ_PYTHON:-python3}" scripts/make_figures.py   # needs matplotlib and scipy
