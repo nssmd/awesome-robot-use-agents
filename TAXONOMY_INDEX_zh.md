@@ -60,7 +60,7 @@
 - [Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics](https://arxiv.org/abs/2611.17549) <sub>2026-11-12 · A1 T · A3 S2 · A5 W</sub>
 - [AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents](https://arxiv.org/abs/2611.16590) <sub>2026-11-12 · A1 C · A3 S2 · A5 Ctx</sub>
 - [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) <sub>2026-11-12 · A1 T,C · A3 S2 · A5 ∅</sub>
-- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation](https://arxiv.org/abs/2611.15317) <sub>2026-11-11 · A1 C · A3 S2 · A5 ∅</sub>
 - [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) <sub>2026-11-10 · A1 T · A3 S2 · A5 Ctx</sub>
 - [Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941) <sub>2026-11-09 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
@@ -93,14 +93,14 @@
 - [TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation](https://arxiv.org/abs/2611.03584) <sub>2026-11-02 · A1 T · A3 S2 · A5 ∅</sub>
 - [Closing the Dynamics Gap through Self-Directed Robotic Interaction](https://arxiv.org/abs/2611.02691) <sub>2026-11-02 · A1 ? · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse](https://arxiv.org/abs/2611.02391) <sub>2026-11-02 · A1 C · A3 S2 · A5 W</sub>
-- [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) <sub>2026-11-01 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) <sub>2026-11-01 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback](https://arxiv.org/abs/2611.01581) <sub>2026-11-01 · A1 C · A3 S2 · A5 Har</sub>
 - [WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation](https://arxiv.org/abs/2611.00513) <sub>2026-10-31 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory](https://arxiv.org/abs/2610.42141) <sub>2026-10-30 · A1 T,C · A3 S2 · A5 W</sub>
 - [TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents](https://arxiv.org/abs/2610.41216) <sub>2026-10-30 · A1 T · A3 S2 · A5 Har</sub>
 - [SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion](https://arxiv.org/abs/2610.41844) <sub>2026-10-30 · A1 T · A3 S2 · A5 Ctx</sub>
 - [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) <sub>2026-10-30 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
-- [CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://arxiv.org/abs/2610.40799) <sub>2026-10-29 · A1 C · A3 S2 · A5 W · 人工核对</sub>
+- [CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://arxiv.org/abs/2610.40799) <sub>2026-10-29 · A1 C · A3 S2 · A5 W · 人工判定</sub>
 - [Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory](https://arxiv.org/abs/2610.39446) <sub>2026-10-29 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [EmbodiExp: Compositional Experience Transfer for Embodied Agents](https://arxiv.org/abs/2610.39180) <sub>2026-10-29 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation](https://arxiv.org/abs/2610.38388) <sub>2026-10-28 · A1 C · A3 S2 · A5 W</sub>
@@ -125,7 +125,7 @@
 - [Externalise the Memory: A Pre-Registered Study of Where an Embodied Agent's Experience Should Live](https://arxiv.org/abs/2610.30478) <sub>2026-10-21 · A1 ? · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Alpha: Systematic Fault Injection and Robustness Evaluation for LLM-Driven Embodied Manipulation](https://arxiv.org/abs/2610.30197) <sub>2026-10-21 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677) <sub>2026-10-21 · A1 T,C · A3 S2 · A5 Har</sub>
-- [Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613) <sub>2026-10-20 · A1 T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613) <sub>2026-10-20 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [JARVIS: From Visual Manuals to Autonomous Robotic Assembly](https://arxiv.org/abs/2610.27618) <sub>2026-10-20 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images](https://arxiv.org/abs/2610.28585) <sub>2026-10-20 · A1 T · A3 S2 · A5 ∅</sub>
 - [Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy](https://arxiv.org/abs/2610.26848) <sub>2026-10-19 · A1 ? · A3 S2 · A5 Ctx · 人工判定</sub>
@@ -134,7 +134,7 @@
 - [Policy Search in Code Space for Multi-Agent Pathfinding](https://arxiv.org/abs/2610.25946) <sub>2026-10-19 · A1 C · A3 S2 · A5 ∅</sub>
 - [Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114) <sub>2026-10-18 · A1 C · A3 S2 · A5 Har</sub>
 - [The Bitter Lesson Comes to Robotics](https://arxiv.org/abs/2610.25287) <sub>2026-10-18 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
-- [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅/Ctx · 人工核对</sub>
+- [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅/Ctx · 人工判定</sub>
 - [InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration](https://arxiv.org/abs/2610.23098) <sub>2026-10-16 · A1 C · A3 S2 · A5 Har</sub>
 - [Self-Building Labs](https://arxiv.org/abs/2610.23826) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅</sub>
 - [CLARO: Clutter Aware Robot Orchestrator for Open-Vocabulary Grasping using VLM Agents](https://arxiv.org/abs/2610.24016) <sub>2026-10-16 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
@@ -159,7 +159,7 @@
 - [Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](https://arxiv.org/abs/2610.11322) <sub>2026-10-08 · A1 C · A3 S2 · A5 ∅</sub>
 - [SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation](https://arxiv.org/abs/2610.12457) <sub>2026-10-08 · A1 ? · A3 S2 · A5 ∅ · 人工判定</sub>
-- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761) <sub>2026-10-08 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) <sub>2026-10-07 · A1 C · A3 S2 · A5 Ctx</sub>
 - [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409) <sub>2026-10-07 · A1 T,C · A3 S2 · A5 ∅</sub>
@@ -174,7 +174,7 @@
 - [RobotUse: Allocating Computation, Context, and Decisions](https://arxiv.org/abs/2610.04929) <sub>2026-10-04 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) <sub>2026-10-03 · A1 C · A3 S2 · A5 ∅</sub>
 - [Bridging Frontier Reasoning and Robot Execution: From Autonomous Demonstration Generation to Dense Language Supervision](https://arxiv.org/abs/2610.03615) <sub>2026-10-02 · A1 T · A3 S2 · A5 Ctx</sub>
-- [OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459) <sub>2026-10-01 · A1 N · A3 S2 · A5 ∅ · 人工核对</sub>
+- [OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459) <sub>2026-10-01 · A1 N · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.02204) <sub>2026-10-01 · A1 T · A3 S2 · A5 Har · 人工判定</sub>
 - [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) <sub>2026-10-01 · A1 C · A3 S2 · A5 W</sub>
 - [Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena](https://arxiv.org/abs/2610.00854) <sub>2026-10-01 · A1 C · A3 S2 · A5 ∅</sub>
@@ -239,7 +239,7 @@
 - [Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](https://arxiv.org/abs/2608.16590) <sub>2026-08-17 · A1 C,S · A3 S2 · A5 Ctx</sub>
 - [MistyPilot: Enabling Social-Robot Control through Multi-Agent LLM Skill Orchestration](https://arxiv.org/abs/2608.15549) <sub>2026-08-16 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments](https://arxiv.org/abs/2608.04933) <sub>2026-08-05 · A1 C · A3 S2 · A5 Ctx</sub>
-- [ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) <sub>2026-08-04 · A1 T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) <sub>2026-08-04 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Towards the Harness of Embodied Agents](https://arxiv.org/abs/2608.11246) <sub>2026-08-03 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [You Don't Need To Stay in The Loop: An Agentic Robotics Loop for Robot-Policy Improvement](https://arxiv.org/abs/2608.07555) <sub>2026-08-02 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [World Action Planner: Generalizable Robot Decision-Making with Action-Conditioned World Models](https://arxiv.org/abs/2607.27599) <sub>2026-07-30 · A1 S · A3 S2 · A5 ∅</sub>
@@ -262,8 +262,8 @@
 - [EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents](https://arxiv.org/abs/2605.10332) <sub>2026-05-11 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Robot Planning and Situation Handling with Active Perception](https://arxiv.org/abs/2604.26988) <sub>2026-04-28 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [AEROS: A Single-Agent Operating Architecture with Embodied Capability Modules](https://arxiv.org/abs/2604.07039) <sub>2026-04-08 · A1 T · A3 S2 · A5 ∅</sub>
-- [ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction](https://arxiv.org/abs/2603.26997) <sub>2026-03-27 · A1 T · A3 S2 · A5 ∅ · 人工核对</sub>
-- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) <sub>2026-03-23 · A1 C · A3 S2 · A5 Ctx · 人工核对</sub>
+- [ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction](https://arxiv.org/abs/2603.26997) <sub>2026-03-27 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
+- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) <sub>2026-03-23 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics](https://arxiv.org/abs/2603.12939) <sub>2026-03-13 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [cuRoboV2: Dynamics-Aware Motion Generation with Depth-Fused Distance Fields for High-DoF Robots](https://arxiv.org/abs/2603.05493) <sub>2026-03-05 · A1 C · A3 S2 · A5 Ctx</sub>
 - [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://arxiv.org/abs/2603.04356) <sub>2026-03-04 · A1 S · A3 S2 · A5 Ctx</sub>
@@ -300,19 +300,19 @@
 - [CoPAL: Corrective Planning of Robot Actions with Large Language Models](https://arxiv.org/abs/2310.07263) <sub>2023-10-11 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models](https://arxiv.org/abs/2309.10062) <sub>2023-09-18 · A1 C · A3 S2 · A5 ∅</sub>
 - [SayCanPay: Heuristic Planning with Large Language Models using Learnable Domain Knowledge](https://arxiv.org/abs/2308.12682) <sub>2023-08-24 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
-- [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://arxiv.org/abs/2307.05973) <sub>2023-07-12 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://arxiv.org/abs/2307.05973) <sub>2023-07-12 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning](https://arxiv.org/abs/2307.06135) <sub>2023-07-12 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [RoCo: Dialectic Multi-Robot Collaboration with Large Language Models](https://arxiv.org/abs/2307.04738) <sub>2023-07-10 · A1 C · A3 S2 · A5 ∅</sub>
 - [Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners](https://arxiv.org/abs/2307.01928) <sub>2023-07-04 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment](https://arxiv.org/abs/2307.00329) <sub>2023-07-01 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Language to Rewards for Robotic Skill Synthesis](https://arxiv.org/abs/2306.08647) <sub>2023-06-14 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning](https://arxiv.org/abs/2306.03310) <sub>2023-06-05 · A1 C · A3 S2 · A5 W</sub>
-- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) <sub>2023-05-25 · A1 C · A3 S2 · A5 Ctx · 人工核对</sub>
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) <sub>2023-05-25 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366) <sub>2023-03-20 · A1 T · A3 S2 · A5 W</sub>
 - [ChatGPT for Robotics: Design Principles and Model Abilities](https://arxiv.org/abs/2306.17582) <sub>2023-02-20 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) <sub>2022-10-06 · A1 T,C · A3 S2 · A5 Ctx</sub>
-- [ProgPrompt: Generating Situated Robot Task Plans using Large Language Models](https://arxiv.org/abs/2209.11302) <sub>2022-09-22 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
-- [Code as Policies: Language Model Programs for Embodied Control](https://arxiv.org/abs/2209.07753) <sub>2022-09-16 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [ProgPrompt: Generating Situated Robot Task Plans using Large Language Models](https://arxiv.org/abs/2209.11302) <sub>2022-09-22 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
+- [Code as Policies: Language Model Programs for Embodied Control](https://arxiv.org/abs/2209.07753) <sub>2022-09-16 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [LM-Nav: Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action](https://arxiv.org/abs/2207.04429) <sub>2022-07-10 · A1 C · A3 S2 · A5 W</sub>
 - [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) <sub>2021-07-07 · A1 C · A3 S2 · A5 W</sub>
 - [ALFWorld: Aligning Text and Embodied Environments for Interactive Learning](https://arxiv.org/abs/2010.03768) <sub>2020-10-08 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
@@ -337,7 +337,7 @@
 - [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739) <sub>2026-11-25 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
 - [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) <sub>2026-11-25 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245) <sub>2026-11-24 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
-- [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 W (S1) · 人工核对</sub>
+- [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 W (S1) · 人工判定</sub>
 - [SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal](https://arxiv.org/abs/2611.32186) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
 - [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) <sub>2026-11-24 · A1 T,S · A3 S2→S1 · A5 W</sub>
 - [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) <sub>2026-11-24 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
@@ -400,7 +400,7 @@
 - [CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots](https://arxiv.org/abs/2610.23288) <sub>2026-10-16 · A1 T,C,S · A3 S2→S1 · A5 Co</sub>
 - [An Agentic Framework for Proactive Robots with Procedural Assistance Memory](https://arxiv.org/abs/2610.21211) <sub>2026-10-15 · A1 S · A3 S2→S1 · A5 Ctx</sub>
 - [AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory](https://arxiv.org/abs/2610.21586) <sub>2026-10-15 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
-- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Towards Agentic Robots: Model, Data, Environment, and Harness](https://arxiv.org/abs/2610.20442) <sub>2026-10-14 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [MUCO: A Mani-Unit-Structured Manipulation Framework for Compositional Long-Horizon Robot Tasks](https://arxiv.org/abs/2610.19913) <sub>2026-10-14 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System](https://arxiv.org/abs/2610.19600) <sub>2026-10-14 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
@@ -425,14 +425,14 @@
 - [RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer](https://arxiv.org/abs/2610.02717) <sub>2026-10-02 · A1 T,S · A3 S2→S1 · A5 Ctx</sub>
 - [Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2610.02788) <sub>2026-10-02 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2610.03476) <sub>2026-10-02 · A1 S · A3 S2→S1 · A5 W</sub>
-- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工核对</sub>
+- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工判定</sub>
 - [DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication](https://arxiv.org/abs/2610.02161) <sub>2026-10-01 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents](https://arxiv.org/abs/2609.40306) <sub>2026-09-30 · A1 S · A3 S2→S1 · A5 Ctx</sub>
 - [NavHarness: Adaptive Goals for Agentic Vision-Language Navigation](https://arxiv.org/abs/2609.39915) <sub>2026-09-30 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
 - [MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation](https://arxiv.org/abs/2609.38078) <sub>2026-09-29 · A1 T,C,S · A3 S2→S1 · A5 Ctx</sub>
 - [Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents](https://arxiv.org/abs/2609.37810) <sub>2026-09-29 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
 - [RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
-- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工核对</sub>
+- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工判定</sub>
 - [Recursive Harness Distillation across Agents for Robot Manipulation](https://arxiv.org/abs/2609.33378) <sub>2026-09-27 · A1 S · A3 S2→S1 · A5 W</sub>
 - [RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents](https://arxiv.org/abs/2609.32862) <sub>2026-09-26 · A1 T · A3 S2→S1 · A5 Ctx · 人工判定</sub>
 - [Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) <sub>2026-09-25 · A1 S · A3 S2→S1 · A5 Ctx</sub>
@@ -489,7 +489,7 @@
 - [VLA-0: Building State-of-the-Art VLAs with Zero Modification](https://arxiv.org/abs/2510.13054) <sub>2025-10-15 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
 - [LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) <sub>2025-10-15 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization](https://arxiv.org/abs/2510.03827) <sub>2025-10-04 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
-- [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) <sub>2025-10-02 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) <sub>2025-10-02 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting](https://arxiv.org/abs/2509.22195) <sub>2025-09-26 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction](https://arxiv.org/abs/2508.05294) <sub>2025-08-07 · A1 T,N,S · A3 S2→S1 · A5 ∅</sub>
 - [ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning](https://arxiv.org/abs/2507.16815) <sub>2025-07-22 · A1 S · A3 S2→S1 · A5 W</sub>
@@ -504,7 +504,7 @@
 - [Gemini Robotics: Bringing AI into the Physical World](https://arxiv.org/abs/2503.20020) <sub>2025-03-25 · A1 S · A3 S2→S1 · A5 W</sub>
 - [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734) <sub>2025-03-18 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills](https://arxiv.org/abs/2503.12533) <sub>2025-03-16 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
-- [Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models](https://arxiv.org/abs/2502.19417) <sub>2025-02-26 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models](https://arxiv.org/abs/2502.19417) <sub>2025-02-26 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks](https://arxiv.org/abs/2412.18194) <sub>2024-12-24 · A1 S · A3 S2→S1 · A5 W</sub>
 - [π0: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) <sub>2024-10-31 · A1 S · A3 S2→S1 · A5 W</sub>
 - [EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents](https://arxiv.org/abs/2410.22662) <sub>2024-10-30 · A1 T · A3 S2→S1 · A5 ∅</sub>
@@ -520,15 +520,15 @@
 - [REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction](https://arxiv.org/abs/2306.15724) <sub>2023-06-27 · A1 T · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Text2Motion: From Natural Language Instructions to Feasible Plans](https://arxiv.org/abs/2303.12153) <sub>2023-03-21 · A1 T,S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Robot Operating System 2: Design, Architecture, and Uses In The Wild](https://arxiv.org/abs/2211.07752) <sub>2022-11-14 · A1 N · A3 S2→S1 · A5 ∅</sub>
-- [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608) <sub>2022-07-12 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
-- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691) <sub>2022-04-04 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608) <sub>2022-07-12 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
+- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691) <sub>2022-04-04 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 
 ### S1→S2 · 按需调用智能体
 
-- [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) <sub>2026-11-24 · A1 S · A3 S1→S2 · A5 ∅ · 人工核对</sub>
+- [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) <sub>2026-11-24 · A1 S · A3 S1→S2 · A5 ∅ · 人工判定</sub>
 - [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) <sub>2026-10-30 · A1 C,S · A3 S1→S2 · A5 Ctx</sub>
 - [Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use](https://arxiv.org/abs/2610.37533) <sub>2026-10-27 · A1 T · A3 S1→S2 · A5 ∅</sub>
-- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工核对</sub>
+- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工判定</sub>
 - [System1-Arena: Which Decisions Can Be Left to System 1?](https://arxiv.org/abs/2610.21244) <sub>2026-10-15 · A1 T · A3 S1→S2 · A5 ∅</sub>
 - [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) <sub>2026-10-14 · A1 T,C,S · A3 S1→S2 · A5 Har</sub>
 - [Make π0.5 Learn to Call Astra for Reliable Robot Manipulation](https://arxiv.org/abs/2610.14117) <sub>2026-10-09 · A1 S · A3 S1→S2 · A5 ∅</sub>
@@ -675,7 +675,7 @@
 - [NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning](https://arxiv.org/abs/2611.16671) <sub>2026-11-12 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [Talk to Act: A Synthetic Multi-Turn Dialogue Benchmark for Human Intent Extraction and Action Planning in Robotics](https://arxiv.org/abs/2611.17549) <sub>2026-11-12 · A1 T · A3 S2 · A5 W</sub>
 - [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) <sub>2026-11-12 · A1 T,C · A3 S2 · A5 ∅</sub>
-- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories](https://arxiv.org/abs/2611.16116) <sub>2026-11-11 · A1 T,C,N · A3 S2→S1 · A5 ∅</sub>
 - [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) <sub>2026-11-10 · A1 T · A3 S2 · A5 Ctx</sub>
 - [Large Language Model Explainability for Planning Lunar Rover Trajectories under Uncertainty](https://arxiv.org/abs/2611.13292) <sub>2026-11-09 · A1 T · A3 S2 · A5 Ctx</sub>
@@ -704,7 +704,7 @@
 - [Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use](https://arxiv.org/abs/2610.37533) <sub>2026-10-27 · A1 T · A3 S1→S2 · A5 ∅</sub>
 - [Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics](https://arxiv.org/abs/2610.35817) <sub>2026-10-26 · A1 T,S · A3 S2→S1 · A5 W</sub>
 - [OmniBrain-0: A Unified Agentic Model for Embodied Intelligence](https://arxiv.org/abs/2610.36013) <sub>2026-10-26 · A1 T · A3 S2 · A5 Har</sub>
-- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工核对</sub>
+- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工判定</sub>
 - [ThinkLocoManip: A Whole-Body Control Agentic Harness for Legged Loco-Manipulation](https://arxiv.org/abs/2610.34370) <sub>2026-10-25 · A1 T · A3 S2 · A5 ∅</sub>
 - [ReSight: Task-Driven Self-Improving Memory for Embodied Agents](https://arxiv.org/abs/2610.33487) <sub>2026-10-24 · A1 T,C · A3 S2 · A5 W</sub>
 - [LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners](https://arxiv.org/abs/2610.32348) <sub>2026-10-23 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
@@ -717,7 +717,7 @@
 - [From Reasoning to Action: Benchmarking Frontier AI Models on LIBERO-10 Robot Manipulation Tasks](https://arxiv.org/abs/2610.30051) <sub>2026-10-21 · A1 T · A3 S2 · A5 W</sub>
 - [Alpha: Systematic Fault Injection and Robustness Evaluation for LLM-Driven Embodied Manipulation](https://arxiv.org/abs/2610.30197) <sub>2026-10-21 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Toward Recursive Self-Improvement in Physical AI](https://arxiv.org/abs/2610.29677) <sub>2026-10-21 · A1 T,C · A3 S2 · A5 Har</sub>
-- [Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613) <sub>2026-10-20 · A1 T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning](https://arxiv.org/abs/2610.27613) <sub>2026-10-20 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [JARVIS: From Visual Manuals to Autonomous Robotic Assembly](https://arxiv.org/abs/2610.27618) <sub>2026-10-20 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images](https://arxiv.org/abs/2610.28585) <sub>2026-10-20 · A1 T · A3 S2 · A5 ∅</sub>
 - [Embodied Playground: A Long-Horizon Agentic Robotics Benchmark for Physical, Strategic, and Spatial Reasoning](https://arxiv.org/abs/2610.27039) <sub>2026-10-19 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
@@ -726,7 +726,7 @@
 - [CLARO: Clutter Aware Robot Orchestrator for Open-Vocabulary Grasping using VLM Agents](https://arxiv.org/abs/2610.24016) <sub>2026-10-16 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Scaling Online Exploration for Robot Agents](https://arxiv.org/abs/2610.22496) <sub>2026-10-15 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [System1-Arena: Which Decisions Can Be Left to System 1?](https://arxiv.org/abs/2610.21244) <sub>2026-10-15 · A1 T · A3 S1→S2 · A5 ∅</sub>
-- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents](https://arxiv.org/abs/2610.20474) <sub>2026-10-14 · A1 T,C,S · A3 S1→S2 · A5 Har</sub>
 - [MoCaP: Mobile Code-as-Policies for Zero-Shot Mobile Manipulation from Passive Human Videos](https://arxiv.org/abs/2610.20998) <sub>2026-10-14 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874) <sub>2026-10-13 · A1 T,S · A3 S2→S1 · A5 Ctx</sub>
@@ -738,7 +738,7 @@
 - [JoyInside-VLM-Agent: Product-Conditioned Multimodal Policy Learning for Embodied Agents](https://arxiv.org/abs/2610.12957) <sub>2026-10-09 · A1 T · A3 S2 · A5 W · 人工判定</sub>
 - [MAGMA-Bench: Evaluating Long-Horizon Embodied Agents under Dynamic Tasks and Execution Failures](https://arxiv.org/abs/2610.13534) <sub>2026-10-09 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [SuperNav: An Agentic Navigation System for Any Task in Any Scene](https://arxiv.org/abs/2610.12126) <sub>2026-10-08 · A1 T · A3 S2 · A5 W</sub>
-- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Verifier-Mediated Multi-LLM Coordination for Multi-Robot Path Planning](https://arxiv.org/abs/2610.12761) <sub>2026-10-08 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments](https://arxiv.org/abs/2610.10409) <sub>2026-10-07 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime](https://arxiv.org/abs/2610.10787) <sub>2026-10-07 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
@@ -799,7 +799,7 @@
 - [MistyPilot: Enabling Social-Robot Control through Multi-Agent LLM Skill Orchestration](https://arxiv.org/abs/2608.15549) <sub>2026-08-16 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [Evolve Vision-Language-Action Model into an Agent with On-the-fly Tool-use](https://arxiv.org/abs/2608.14047) <sub>2026-08-14 · A1 T,S · A3 S2→S1 · A5 ∅</sub>
 - [Self-Evolving Embodied Agents via Skill-Harness Evolution](https://arxiv.org/abs/2608.11350) <sub>2026-08-11 · A1 T,C · A3 S2→S1 · A5 Har</sub>
-- [ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) <sub>2026-08-04 · A1 T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [ETA: A New Agentic Paradigm for Embodied Tasks](https://arxiv.org/abs/2608.03924) <sub>2026-08-04 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Towards the Harness of Embodied Agents](https://arxiv.org/abs/2608.11246) <sub>2026-08-03 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [You Don't Need To Stay in The Loop: An Agentic Robotics Loop for Robot-Policy Improvement](https://arxiv.org/abs/2608.07555) <sub>2026-08-02 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [HumanCLAW: Can Vision-Language Models Act Through a Body?](https://arxiv.org/abs/2607.27180) <sub>2026-07-29 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
@@ -825,7 +825,7 @@
 - [EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents](https://arxiv.org/abs/2605.10332) <sub>2026-05-11 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [Robot Planning and Situation Handling with Active Perception](https://arxiv.org/abs/2604.26988) <sub>2026-04-28 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [AEROS: A Single-Agent Operating Architecture with Embodied Capability Modules](https://arxiv.org/abs/2604.07039) <sub>2026-04-08 · A1 T · A3 S2 · A5 ∅</sub>
-- [ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction](https://arxiv.org/abs/2603.26997) <sub>2026-03-27 · A1 T · A3 S2 · A5 ∅ · 人工核对</sub>
+- [ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction](https://arxiv.org/abs/2603.26997) <sub>2026-03-27 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics](https://arxiv.org/abs/2603.12939) <sub>2026-03-13 · A1 T · A3 S2 · A5 ∅ · 人工判定</sub>
 - [From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?](https://arxiv.org/abs/2603.03148) <sub>2026-03-03 · A1 T · A3 S2 · A5 Ctx</sub>
 - [Self-Evolutionary Replanning for Failure-Aware Motion Planning](https://arxiv.org/abs/2603.02772) <sub>2026-03-03 · A1 T · A3 S2 · A5 Ctx · 人工判定</sub>
@@ -922,7 +922,7 @@
 - [NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning](https://arxiv.org/abs/2611.16671) <sub>2026-11-12 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents](https://arxiv.org/abs/2611.16590) <sub>2026-11-12 · A1 C · A3 S2 · A5 Ctx</sub>
 - [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) <sub>2026-11-12 · A1 T,C · A3 S2 · A5 ∅</sub>
-- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [JustRUA: A Controlled Study of GPT-6 Robot-Use Agents](https://arxiv.org/abs/2611.16009) <sub>2026-11-11 · A1 T,C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation](https://arxiv.org/abs/2611.15317) <sub>2026-11-11 · A1 C · A3 S2 · A5 ∅</sub>
 - [Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories](https://arxiv.org/abs/2611.16116) <sub>2026-11-11 · A1 T,C,N · A3 S2→S1 · A5 ∅</sub>
 - [Flip Anything with Agentic Robotics Self-Learning](https://arxiv.org/abs/2611.11941) <sub>2026-11-09 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
@@ -946,7 +946,7 @@
 - [Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action](https://arxiv.org/abs/2611.05058) <sub>2026-11-03 · A1 T,C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation](https://arxiv.org/abs/2611.04974) <sub>2026-11-03 · A1 C · A3 S2 · A5 ∅</sub>
 - [Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse](https://arxiv.org/abs/2611.02391) <sub>2026-11-02 · A1 C · A3 S2 · A5 W</sub>
-- [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) <sub>2026-11-01 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560) <sub>2026-11-01 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback](https://arxiv.org/abs/2611.01581) <sub>2026-11-01 · A1 C · A3 S2 · A5 Har</sub>
 - [Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control](https://arxiv.org/abs/2611.01404) <sub>2026-11-01 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
 - [Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation](https://arxiv.org/abs/2611.01112) <sub>2026-10-31 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
@@ -954,7 +954,7 @@
 - [RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory](https://arxiv.org/abs/2610.42141) <sub>2026-10-30 · A1 T,C · A3 S2 · A5 W</sub>
 - [REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control](https://arxiv.org/abs/2610.42053) <sub>2026-10-30 · A1 C,S · A3 S1→S2 · A5 Ctx</sub>
 - [META-Robot: Self-Cognition and Capability Scaling in Agentic Robots](https://arxiv.org/abs/2610.41868) <sub>2026-10-30 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
-- [CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://arxiv.org/abs/2610.40799) <sub>2026-10-29 · A1 C · A3 S2 · A5 W · 人工核对</sub>
+- [CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic](https://arxiv.org/abs/2610.40799) <sub>2026-10-29 · A1 C · A3 S2 · A5 W · 人工判定</sub>
 - [Gym-Anything for Robotics: Scaling physical simulations with digital agents](https://arxiv.org/abs/2610.40565) <sub>2026-10-29 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation](https://arxiv.org/abs/2610.38388) <sub>2026-10-28 · A1 C · A3 S2 · A5 W</sub>
 - [Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation](https://arxiv.org/abs/2610.38266) <sub>2026-10-28 · A1 C · A3 S2 · A5 Har</sub>
@@ -978,7 +978,7 @@
 - [Refuses When Asked, Complies When Acting: A Runtime Safety Check for Robot Control Loops](https://arxiv.org/abs/2610.27350) <sub>2026-10-19 · A1 C · A3 S2 · A5 ∅</sub>
 - [Policy Search in Code Space for Multi-Agent Pathfinding](https://arxiv.org/abs/2610.25946) <sub>2026-10-19 · A1 C · A3 S2 · A5 ∅</sub>
 - [Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds](https://arxiv.org/abs/2610.25114) <sub>2026-10-18 · A1 C · A3 S2 · A5 Har</sub>
-- [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅/Ctx · 人工核对</sub>
+- [HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅/Ctx · 人工判定</sub>
 - [InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration](https://arxiv.org/abs/2610.23098) <sub>2026-10-16 · A1 C · A3 S2 · A5 Har</sub>
 - [CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots](https://arxiv.org/abs/2610.23288) <sub>2026-10-16 · A1 T,C,S · A3 S2→S1 · A5 Co</sub>
 - [Self-Building Labs](https://arxiv.org/abs/2610.23826) <sub>2026-10-16 · A1 C · A3 S2 · A5 ∅</sub>
@@ -1001,7 +1001,7 @@
 - [Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback](https://arxiv.org/abs/2610.12549) <sub>2026-10-08 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation](https://arxiv.org/abs/2610.11322) <sub>2026-10-08 · A1 C · A3 S2 · A5 ∅</sub>
 - [Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement](https://arxiv.org/abs/2610.12369) <sub>2026-10-08 · A1 C,S · A3 S2→S1 · A5 Har</sub>
-- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工核对</sub>
+- [RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments](https://arxiv.org/abs/2610.12424) <sub>2026-10-08 · A1 C,T · A3 S2 · A5 Ctx · 人工判定</sub>
 - [RoboAware: Learning to Coordinate Embodied Skills from Counterfactual Outcomes](https://arxiv.org/abs/2610.11480) <sub>2026-10-08 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution](https://arxiv.org/abs/2610.10498) <sub>2026-10-07 · A1 C · A3 S2→S1 · A5 Co</sub>
 - [Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies](https://arxiv.org/abs/2610.10479) <sub>2026-10-07 · A1 C · A3 S2 · A5 Ctx</sub>
@@ -1014,7 +1014,7 @@
 - [RobotUse: Allocating Computation, Context, and Decisions](https://arxiv.org/abs/2610.04929) <sub>2026-10-04 · A1 T,C · A3 S2 · A5 Ctx</sub>
 - [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) <sub>2026-10-03 · A1 C · A3 S2 · A5 ∅</sub>
 - [Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2610.02788) <sub>2026-10-02 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
-- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工核对</sub>
+- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工判定</sub>
 - [Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation](https://arxiv.org/abs/2610.01178) <sub>2026-10-01 · A1 C · A3 S2 · A5 W</sub>
 - [Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena](https://arxiv.org/abs/2610.00854) <sub>2026-10-01 · A1 C · A3 S2 · A5 ∅</sub>
 - [Code Owns the Simulation, Jev Owns the Evaluation](https://arxiv.org/abs/2610.01834) <sub>2026-10-01 · A1 C · A3 S2 · A5 Ctx</sub>
@@ -1031,7 +1031,7 @@
 - [Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents](https://arxiv.org/abs/2609.37810) <sub>2026-09-29 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
 - [Encore: Few-Shot Agentic Discovery of Manipulation Strategies](https://arxiv.org/abs/2609.37359) <sub>2026-09-29 · A1 T,C · A3 S2 · A5 W</sub>
 - [RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
-- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工核对</sub>
+- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工判定</sub>
 - [SkillWeaver: Agentic Exploration over Neural Interaction Skills for Scalable Robot Data Generation](https://arxiv.org/abs/2609.36171) <sub>2026-09-28 · A1 C,S · A3 S2 · A5 W</sub>
 - [KPI: A Promptable Kernel for Physical Interaction on Humanoids](https://arxiv.org/abs/2609.36151) <sub>2026-09-28 · A1 C · A3 S2 · A5 ∅</sub>
 - [RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers](https://arxiv.org/abs/2609.34210) <sub>2026-09-28 · A1 C · A3 S2 · A5 ∅</sub>
@@ -1080,7 +1080,7 @@
 - [NIMO Controller: a self-driving laboratory orchestrator based on the Model Context Protocol](https://arxiv.org/abs/2605.15227) <sub>2026-05-13 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models](https://arxiv.org/abs/2605.13119) <sub>2026-05-13 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models](https://arxiv.org/abs/2603.28301) <sub>2026-03-30 · A1 C,S · A3 S2→S1 · A5 W</sub>
-- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) <sub>2026-03-23 · A1 C · A3 S2 · A5 Ctx · 人工核对</sub>
+- [CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation](https://arxiv.org/abs/2603.22435) <sub>2026-03-23 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [cuRoboV2: Dynamics-Aware Motion Generation with Depth-Fused Distance Fields for High-DoF Robots](https://arxiv.org/abs/2603.05493) <sub>2026-03-05 · A1 C · A3 S2 · A5 Ctx</sub>
 - [ALRM: Agentic LLM for Robotic Manipulation](https://arxiv.org/abs/2601.19510) <sub>2026-01-27 · A1 C · A3 S2 · A5 ∅</sub>
 - [MAESTRO: Orchestrating Robotics Modules with Coding Agents for Zero-Shot Generalist Robots](https://arxiv.org/abs/2511.00917) <sub>2025-11-02 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
@@ -1105,18 +1105,18 @@
 - [Foundation Models in Robotics: Applications, Challenges, and the Future](https://arxiv.org/abs/2312.07843) <sub>2023-12-13 · A1 C · A3 S2 · A5 ∅</sub>
 - [Deploying and Evaluating LLMs to Program Service Mobile Robots](https://arxiv.org/abs/2311.11183) <sub>2023-11-18 · A1 C · A3 S2 · A5 ∅</sub>
 - [Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections](https://arxiv.org/abs/2311.10678) <sub>2023-11-17 · A1 T,C · A3 S2 · A5 W</sub>
-- [Eureka: Human-Level Reward Design via Coding Large Language Models](https://arxiv.org/abs/2310.12931) <sub>2023-10-19 · A1 C · A3 S1 trained · A5 Ctx · 人工核对</sub>
+- [Eureka: Human-Level Reward Design via Coding Large Language Models](https://arxiv.org/abs/2310.12931) <sub>2023-10-19 · A1 C · A3 S1 trained · A5 Ctx · 人工判定</sub>
 - [Creative Robot Tool Use with Large Language Models](https://arxiv.org/abs/2310.13065) <sub>2023-10-19 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models](https://arxiv.org/abs/2309.10062) <sub>2023-09-18 · A1 C · A3 S2 · A5 ∅</sub>
-- [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://arxiv.org/abs/2307.05973) <sub>2023-07-12 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models](https://arxiv.org/abs/2307.05973) <sub>2023-07-12 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [RoCo: Dialectic Multi-Robot Collaboration with Large Language Models](https://arxiv.org/abs/2307.04738) <sub>2023-07-10 · A1 C · A3 S2 · A5 ∅</sub>
 - [Language to Rewards for Robotic Skill Synthesis](https://arxiv.org/abs/2306.08647) <sub>2023-06-14 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning](https://arxiv.org/abs/2306.03310) <sub>2023-06-05 · A1 C · A3 S2 · A5 W</sub>
-- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) <sub>2023-05-25 · A1 C · A3 S2 · A5 Ctx · 人工核对</sub>
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291) <sub>2023-05-25 · A1 C · A3 S2 · A5 Ctx · 人工判定</sub>
 - [ChatGPT for Robotics: Design Principles and Model Abilities](https://arxiv.org/abs/2306.17582) <sub>2023-02-20 · A1 T,C · A3 S2 · A5 ∅</sub>
 - [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) <sub>2022-10-06 · A1 T,C · A3 S2 · A5 Ctx</sub>
-- [ProgPrompt: Generating Situated Robot Task Plans using Large Language Models](https://arxiv.org/abs/2209.11302) <sub>2022-09-22 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
-- [Code as Policies: Language Model Programs for Embodied Control](https://arxiv.org/abs/2209.07753) <sub>2022-09-16 · A1 C · A3 S2 · A5 ∅ · 人工核对</sub>
+- [ProgPrompt: Generating Situated Robot Task Plans using Large Language Models](https://arxiv.org/abs/2209.11302) <sub>2022-09-22 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
+- [Code as Policies: Language Model Programs for Embodied Control](https://arxiv.org/abs/2209.07753) <sub>2022-09-16 · A1 C · A3 S2 · A5 ∅ · 人工判定</sub>
 - [LM-Nav: Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action](https://arxiv.org/abs/2207.04429) <sub>2022-07-10 · A1 C · A3 S2 · A5 W</sub>
 - [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) <sub>2021-07-07 · A1 C · A3 S2 · A5 W</sub>
 
@@ -1130,7 +1130,7 @@
 - [Compounding Physical RSI: Turning Execution Failure into Inherited Capability](https://arxiv.org/abs/2611.06654) <sub>2026-11-04 · A1 N · A3 S2 · A5 Har</sub>
 - [Natural-Language to Nav2: Operational Policies for Costmap-Based Navigation](https://arxiv.org/abs/2610.32633) <sub>2026-10-23 · A1 N · A3 S2 · A5 ∅</sub>
 - [RoboBugBench: Benchmarking Automated Repair of Real Robot Software Under an Audited Behavioral Oracle](https://arxiv.org/abs/2610.16369) <sub>2026-10-12 · A1 N · A3 S2 · A5 ∅</sub>
-- [OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459) <sub>2026-10-01 · A1 N · A3 S2 · A5 ∅ · 人工核对</sub>
+- [OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459) <sub>2026-10-01 · A1 N · A3 S2 · A5 ∅ · 人工判定</sub>
 - [CodeActionBench: Evaluating Agentic Code-as-Policy for Embodied Manipulation](https://arxiv.org/abs/2609.33807) <sub>2026-09-27 · A1 T,C,N · A3 S2 · A5 W</sub>
 - [VABench: Measuring Embodied Spatial Intelligence through Visual Demonstrations, Active Perception, and Metric Control](https://arxiv.org/abs/2609.19554) <sub>2026-09-17 · A1 N · A3 S2 · A5 ∅</sub>
 - [From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation](https://arxiv.org/abs/2609.19413) <sub>2026-09-16 · A1 N · A3 S2 · A5 ∅</sub>
@@ -1164,9 +1164,9 @@
 - [RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739) <sub>2026-11-25 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
 - [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) <sub>2026-11-25 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) <sub>2026-11-24 · A1 S · A3 S2 · A5 ∅</sub>
-- [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) <sub>2026-11-24 · A1 S · A3 S1→S2 · A5 ∅ · 人工核对</sub>
+- [Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) <sub>2026-11-24 · A1 S · A3 S1→S2 · A5 ∅ · 人工判定</sub>
 - [VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245) <sub>2026-11-24 · A1 T,C,S · A3 S2→S1 · A5 ∅</sub>
-- [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 W (S1) · 人工核对</sub>
+- [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 W (S1) · 人工判定</sub>
 - [SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal](https://arxiv.org/abs/2611.32186) <sub>2026-11-24 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
 - [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016) <sub>2026-11-24 · A1 T,S · A3 S2→S1 · A5 W</sub>
 - [RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) <sub>2026-11-24 · A1 C,N,S · A3 S2 · A5 W</sub>
@@ -1216,7 +1216,7 @@
 - [Gym-Anything for Robotics: Scaling physical simulations with digital agents](https://arxiv.org/abs/2610.40565) <sub>2026-10-29 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [RobotAgentBench: Towards Open-world Robot Autonomy](https://arxiv.org/abs/2610.34649) <sub>2026-10-26 · A1 S · A3 S2→S1 · A5 Har</sub>
 - [Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics](https://arxiv.org/abs/2610.35817) <sub>2026-10-26 · A1 T,S · A3 S2→S1 · A5 W</sub>
-- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工核对</sub>
+- [RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies](https://arxiv.org/abs/2610.35604) <sub>2026-10-26 · A1 S,T · A3 S1→S2 · A5 Har · 人工判定</sub>
 - [Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy](https://arxiv.org/abs/2610.35832) <sub>2026-10-26 · A1 S · A3 S2→S1 · A5 W</sub>
 - [RoboDuo: Attempt, Check and Atomic Recovery through Code for Vision-Language-Action Models](https://arxiv.org/abs/2610.34108) <sub>2026-10-25 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
 - [FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies](https://arxiv.org/abs/2610.31427) <sub>2026-10-22 · A1 S · A3 S2→S1 · A5 Ctx</sub>
@@ -1231,7 +1231,7 @@
 - [CarryOn: A Dual-Loop Harness for Personalized and Reliable Robot Assistance](https://arxiv.org/abs/2610.21453) <sub>2026-10-15 · A1 S · A3 S2▷S1 · A5 W</sub>
 - [An Agentic Framework for Proactive Robots with Procedural Assistance Memory](https://arxiv.org/abs/2610.21211) <sub>2026-10-15 · A1 S · A3 S2→S1 · A5 Ctx</sub>
 - [AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory](https://arxiv.org/abs/2610.21586) <sub>2026-10-15 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
-- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Has GPT-6-Astra Achieved Embodied Intelligence?](https://arxiv.org/abs/2610.22471) <sub>2026-10-15 · A1 S,T · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Towards Agentic Robots: Model, Data, Environment, and Harness](https://arxiv.org/abs/2610.20442) <sub>2026-10-14 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [MUCO: A Mani-Unit-Structured Manipulation Framework for Compositional Long-Horizon Robot Tasks](https://arxiv.org/abs/2610.19913) <sub>2026-10-14 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [ACRO: Actor-Critic Rollout Orchestration](https://arxiv.org/abs/2610.19677) <sub>2026-10-14 · A1 S · A3 S2▷S1 · A5 ∅</sub>
@@ -1256,7 +1256,7 @@
 - [RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer](https://arxiv.org/abs/2610.02717) <sub>2026-10-02 · A1 T,S · A3 S2→S1 · A5 Ctx</sub>
 - [Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2610.02788) <sub>2026-10-02 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2610.03476) <sub>2026-10-02 · A1 S · A3 S2→S1 · A5 W</sub>
-- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工核对</sub>
+- [Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) <sub>2026-10-01 · A1 C,S · A3 S2→S1 · A5 W (4B) · 人工判定</sub>
 - [DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication](https://arxiv.org/abs/2610.02161) <sub>2026-10-01 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents](https://arxiv.org/abs/2609.40306) <sub>2026-09-30 · A1 S · A3 S2→S1 · A5 Ctx</sub>
 - [NavHarness: Adaptive Goals for Agentic Vision-Language Navigation](https://arxiv.org/abs/2609.39915) <sub>2026-09-30 · A1 S · A3 S2→S1 · A5 Ctx · 人工判定</sub>
@@ -1264,7 +1264,7 @@
 - [MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation](https://arxiv.org/abs/2609.38078) <sub>2026-09-29 · A1 T,C,S · A3 S2→S1 · A5 Ctx</sub>
 - [Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents](https://arxiv.org/abs/2609.37810) <sub>2026-09-29 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
 - [RoboICL: Embodied In-Context Learning with GPT-6 Astra](https://arxiv.org/abs/2609.34261) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
-- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工核对</sub>
+- [Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence](https://arxiv.org/abs/2609.35432) <sub>2026-09-28 · A1 C,S · A3 S2→S1 · A5 Co · 人工判定</sub>
 - [SkillWeaver: Agentic Exploration over Neural Interaction Skills for Scalable Robot Data Generation](https://arxiv.org/abs/2609.36171) <sub>2026-09-28 · A1 C,S · A3 S2 · A5 W</sub>
 - [Recursive Harness Distillation across Agents for Robot Manipulation](https://arxiv.org/abs/2609.33378) <sub>2026-09-27 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models](https://arxiv.org/abs/2609.32069) <sub>2026-09-25 · A1 S · A3 S2→S1 · A5 Ctx</sub>
@@ -1321,7 +1321,7 @@
 - [VLA-0: Building State-of-the-Art VLAs with Zero Modification](https://arxiv.org/abs/2510.13054) <sub>2025-10-15 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
 - [LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) <sub>2025-10-15 · A1 S · A3 S2→S1 · A5 ∅</sub>
 - [LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization](https://arxiv.org/abs/2510.03827) <sub>2025-10-04 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
-- [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) <sub>2025-10-02 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer](https://arxiv.org/abs/2510.03342) <sub>2025-10-02 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting](https://arxiv.org/abs/2509.22195) <sub>2025-09-26 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction](https://arxiv.org/abs/2508.05294) <sub>2025-08-07 · A1 T,N,S · A3 S2→S1 · A5 ∅</sub>
 - [ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning](https://arxiv.org/abs/2507.16815) <sub>2025-07-22 · A1 S · A3 S2→S1 · A5 W</sub>
@@ -1335,7 +1335,7 @@
 - [Gemini Robotics: Bringing AI into the Physical World](https://arxiv.org/abs/2503.20020) <sub>2025-03-25 · A1 S · A3 S2→S1 · A5 W</sub>
 - [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734) <sub>2025-03-18 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills](https://arxiv.org/abs/2503.12533) <sub>2025-03-16 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
-- [Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models](https://arxiv.org/abs/2502.19417) <sub>2025-02-26 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models](https://arxiv.org/abs/2502.19417) <sub>2025-02-26 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 - [VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks](https://arxiv.org/abs/2412.18194) <sub>2024-12-24 · A1 S · A3 S2→S1 · A5 W</sub>
 - [π0: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) <sub>2024-10-31 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Autonomous Improvement of Instruction Following Skills via Foundation Models](https://arxiv.org/abs/2407.20635) <sub>2024-07-30 · A1 S · A3 S2→S1 · A5 W · 人工判定</sub>
@@ -1347,8 +1347,8 @@
 - [AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents](https://arxiv.org/abs/2401.12963) <sub>2024-01-23 · A1 S · A3 S2→S1 · A5 W · 人工判定</sub>
 - [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/abs/2307.15818) <sub>2023-07-28 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Text2Motion: From Natural Language Instructions to Feasible Plans](https://arxiv.org/abs/2303.12153) <sub>2023-03-21 · A1 T,S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
-- [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608) <sub>2022-07-12 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
-- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691) <sub>2022-04-04 · A1 S · A3 S2→S1 · A5 ∅ · 人工核对</sub>
+- [Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608) <sub>2022-07-12 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
+- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691) <sub>2022-04-04 · A1 S · A3 S2→S1 · A5 ∅ · 人工判定</sub>
 
 ### ? · 摘要中无法判断
 

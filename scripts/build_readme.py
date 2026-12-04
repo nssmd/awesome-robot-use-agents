@@ -5,7 +5,7 @@
 
 Never edit README.md by hand: edit data/*.json (or the strings below) and rebuild.
 Figures in assets/ are drawn by scripts/make_figures.py from the same data.
-Inputs: data/papers.json, data/core_systems.md (verbatim hand-labelled tables),
+Inputs: data/papers.json, data/selected.json (hand-picked influential works),
         data/leaderboard.json (numbers quoted from papers / official leaderboards),
         assets/thumbs/<arxiv id>.webp (first figure of each paper, from scripts/fetch_thumbs.py).
 """
@@ -48,21 +48,21 @@ L = {
                   "and by topic, together with leaderboard results and a format for reporting evaluations. "
                   "Last updated {today}."),
         "nav_groups": [
-            ("Overview", ["definition", "taxonomy", "core"]),
+            ("Overview", ["definition", "taxonomy", "selected"]),
             ("Papers", ["papers", "selfimprove", "training", "safety", "multirobot", "surveys"]),
             ("Evaluation", ["benchmarks", "leaderboard", "report"]),
             ("Resources", ["weights", "tools", "datasets", "articles", "demos", "gallery"]),
         ],
-        "nav_short": {"definition": "Definition", "taxonomy": "Taxonomy", "core": "Core Systems", "papers": "By Taxonomy",
+        "nav_short": {"definition": "Definition", "taxonomy": "Taxonomy", "selected": "Selected Works", "papers": "By Taxonomy",
                       "selfimprove": "Self-Improvement", "training": "Training", "safety": "Safety",
                       "multirobot": "Multi-Robot and Mobile", "surveys": "Surveys", "benchmarks": "Benchmarks",
                       "leaderboard": "Leaderboards", "report": "Reporting", "weights": "Weights",
                       "tools": "Harnesses and Tools", "datasets": "Datasets", "articles": "Articles", "demos": "Demos", "gallery": "Figure Gallery"},
         "fig": {
             "banner": "Awesome Robot-Use Agents. An agent (model and harness) acts through an interface (tools, code, skills) on a robot and reads back tool returns and observations.",
-            "timeline": "Swim-lane timeline of the hand-checked core systems by group and the most-starred benchmarks, with papers per month",
+            "timeline": "Swim-lane timeline of the selected works by group and the most-starred benchmarks, with papers per month",
             "rua_loop": "Diagram of one robot-use agent step: harness with model, interface, world, the return path, and properties P1 to P4",
-            "taxonomy_map": "Mind-map of the five-axis taxonomy with the number of papers for each label and hand-checked core systems as examples",
+            "taxonomy_map": "Mind-map of the five-axis taxonomy with the number of papers for each label and selected works as examples",
             "a3_a5_heatmap": "Heat map of paper counts, A5 improvement locus by A3 control hierarchy, with totals",
             "benchmarks": "Benchmarks per release period, and a bubble grid of the topic tags they share",
             "leaderboard_robodojo": "Dumbbell chart of the RoboDojo official leaderboard agent entries, average score and success rate",
@@ -70,7 +70,7 @@ L = {
             "open_weights": "Unit chart of open checkpoints by year, coloured by section",
         },
         "matrix_table": "Counts as a table",
-        "h": {"definition": "Definition", "taxonomy": "Taxonomy", "core": "Core Systems",
+        "h": {"definition": "Definition", "taxonomy": "Taxonomy", "selected": "Selected Works",
               "papers": "Papers by Taxonomy", "selfimprove": "Self-Improvement and RSI", "training": "Training Open RUA Models",
               "safety": "Safety and Recovery", "multirobot": "Multi-Robot and Mobile Systems", "benchmarks": "Benchmarks",
               "leaderboard": "Leaderboards", "weights": "Open Models and Weights", "tools": "Open-Source Harnesses and Tools",
@@ -119,8 +119,7 @@ L = {
         "blog_cols": "| Title | Author | Date | Type | Summary |",
         "demos_cols": "| Demonstration | Date | Platform | Task | Description | Links |",
         "report_intro": "Give the information level and the metric with every number:",
-        "core_intro": "Systems whose taxonomy labels were checked by hand against the paper, grouped by design.",
-        "decision": "Decision model", "evaluated": "Evaluated on",
+        "selected_intro": "Influential works picked from the whole list, grouped by design.",
         "lk": {"paper": "Paper", "pdf": "PDF", "code": "Code", "project": "Project", "weights": "Weights", "dataset": "Data",
                "leaderboard": "Leaderboard", "article": "Blog", "post": "Post", "video": "Video"},
         "gallery_intro": "First figure of every listed arXiv paper that has an HTML version, newest first. Back to [README](README.md).",
@@ -132,20 +131,20 @@ L = {
                   "{n_w} 个公开模型权重和 {n_demo} 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。"
                   "最近更新：{today}。"),
         "nav_groups": [
-            ("概览", ["definition", "taxonomy", "core"]),
+            ("概览", ["definition", "taxonomy", "selected"]),
             ("论文", ["papers", "selfimprove", "training", "safety", "multirobot", "surveys"]),
             ("评测", ["benchmarks", "leaderboard", "report"]),
             ("资源", ["weights", "tools", "datasets", "articles", "demos", "gallery"]),
         ],
-        "nav_short": {"definition": "定义", "taxonomy": "分类法", "core": "核心系统", "papers": "按分类", "selfimprove": "自我改进",
+        "nav_short": {"definition": "定义", "taxonomy": "分类法", "selected": "精选工作", "papers": "按分类", "selfimprove": "自我改进",
                       "training": "训练", "safety": "安全", "multirobot": "多机器人与移动平台", "surveys": "综述",
                       "benchmarks": "基准", "leaderboard": "排行榜", "report": "报告方式", "weights": "权重",
                       "tools": "Harness 与工具", "datasets": "数据集", "articles": "文章", "demos": "演示", "gallery": "论文图集"},
         "fig": {
             "banner": "Awesome Robot-Use Agents。智能体（模型加 harness）通过接口（工具、代码、技能）操作机器人，再读回工具返回和观测。",
-            "timeline": "泳道时间线：按组排列的人工核对核心系统和星标最多的基准，附每月论文数",
+            "timeline": "泳道时间线：按组排列的精选工作和星标最多的基准，附每月论文数",
             "rua_loop": "机器人使用智能体的一步：含模型的 harness、接口、外部世界、返回路径，以及性质 P1 至 P4",
-            "taxonomy_map": "五轴分类思维导图，附每个标签的论文数和作为示例的人工核对核心系统",
+            "taxonomy_map": "五轴分类思维导图，附每个标签的论文数和作为示例的精选工作",
             "a3_a5_heatmap": "热力图：A5 改进位置 × A3 控制层级的论文数，附合计",
             "benchmarks": "各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）",
             "leaderboard_robodojo": "哑铃图：RoboDojo 官方榜单上智能体条目的平均分和成功率",
@@ -153,7 +152,7 @@ L = {
             "open_weights": "单位图：按年份统计的公开权重，按所属章节着色",
         },
         "matrix_table": "以表格查看计数",
-        "h": {"definition": "定义", "taxonomy": "分类法", "core": "核心系统", "papers": "按分类法组织的论文",
+        "h": {"definition": "定义", "taxonomy": "分类法", "selected": "精选工作", "papers": "按分类法组织的论文",
               "selfimprove": "自我改进与 RSI", "training": "训练开放 RUA 模型", "safety": "安全与恢复", "multirobot": "多机器人与移动平台",
               "benchmarks": "基准", "leaderboard": "排行榜", "weights": "开放模型与权重", "tools": "开源 Harness 与工具",
               "datasets": "数据集", "articles": "文章与观点", "demos": "社区演示", "surveys": "相关综述", "report": "如何报告结果",
@@ -199,8 +198,7 @@ L = {
         "blog_cols": "| 标题 | 作者 | 日期 | 类型 | 简介 |",
         "demos_cols": "| 演示 | 日期 | 平台 | 任务 | 内容 | 链接 |",
         "report_intro": "每个数字都注明信息等级和指标：",
-        "core_intro": "分类标签经人工对照论文核对的系统，按设计方式分组。",
-        "decision": "决策模型", "evaluated": "评测",
+        "selected_intro": "从全部条目中挑选的有影响力的工作，按设计方式分组。",
         "lk": {"paper": "论文", "pdf": "PDF", "code": "代码", "project": "主页", "weights": "权重", "dataset": "数据",
                "leaderboard": "榜单", "article": "文章", "post": "帖子", "video": "视频"},
         "gallery_intro": "列表中每篇有 HTML 版本的 arXiv 论文的第一张图，按日期从新到旧排列。返回 [README](README_zh.md)。",
@@ -488,59 +486,29 @@ def heading(level, text):
     return f"{'#' * level} {text}\n"
 
 
-# ---------------------------------------------------------------- core systems
-CORE_ZH = {
-    "Precursors: language-model planning and program synthesis": "先导工作：语言模型规划与程序合成",
-    "Hierarchical reasoning over learned skills": "基于学习技能的分层推理",
-    "Agent harnesses over primitives": "基于原语的智能体 harness",
-    "Native-stack and infrastructure layers": "原生软件栈与基础设施层",
-    "Self-improving and trained robot-use agents": "自我改进与经训练的机器人使用智能体",
-}
-CORE_EN = {
-    "Precursors: language-model planning and program synthesis": "Precursors: Language-Model Planning and Program Synthesis",
-    "Hierarchical reasoning over learned skills": "Hierarchical Reasoning over Learned Skills",
-    "Agent harnesses over primitives": "Agent Harnesses over Primitives",
-    "Native-stack and infrastructure layers": "Native-Stack and Infrastructure Layers",
-    "Self-improving and trained robot-use agents": "Self-Improving and Trained Robot-Use Agents",
+# ---------------------------------------------------------------- selected works
+SELECTED_ZH = {
+    "Language-model planning and programs": "语言模型规划与程序",
+    "Hierarchies over learned skills": "基于学习技能的分层系统",
+    "Agent harnesses and frontier models as policies": "智能体 harness 与前沿模型直接作为策略",
+    "Self-improving robot-use agents": "自我改进的机器人使用智能体",
 }
 
 
-def parse_core(core_md):
-    """data/core_systems.md -> [(group, [row dict])]; label cells are kept verbatim."""
-    groups = []
-    for line in core_md.splitlines():
-        if line.startswith("### "):
-            groups.append((line[4:].strip(), []))
-        elif line.startswith("| [") and groups:
-            cells = [c.strip() for c in line.strip().strip("|").split("|")]
-            m = re.match(r"\[([^\]]+)\]\(([^)]+)\)", cells[0])
-            groups[-1][1].append({"name": m.group(1), "url": m.group(2), "year": cells[1], "model": cells[2],
-                                  "A1": cells[3], "A2": cells[4], "A3": cells[5], "A4": cells[6], "A5": cells[7],
-                                  "eval": cells[8]})
-    return groups
+def load_selected():
+    """data/selected.json: hand-picked influential works (id, short name, group)."""
+    return json.load(open(os.path.join(DATA, "selected.json"), encoding="utf-8"))
 
 
-def core_section(lang, core_md, recs):
-    S = L[lang]
-    by_url = {}
-    for r in recs:
-        for v in r.get("links", {}).values():
-            for u in ([v] if isinstance(v, str) else v):
-                by_url.setdefault(u.rstrip("/").lower(), r)
-    md = []
-    for g, rows in parse_core(core_md):
-        md.append(heading(3, CORE_ZH[g] if lang == "zh" else CORE_EN[g]))
-        out = []
-        for c in rows:
-            r = by_url.get(c["url"].rstrip("/").lower(), {"links": {"paper": c["url"]}, "title": c["name"]})
-            labels = " · ".join(f"{a} {c[a]}" for a in ("A1", "A2", "A3", "A4", "A5"))
-            cl = ": " if lang == "en" else "："
-            meta = f"{h(c['year'])} · {S['decision']}{cl}{h(c['model'])} · {S['evaluated']}{cl}{h(c['eval'])}"
-            title = f"<b>{h(c['name'])}</b>" + (f" · {h(r['title'])}" if r.get("title") and r["title"] != c["name"] else "")
-            right = (f"{title}<br><sub>{meta}</sub><br>{h(summary(r, lang))}<br>"
-                     f"<sub>{links_html(r, lang)} &nbsp; {h(labels)}</sub>")
-            out.append(f"<tr>{cell_img(r)}<td>{right}</td></tr>")
-        md.append("<table>\n" + "\n".join(out) + "\n</table>\n")
+def selected_section(lang, sel, recs):
+    by_id = {r["id"]: r for r in recs}
+    md = [L[lang]["selected_intro"] + "\n"]
+    for g in sel["groups"]:
+        rs = sort_date([by_id[w["id"]] for w in sel["works"] if w["group"] == g and w["id"] in by_id])
+        if not rs:
+            continue
+        md.append(heading(3, SELECTED_ZH[g] if lang == "zh" else g))
+        md.append(entry_table(rs, lang, collapse_over=99))
     return md
 
 
@@ -615,11 +583,11 @@ def leaderboard_section(lang, lb, recs):
 
 # ---------------------------------------------------------------- README
 INDEX_OUT = {}
-SRC_MARK = {"en": {"hand": " · hand-checked", "manual": " · judged by hand"},
-            "zh": {"hand": " · 人工核对", "manual": " · 人工判定"}}
+SRC_MARK = {"en": {"hand": " · judged by hand", "manual": " · judged by hand"},
+            "zh": {"hand": " · 人工判定", "manual": " · 人工判定"}}
 
 
-def build(lang, recs, leaderboard, core_md):
+def build(lang, recs, leaderboard, sel):
     S = L[lang]
     H = S["h"]
     papers = [r for r in recs if r["type"] in ("paper", "report")]
@@ -673,9 +641,9 @@ def build(lang, recs, leaderboard, core_md):
         md.append(f"| **{a5}** | " + " | ".join(str(x) for x in row) + f" | {sum(row)} |")
     md.append("\n</details>\n")
 
-    # Core systems
-    md.append(heading(2, H["core"]))
-    md += core_section(lang, core_md, recs)
+    # Selected works
+    md.append(heading(2, H["selected"]))
+    md += selected_section(lang, sel, recs)
 
     # Papers by taxonomy
     md.append(heading(2, H["papers"]))
@@ -859,14 +827,14 @@ def main():
         r["title"] = re.sub(r"\$([^$]*)\$", lambda m: re.sub(r"\^\{?2\}?", "²", re.sub(r"_\{?([^}]*)\}?", r"\1", m.group(1))), r["title"])
     lb_path = os.path.join(DATA, "leaderboard.json")
     lb = json.load(open(lb_path)) if os.path.exists(lb_path) else {}
-    core = open(os.path.join(DATA, "core_systems.md"), encoding="utf-8").read()
+    sel = load_selected()
     tdir = os.path.join(ROOT, "assets", "thumbs")
     if os.path.isdir(tdir):
         for f in os.listdir(tdir):
             if f.endswith(".webp"):
                 THUMBS[f[:-5]] = (f"assets/thumbs/{f}", disp_width(os.path.join(tdir, f)))
     for lang, sfx in (("en", ""), ("zh", "_zh")):
-        open(os.path.join(ROOT, f"README{sfx}.md"), "w", encoding="utf-8").write(build(lang, recs, lb, core))
+        open(os.path.join(ROOT, f"README{sfx}.md"), "w", encoding="utf-8").write(build(lang, recs, lb, sel))
         open(os.path.join(ROOT, f"TAXONOMY_INDEX{sfx}.md"), "w", encoding="utf-8").write(INDEX_OUT[lang])
         open(os.path.join(ROOT, f"GALLERY{sfx}.md"), "w", encoding="utf-8").write(gallery(lang, recs))
     c = Counter(r["section"] for r in recs)

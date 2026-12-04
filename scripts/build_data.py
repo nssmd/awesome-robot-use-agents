@@ -8,7 +8,7 @@ Inputs (cache dir = $AWESOME_RUA_CACHE, default /data/v-boxiuli/awesome-rua-cach
   github_meta.json   from scripts/fetch_github.py
   link_status.json   from scripts/check_links.py
 Repo inputs:
-  data/hand_labelled.json   our 26 hand-labelled systems (exact labels from the survey)
+  data/hand_labelled.json   hand-assigned taxonomy labels for some works (exact labels from the survey)
   data/summaries.json       our one-sentence summaries {record_id: {"summary": ..., "summary_zh": ..., "stresses": ...}}
   data/overrides.json       per-record manual fixes {record_id: {field: value}}; tags judged by hand from the
                             abstract where the keyword rules gave "?" are stored here with tag_source "manual"
