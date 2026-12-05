@@ -10,6 +10,8 @@ Inputs (cache dir = $AWESOME_RUA_CACHE, default /data/v-boxiuli/awesome-rua-cach
 Repo inputs:
   data/hand_labelled.json   hand-assigned taxonomy labels for some works (exact labels from the survey)
   data/summaries.json       our one-sentence summaries {record_id: {"summary": ..., "summary_zh": ..., "stresses": ...}}
+  data/granularity.json     A3g control granularity judged by hand {record_id: {"A3g": [...], "note": ...}}; other records
+                            get the keyword rule in scripts/taxonomy_rules.py (a3g_source "rules" or "manual")
   data/overrides.json       per-record manual fixes {record_id: {field: value}}; tags judged by hand from the
                             abstract where the keyword rules gave "?" are stored here with tag_source "manual"
 """
@@ -22,7 +24,7 @@ from collections import defaultdict
 from urllib.parse import urlparse
 
 sys.path.insert(0, os.path.dirname(__file__))
-from taxonomy_rules import tag, primary_section  # noqa: E402
+from taxonomy_rules import tag, primary_section, tag_granularity  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.environ.get("AWESOME_RUA_CACHE", "/data/v-boxiuli/awesome-rua-cache")
@@ -150,6 +152,7 @@ def main():
     hand = load(os.path.join(ROOT, "data", "hand_labelled.json"), [])
     summ = load(os.path.join(ROOT, "data", "summaries.json"), {})
     over = load(os.path.join(ROOT, "data", "overrides.json"), {})
+    gran = load(os.path.join(ROOT, "data", "granularity.json"), {}).get("labels", {})
     gmeta_l = {k.lower(): v for k, v in gmeta.items()}
     gpath = os.path.join(CACHE, "github_meta.json")
     from datetime import datetime as _dt
@@ -396,6 +399,7 @@ def main():
         if rec["section"] == "selfimprove" and rec["tag_source"] == "auto" and rec["tags"]["A5"] == ["∅"]:
             rec["tags"]["A5"] = ["?"]
         rec.update(over.get(rid, {}))
+        set_granularity(rec, gran, text_abs if text_abs is not None else s.get("summary", "") + " " + up_text)
         out.append(rec)
 
     # records added by hand that are not in the upstream lists (data/extra_records.json, same schema as papers.json)
@@ -409,6 +413,7 @@ def main():
             if s_extra.get("stresses"):
                 rec.setdefault("stresses", s_extra["stresses"])
             rec.update(over.get(rec["id"], {}))
+            set_granularity(rec, gran, rec.get("summary") or "")
             out.append(rec)
     out.sort(key=lambda r: (r.get("date") or "0000"), reverse=True)
     json.dump(out, open(os.path.join(ROOT, "data", "papers.json"), "w"), indent=1, ensure_ascii=False)
@@ -419,6 +424,19 @@ def main():
     from collections import Counter
     print("records", len(out), Counter(r["type"] for r in out))
     print({k: len(v) for k, v in check.items()})
+
+
+def set_granularity(rec, gran, text):
+    """tags["A3g"]: hand label from data/granularity.json, else the keyword rule."""
+    g = gran.get(rec["id"])
+    if g:
+        order = ["Skill", "Program", "Motion", "n/a", "?"]
+        rec["tags"]["A3g"] = sorted(g["A3g"], key=order.index)
+        rec["a3g_source"] = "manual"
+        rec["a3g_note"] = g.get("note")
+    else:
+        rec["tags"]["A3g"] = tag_granularity(rec["title"], text or "", (rec["tags"].get("A3") or ["S2"])[0], rec["section"])
+        rec["a3g_source"] = "rules"
 
 
 def extractive(abstract):
@@ -463,6 +481,11 @@ def write_check_md():
              "information for these axes. Please send the label if you know it.\n")
     L += [f"- `{r['id']}` {r['title']} — " + ", ".join(f"{a} ?" for a in ("A1", "A3", "A5") if "?" in (r["tags"].get(a) or []))
           + (f" ({r['tag_note']})" if r.get("tag_note") else "") for r in unk] or ["- none"]
+    ug = [r for r in recs.values() if "?" in (r.get("tags", {}).get("A3g") or [])]
+    L.append(f"\n## Control granularity (A3g) left as \"?\" ({len(ug)})\n")
+    L.append("Judged by hand from the full abstract (or the project/demo text); the source does not say what one agent decision "
+             "commands. Please send the label if you know it.\n")
+    L += [f"- `{r['id']}` {r['title']} — A3g ?" + (f" ({r['a3g_note']})" if r.get("a3g_note") else "") for r in ug] or ["- none"]
     open(os.path.join(ROOT, "CHECK.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 

@@ -1,0 +1,239 @@
+{
+ "about": "Defining RUA grid: columns are A3g control granularity, rows are how the loop closes. Closed loop means the agent is re-invoked with execution feedback within the episode (an executor's own control loop does not count). Rows 1-2 need A5 = ∅ (open vs closed judged from the abstract, see loop_note); row 3 needs a retained improvement, A5 in Ctx/Har/W/Co. Agents that only build rewards, environments or data for training are left out. scripts/build_readme.py checks every example against its tags.",
+ "cols": [
+  {
+   "key": "Skill",
+   "a3g": [
+    "Skill"
+   ],
+   "en": "Skill",
+   "zh": "技能级",
+   "sub_en": "skills, subgoals, language to a VLA",
+   "sub_zh": "技能、子目标、给 VLA 的语言指令"
+  },
+  {
+   "key": "Program",
+   "a3g": [
+    "Program"
+   ],
+   "en": "Program",
+   "zh": "程序级",
+   "sub_en": "code and specifications",
+   "sub_zh": "代码与规约"
+  },
+  {
+   "key": "Motion",
+   "a3g": [
+    "Motion"
+   ],
+   "en": "Motion",
+   "zh": "动作级",
+   "sub_en": "end-effector pose, waypoint, joint",
+   "sub_zh": "末端位姿、路径点、关节"
+  }
+ ],
+ "rows": [
+  {
+   "key": "open",
+   "en": "Open loop",
+   "zh": "开环",
+   "sub_en": "plan or program once, then execute",
+   "sub_zh": "一次规划或编程，然后执行"
+  },
+  {
+   "key": "closed",
+   "en": "Closed loop",
+   "zh": "闭环",
+   "sub_en": "re-invoked with feedback within the episode",
+   "sub_zh": "回合内带着反馈再次调用"
+  },
+  {
+   "key": "improve",
+   "en": "Closed loop + retained improvement",
+   "zh": "闭环 + 保留的改进",
+   "sub_en": "changes kept and reused across episodes",
+   "sub_zh": "改进被保留并在之后的回合复用"
+  }
+ ],
+ "cells": [
+  {
+   "row": "open",
+   "col": "Skill",
+   "en": "Skill planner",
+   "zh": "技能规划器",
+   "def_en": "Plans a skill sequence once; the skills run without the agent checking results.",
+   "def_zh": "一次规划出技能序列，执行时智能体不检查结果。",
+   "examples": [
+    {
+     "id": "arxiv:2204.01691",
+     "loop_note": "LLM scores and picks skills; no execution feedback"
+    },
+    {
+     "id": "arxiv:2307.06135",
+     "loop_note": "replans against a scene-graph simulator, then the robot executes the plan"
+    }
+   ]
+  },
+  {
+   "row": "open",
+   "col": "Program",
+   "en": "Code as policies",
+   "zh": "代码即策略",
+   "def_en": "Writes one program or specification that runs to the end before the agent looks again.",
+   "def_zh": "写出一段程序或规约并运行到结束，之后智能体才再次观察。",
+   "examples": [
+    {
+     "id": "arxiv:2209.07753",
+     "loop_note": "policy code generated once per command"
+    },
+    {
+     "id": "arxiv:2209.11302",
+     "loop_note": "program-like plan generated once"
+    },
+    {
+     "id": "arxiv:2307.05973",
+     "loop_note": "LLM code composes value maps once; the planner's own loop does not re-invoke the LLM"
+    }
+   ]
+  },
+  {
+   "row": "open",
+   "col": "Motion",
+   "en": "One-shot motion plan",
+   "zh": "一次性动作规划",
+   "def_en": "Outputs poses or a trajectory once; an executor carries it out without the agent.",
+   "def_zh": "一次输出位姿或轨迹，由执行器完成，智能体不再介入。",
+   "examples": []
+  },
+  {
+   "row": "closed",
+   "col": "Skill",
+   "en": "Skill-calling agent",
+   "zh": "技能调用智能体",
+   "def_en": "Calls one skill or VLA instruction at a time and reads the result before the next.",
+   "def_zh": "每次调用一个技能或给 VLA 一条指令，读到结果后再决定下一步。",
+   "examples": [
+    {
+     "id": "arxiv:2207.05608",
+     "loop_note": "closed-loop language feedback after each skill"
+    },
+    {
+     "id": "arxiv:2502.19417",
+     "loop_note": "VLM picks the next step from feedback during execution"
+    },
+    {
+     "id": "arxiv:2510.03342",
+     "loop_note": "reasoning model plans steps and estimates progress"
+    }
+   ]
+  },
+  {
+   "row": "closed",
+   "col": "Program",
+   "en": "Interactive coding agent",
+   "zh": "交互式编程智能体",
+   "def_en": "Runs code a piece at a time and reads outputs and images in between.",
+   "def_zh": "逐段运行代码，在两段之间读取输出和图像。",
+   "examples": [
+    {
+     "id": "arxiv:2610.02459",
+     "loop_note": "coding agent works in a terminal and reads files and sensor output between programs"
+    },
+    {
+     "id": "arxiv:2306.17582",
+     "loop_note": "closed-loop reasoning through dialogue"
+    }
+   ]
+  },
+  {
+   "row": "closed",
+   "col": "Motion",
+   "en": "Direct-control agent",
+   "zh": "直接控制智能体",
+   "def_en": "Sets the next pose or joint command after each observation.",
+   "def_zh": "每次观测后给出下一个位姿或关节指令。",
+   "examples": [
+    {
+     "id": "arxiv:2607.11119",
+     "loop_note": "agent sets end-effector target poses through tools, step by step"
+    },
+    {
+     "id": "arxiv:2402.07872",
+     "loop_note": "VLM iteratively selects among annotated candidate actions"
+    },
+    {
+     "id": "arxiv:2611.16009",
+     "loop_note": "model drives the arm directly with the full episode history"
+    }
+   ]
+  },
+  {
+   "row": "improve",
+   "col": "Skill",
+   "en": "Self-improving skill agent",
+   "zh": "自我改进的技能智能体",
+   "def_en": "Calls skills in closed loop and keeps what it learns in memory, skills, harness or weights.",
+   "def_zh": "闭环调用技能，并把学到的东西保留在记忆、技能、harness 或权重中。",
+   "examples": [
+    {
+     "id": "arxiv:2311.10678",
+     "name": "DROC",
+     "loop_note": "distils online corrections into a knowledge base reused in new settings"
+    },
+    {
+     "id": "arxiv:2608.11350",
+     "loop_note": "evolves skills and harness from rollouts"
+    },
+    {
+     "id": "arxiv:2603.11558",
+     "loop_note": "orchestrates policies and refines them from self-collected data"
+    }
+   ]
+  },
+  {
+   "row": "improve",
+   "col": "Program",
+   "en": "Self-improving coding agent",
+   "zh": "自我改进的编程智能体",
+   "def_en": "Writes and repairs programs from execution feedback and keeps the ones that work.",
+   "def_zh": "根据执行反馈编写和修复程序，并保留有效的程序。",
+   "examples": [
+    {
+     "id": "arxiv:2607.00272",
+     "loop_note": "closed-loop execution engine; validated fixes kept as skills"
+    },
+    {
+     "id": "arxiv:2610.25114",
+     "name": "Skill-RSI",
+     "loop_note": "writes, runs and repairs skill code until it passes, then freezes it for reuse"
+    },
+    {
+     "id": "arxiv:2305.16291",
+     "loop_note": "iterative prompting with feedback; code skill library"
+    }
+   ]
+  },
+  {
+   "row": "improve",
+   "col": "Motion",
+   "en": "Self-improving direct-control agent",
+   "zh": "自我改进的直接控制智能体",
+   "def_en": "Commands poses or joints in closed loop and keeps improvements across episodes.",
+   "def_zh": "闭环给出位姿或关节指令，并在回合之间保留改进。",
+   "examples": [
+    {
+     "id": "arxiv:2611.18562",
+     "loop_note": "observes, reasons, emits the next end-effector pose; weights trained by RL"
+    },
+    {
+     "id": "arxiv:2611.34750",
+     "loop_note": "writes keyposes per call, observes, writes the next; distils rules from rollouts"
+    },
+    {
+     "id": "arxiv:2609.12541",
+     "loop_note": "issues motion commands and revises from outcomes; reuses saved procedures"
+    }
+   ]
+  }
+ ]
+}

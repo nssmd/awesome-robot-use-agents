@@ -37,6 +37,7 @@ SVG_CATS = [  # (section keys, label en, label zh)
 A3_ORDER = ["S2", "S2→S1", "S1→S2", "S2▷S1", "n/a"]
 A5_ORDER = ["∅", "Ctx", "Har", "W", "Co", "?", "n/a"]
 A1_ORDER = ["T", "C", "N", "S", "?", "n/a"]
+A3G_ORDER = ["Skill", "Program", "Motion", "?", "n/a"]
 
 L = {
     "en": {
@@ -64,6 +65,8 @@ L = {
             "rua_loop": "Diagram of one robot-use agent step: harness with model, interface, world, the return path, and properties P1 to P4",
             "taxonomy_map": "Mind-map of the five-axis taxonomy with the number of papers for each label and selected works as examples",
             "a3_a5_heatmap": "Heat map of paper counts, A5 improvement locus by A3 control hierarchy, with totals",
+            "granularity_years": "Stacked bars of the share of Skill, Program and Motion labels (A3g) among papers in each period",
+            "rua_grid": "Three-by-three grid of robot-use agent paradigms: control granularity (skill, program, motion) by loop (open, closed, closed with retained improvement), with example works",
             "benchmarks": "Benchmarks per release period, and a bubble grid of the topic tags they share",
             "leaderboard_robodojo": "Dumbbell chart of the RoboDojo official leaderboard agent entries, average score and success rate",
             "top_repos": "Bar chart of the most-starred repositories in the list",
@@ -83,6 +86,14 @@ L = {
         "idx_cols": "| Label | Papers | Most recent |",
         "foundations": "Foundations", "foundations_intro": "Earlier work that robot-use agents build on: LLM planning and program synthesis, VLA policies used as System-1 skills, digital agents and sim-to-real.",
         "by_a5": "By Improvement Locus (A5)", "by_a3": "Index by Control Hierarchy (A3)", "by_a1": "Index by Action Interface (A1)",
+        "by_a3g": "Index by Control Granularity (A3g)",
+        "a3g_names": {"Skill": "Skill · skills, subgoals, language to a VLA", "Program": "Program · code and specifications",
+                      "Motion": "Motion · end-effector pose, waypoint, joint",
+                      "?": "? · the source does not say what one decision commands",
+                      "n/a": "n/a · not an agent control setup"},
+        "defining": "Defining RUA",
+        "grid_intro": "Robot-use agent systems differ in what one agent decision commands (A3g) and in how the loop closes around it. Closed loop means the agent is called again with execution feedback within the episode; an executor's own control loop does not count. Each cell names a paradigm, with works whose tags place them there.",
+        "grid_corner": "Loop \\ granularity", "grid_table": "The grid as a table",
         "papers_intro": "Method papers not covered by the topical sections below, grouped by improvement locus (A5) and then by control hierarchy (A3).",
         "a5_names": {"∅": "∅ · nothing improves (fixed agent)", "Ctx": "Ctx · context, memory or skill store improves",
                      "Har": "Har · the harness improves", "W": "W · the weights improve", "Co": "Co · model and harness co-evolve",
@@ -146,6 +157,8 @@ L = {
             "rua_loop": "机器人使用智能体的一步：含模型的 harness、接口、外部世界、返回路径，以及性质 P1 至 P4",
             "taxonomy_map": "五轴分类思维导图，附每个标签的论文数和作为示例的精选工作",
             "a3_a5_heatmap": "热力图：A5 改进位置 × A3 控制层级的论文数，附合计",
+            "granularity_years": "堆叠条形图：各时期论文中 Skill、Program、Motion（A3g）标签的占比",
+            "rua_grid": "三乘三网格：控制粒度（技能、程序、动作）× 闭环程度（开环、闭环、闭环并保留改进）的机器人使用智能体范式，附示例工作",
             "benchmarks": "各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）",
             "leaderboard_robodojo": "哑铃图：RoboDojo 官方榜单上智能体条目的平均分和成功率",
             "top_repos": "条形图：列表中 GitHub 星标最多的仓库",
@@ -163,6 +176,14 @@ L = {
         "idx_cols": "| 标签 | 论文数 | 最新 |",
         "foundations": "基础工作", "foundations_intro": "RUA 所依赖的早期工作：LLM 规划与程序生成、作为 System-1 技能的 VLA 策略、数字智能体和 sim-to-real。",
         "by_a5": "按改进位置（A5）", "by_a3": "按控制层级索引（A3）", "by_a1": "按动作接口索引（A1）",
+        "by_a3g": "按控制粒度索引（A3g）",
+        "a3g_names": {"Skill": "Skill · 技能、子目标、给 VLA 的语言指令", "Program": "Program · 代码与规约",
+                      "Motion": "Motion · 末端位姿、路径点、关节",
+                      "?": "? · 原文没有说明一次决策给出什么",
+                      "n/a": "n/a · 不是智能体控制设置"},
+        "defining": "RUA 的定义",
+        "grid_intro": "机器人使用智能体系统的差别在于：一次决策给出什么（A3g），以及闭环如何围绕它形成。闭环指智能体在同一回合内带着执行反馈再次被调用，执行器自身的控制环不算。每格是一种范式，示例是标签落在该格的工作。",
+        "grid_corner": "闭环 \\ 粒度", "grid_table": "以表格查看网格",
         "papers_intro": "不属于下面各专题的方法论文，先按改进位置（A5）、再按控制层级（A3）分组。",
         "a5_names": {"∅": "∅ · 不改进（固定智能体）", "Ctx": "Ctx · 上下文、记忆或技能库改进", "Har": "Har · harness 改进",
                      "W": "W · 模型权重改进", "Co": "Co · 模型与 harness 共同演化",
@@ -228,16 +249,36 @@ TAX_EN = """| Axis | Question | Labels |
 | **A1 Action interface** | What is one decision? | T tool call · C code cell or program · N native stack (terminal, ROS 2) · S learned-skill (VLA) invocation |
 | **A2 Perception & grounding** | How do pixels become quantities? | I returned images · P perception tools · G metric geometry · Tc touch |
 | **A3 Control hierarchy** | Who moves the robot now? | S2 agent only · S2→S1 agent calls a skill · S1→S2 agent on demand · S2▷S1 agent reviews the policy |
+| ↳ **A3g Control granularity** | What does one agent decision command? | Skill · Program · Motion, coarse to fine (below) |
 | **A4 Memory & context** | What persists? | H episode history · D demonstrations · E experience · L skill or code library |
-| **A5 Improvement locus** | What changes with experience? | ∅ nothing · Ctx context or store · Har harness · W weights · Co model and harness co-evolve |"""
+| **A5 Improvement locus** | What changes with experience? | ∅ nothing · Ctx context or store · Har harness · W weights · Co model and harness co-evolve |
+
+A3g labels, named after what consumes the agent's output (a system that mixes levels gets more than one):
+
+| A3g | One agent decision | Consumed by |
+|---|---|---|
+| **Skill** | names a skill or subgoal, or gives a VLA a language instruction | a learned policy or scripted skill |
+| **Program** | code with control flow or computation, or a specification such as value maps, constraints or PDDL; a single tool call is not a program | an interpreter, planner or solver |
+| **Motion** | an end-effector, base or gripper pose, a waypoint or a joint command | an executor that only converts and executes |
+| **n/a** | not an agent control setup: benchmark, dataset, survey, hardware, end-to-end policy, or an agent that only builds rewards, environments or data for training | |"""
 
 TAX_ZH = """| 轴 | 问题 | 标签 |
 |---|---|---|
 | **A1 动作接口** | 一次决策是什么？ | T 工具调用 · C 代码单元或程序 · N 原生软件栈（终端、ROS 2） · S 调用学习到的技能（VLA） |
 | **A2 感知与落地** | 像素如何变成数量？ | I 返回图像 · P 感知工具 · G 度量几何 · Tc 触觉 |
 | **A3 控制层级** | 现在由谁驱动机器人？ | S2 仅智能体 · S2→S1 智能体调用技能 · S1→S2 按需调用智能体 · S2▷S1 智能体审查策略 |
+| ↳ **A3g 控制粒度** | 智能体的一次决策给出什么？ | Skill · Program · Motion，由粗到细（见下表） |
 | **A4 记忆与上下文** | 什么会被保留？ | H 回合历史 · D 示范 · E 经验 · L 技能或代码库 |
-| **A5 改进位置** | 什么随经验改变？ | ∅ 无 · Ctx 上下文或存储 · Har harness · W 权重 · Co 模型与 harness 共同演化 |"""
+| **A5 改进位置** | 什么随经验改变？ | ∅ 无 · Ctx 上下文或存储 · Har harness · W 权重 · Co 模型与 harness 共同演化 |
+
+A3g 标签按接收智能体输出的模块命名（混合多个层级的系统可有多个标签）：
+
+| A3g | 智能体的一次决策 | 由谁接收 |
+|---|---|---|
+| **Skill** | 指定技能或子目标，或给 VLA 一条语言指令 | 学习到的策略或脚本技能 |
+| **Program** | 带控制流或计算的代码，或值图、约束、PDDL 等规约；单次工具调用不算程序 | 解释器、规划器或求解器 |
+| **Motion** | 末端执行器、底盘或夹爪位姿、路径点或关节指令 | 只做转换和执行的执行器 |
+| **n/a** | 不是智能体控制设置：基准、数据集、综述、硬件、端到端策略，或只为训练构建奖励、环境或数据的智能体 | |"""
 
 
 REPORT_TABLE = {
@@ -254,7 +295,7 @@ Reporting card:
 
 ```text
 System:            <name>            Model(s): <decision model / skill policy>
-Taxonomy:          A1=<T|C|N|S>  A2=<I|P|G|Tc>  A3=<S2|S2→S1|S1→S2|S2▷S1>  A4=<H|D|E|L>  A5=<∅|Ctx|Har|W|Co>
+Taxonomy:          A1=<T|C|N|S>  A2=<I|P|G|Tc>  A3=<S2|S2→S1|S1→S2|S2▷S1>  A3g=<Skill|Program|Motion>  A4=<H|D|E|L>  A5=<∅|Ctx|Har|W|Co>
 Benchmark/subset:  <benchmark, task subset, #episodes, seeds>
 Information level: <I0|I1|I2|I3>  (what skills, prompts, demos, privileged state or revisions were given)
 Metric:            <pass@1 | pass@k | pass^k | CC_R>  = <number>
@@ -273,7 +314,7 @@ Cost & latency:    <$ or tokens per success>, <wall-clock per episode>
 
 ```text
 System:            <name>            Model(s): <decision model / skill policy>
-Taxonomy:          A1=<T|C|N|S>  A2=<I|P|G|Tc>  A3=<S2|S2→S1|S1→S2|S2▷S1>  A4=<H|D|E|L>  A5=<∅|Ctx|Har|W|Co>
+Taxonomy:          A1=<T|C|N|S>  A2=<I|P|G|Tc>  A3=<S2|S2→S1|S1→S2|S2▷S1>  A3g=<Skill|Program|Motion>  A4=<H|D|E|L>  A5=<∅|Ctx|Har|W|Co>
 Benchmark/subset:  <benchmark, task subset, #episodes, seeds>
 Information level: <I0|I1|I2|I3>  (what skills, prompts, demos, privileged state or revisions were given)
 Metric:            <pass@1 | pass@k | pass^k | CC_R>  = <number>
@@ -390,9 +431,10 @@ def links_html(r, lang, max_code=1):
     return " ".join(f'[<a href="{hattr(u)}">{h(t)}</a>]' for t, u in out)
 
 
-def tag_text(r, axes=("A1", "A3", "A5")):
+def tag_text(r, axes=("A1", "A3", "A3g", "A5")):
     t = r.get("tags", {})
     vals = [(a, ",".join(t.get(a) or []) or "–") for a in axes]
+    vals = [(a, v) for a, v in vals if not (a == "A3g" and v in ("n/a", "–"))]
     if all(v in ("n/a", "–") for _, v in vals):
         return ""
     return " · ".join(f"{a} {v}" for a, v in vals)
@@ -446,7 +488,7 @@ def cell_img(r, show=True):
     t = THUMBS.get(r.get("arxiv") or "") if show else None
     if not t:
         return "<td></td>"
-    return f'<td width="230"><img src="{t[0]}" width="{t[1]}"></td>'
+    return f'<td><img src="{t[0]}" width="{t[1]}"></td>'
 
 
 def entry_row(r, lang, show_thumb=True):
@@ -455,7 +497,7 @@ def entry_row(r, lang, show_thumb=True):
     tg = tag_text(r)
     shown = f"{r['display_name']}: {r['title']}" if r.get('display_name') and not r['title'].lower().startswith(r['display_name'].lower()) else r['title']
     right = f"<b>{h(shown)}</b><br><sub>{meta_s}</sub><br>{h(summary(r, lang))}<br><sub>{links_html(r, lang)}"
-    right += (f" &nbsp; {h(tg)}" if tg else "") + "</sub>"
+    right += (f" · {h(tg)}" if tg else "") + "</sub>"
     return f"<tr>{cell_img(r, show_thumb)}<td>{right}</td></tr>"
 
 
@@ -510,6 +552,55 @@ def selected_section(lang, sel, recs):
             continue
         md.append(heading(3, SELECTED_ZH[g] if lang == "zh" else g))
         md.append(entry_table(rs, lang, collapse_over=99))
+    return md
+
+
+# ---------------------------------------------------------------- Defining RUA grid
+def load_grid():
+    return json.load(open(os.path.join(DATA, "rua_grid.json"), encoding="utf-8"))
+
+
+def grid_examples(recs, sel):
+    """{(row, col): [(record, short name)]} from data/rua_grid.json; every example is checked against its tags:
+    the column needs a matching A3g label, the improvement row an A5 locus, the other rows A5 = ∅."""
+    g = load_grid()
+    by_id = {r["id"]: r for r in recs}
+    names = {w["id"]: w["name"] for w in sel["works"]}
+    cols = {c["key"]: c for c in g["cols"]}
+    out = {}
+    for c in g["cells"]:
+        ex = []
+        for e in c["examples"]:
+            r = by_id[e["id"]]
+            assert set(cols[c["col"]]["a3g"]) & set(r["tags"].get("A3g") or []), (e["id"], c["col"], r["tags"].get("A3g"))
+            a5 = a5k(r)
+            assert (a5 in ("Ctx", "Har", "W", "Co")) if c["row"] == "improve" else a5 == "∅", (e["id"], c["row"], a5)
+            nm = e.get("name") or names.get(r["id"]) or r.get("display_name") or re.split(r":\s", r["title"])[0]
+            ex.append((r, nm))
+        out[(c["row"], c["col"])] = ex
+    return g, out
+
+
+def paren(a, b, lang):
+    return f"{a}（{b}）" if lang == "zh" else f"{a} ({b})"
+
+
+def rua_grid_section(lang, recs, sel):
+    g, ex = grid_examples(recs, sel)
+    k = "zh" if lang == "zh" else "en"
+    md = [L[lang]["grid_intro"] + "\n", figure(lang, "rua_grid")]
+    md.append(f"<details><summary>{L[lang]['grid_table']}</summary>\n")
+    md.append(f"| {L[lang]['grid_corner']} | " + " | ".join(paren(c[k], c['sub_' + k], lang) for c in g["cols"]) + " |")
+    md.append("|---|" + "---|" * len(g["cols"]))
+    cells = {(c["row"], c["col"]): c for c in g["cells"]}
+    for rw in g["rows"]:
+        row = []
+        for c in g["cols"]:
+            cell = cells[(rw["key"], c["key"])]
+            names = " · ".join(f"[{esc(nm)}]({primary_url(r)})" for r, nm in ex[(rw["key"], c["key"])])
+            row.append(f"**{cell[k]}**{'：' if lang == 'zh' else ': '}{cell['def_' + k]}" + (f" {names}" if names else ""))
+        md.append(f"| {paren('**' + rw[k] + '**', rw['sub_' + k], lang)} | " + " | ".join(row) + " |")
+    md.append("\n</details>\n")
     return md
 
 
@@ -627,6 +718,8 @@ def build(lang, recs, leaderboard, sel):
     md.append(heading(2, H["definition"]))
     md.append((DEF_EN if lang == "en" else DEF_ZH) + "\n")
     md.append(figure(lang, "rua_loop"))
+    md.append(heading(3, S["defining"]))
+    md += rua_grid_section(lang, recs, sel)
     md.append(heading(2, H["taxonomy"]))
     md.append((TAX_EN if lang == "en" else TAX_ZH) + "\n")
     md.append(figure(lang, "taxonomy_map"))
@@ -641,6 +734,7 @@ def build(lang, recs, leaderboard, sel):
             continue
         md.append(f"| **{a5}** | " + " | ".join(str(x) for x in row) + f" | {sum(row)} |")
     md.append("\n</details>\n")
+    md.append(figure(lang, "granularity_years"))
 
     # Selected works
     md.append(heading(2, H["selected"]))
@@ -676,7 +770,8 @@ def build(lang, recs, leaderboard, sel):
     # indices: compact table here, full lists in TAXONOMY_INDEX(.md|_zh.md)
     idx_file = "TAXONOMY_INDEX.md" if lang == "en" else "TAXONOMY_INDEX_zh.md"
     idx_md = [f"# {S['idx_title']}\n", S["idx_intro"] + "\n"]
-    for axis, key, order, names in (("A3", "by_a3", A3_ORDER, S["a3_names"]), ("A1", "by_a1", A1_ORDER, S["a1_names"])):
+    for axis, key, order, names in (("A3", "by_a3", A3_ORDER, S["a3_names"]), ("A3g", "by_a3g", A3G_ORDER, S["a3g_names"]),
+                                    ("A1", "by_a1", A1_ORDER, S["a1_names"])):
         md.append(heading(3, S[key]))
         md.append(S["idx_cols"])
         md.append("|---|--:|---|")
@@ -689,7 +784,7 @@ def build(lang, recs, leaderboard, sel):
             recent = " · ".join(f"[{esc(short_name(r['title']))}]({primary_url(r)})" for r in rs[:4])
             md.append(f"| {names[lab]} | [{len(rs)}]({idx_file}#{a}) | {recent} |")
             idx_md.append(f"### {names[lab]}\n")
-            idx_md.append("\n".join(f"- [{r['title']}]({primary_url(r)}) <sub>{r.get('date') or ''} · A1 {','.join(r['tags'].get('A1') or [])} · A3 {','.join(r['tags'].get('A3') or [])} · A5 {','.join(r['tags'].get('A5') or [])}{SRC_MARK[lang].get(r.get('tag_source'), '')}</sub>" for r in rs) + "\n")
+            idx_md.append("\n".join(f"- [{r['title']}]({primary_url(r)}) <sub>{r.get('date') or ''} · A1 {','.join(r['tags'].get('A1') or [])} · A3 {','.join(r['tags'].get('A3') or [])} · A3g {','.join(r['tags'].get('A3g') or [])} · A5 {','.join(r['tags'].get('A5') or [])}{SRC_MARK[lang].get(r.get('tag_source'), '')}</sub>" for r in rs) + "\n")
         md.append("")
     INDEX_OUT[lang] = "\n".join(idx_md)
 

@@ -48,6 +48,52 @@ A3_RULES = [
                r"\bvla", r"vision[- ]language[- ]action", r"\blow[- ]level polic", r"\bskill polic"]),
 ]
 
+# ------------------------------------------------------------------ A3g control granularity (sub-axis of A3)
+# What one agent decision commands, coarse to fine, named after what consumes it.  Several labels may fire
+# (e.g. Program + Motion).
+#   Skill    a learned policy or scripted skill consumes it: names a skill, subgoal or plan step, or gives a VLA language
+#   Program  an interpreter, planner or solver consumes it: code with control flow or computation, or a declarative
+#            specification (value maps, constraints, cost functions, PDDL); one API or tool call is not a program
+#   Motion   an executor only converts and executes it: end-effector, base or gripper pose, waypoint or joint command
+A3G_ORDER = ["Skill", "Program", "Motion"]
+A3G_RULES = {
+    "Skill": [r"\bskill librar", r"\bsub-?goals?\b", r"\bsub-?tasks?\b", r"\btask (plan|decompos)", r"\baction primitives?",
+              r"\bskill primitives?", r"\bmotion primitives?", r"\bpredefined (skills|actions|primitives)", r"\batomic (skills|actions)",
+              r"\b(call|invok|select|sequenc|orchestrat|compos|chain|dispatch)\w* (a |the )?(set of )?(pre-?trained |learned |low-level |robot |"
+              r"manipulation |navigation )?(skills?|primitives?|vlas?|polic(y|ies))\b",
+              r"\bhigh[- ]level (plans?|actions?|commands?|steps?)\b", r"\blanguage (sub-?tasks?|instructions?|commands?) (to|for) (a |the )?(vla|polic)"],
+    "Program": [r"\bcode[- ]as[- ]polic", r"\bcoding (agents?|llms?|models?)\b",
+                r"\b(generat|writ|synthesiz|produc|emit)\w* (executable |python |robot |policy |control )?(code|programs?|scripts?)\b",
+                r"\bpython (code|programs?|scripts?)\b", r"\bprogram synthesis", r"\bcode generation\b", r"\bpolicy code\b",
+                r"\bexecutable (code|programs?)", r"\bpddl\b", r"\bvalue maps?\b", r"\b(constraint|cost) functions?\b"],
+    "Motion": [r"\bend[- ]effector (poses?|positions?|targets?|waypoints?|goals?)", r"\bwaypoints?\b", r"\b6-?do?f (poses?|grasps?)",
+               r"\bgrasp poses?", r"\btarget poses?", r"\bcartesian (targets?|poses?|commands?|space)", r"\bkeypoint targets?",
+               r"\b(outputs?|predicts?|generates?|specif(y|ies)) (a |the )?(trajector(y|ies)|waypoints?|poses?)\b", r"\b2d (paths?|trajector)"],
+}
+# joint-level patterns also mean Motion, except under S2→S1 / S2▷S1 where they describe the learned skill below the agent
+JOINT_RULES = [r"\bjoint (angles?|positions?|torques?|velocit\w*|commands?|targets?|space)", r"\btorque (control|commands?)",
+               r"\baction chunks?\b", r"\bcontrol (rate|frequency)", r"\blow[- ]level (actions?|motor commands?|control commands?)",
+               r"\bmotor commands?", r"\bcontinuous (robot )?actions?", r"\baction tokens?"]
+_A3G = {k: [re.compile(p, re.I) for p in v] for k, v in A3G_RULES.items()}
+_JOINT = [re.compile(p, re.I) for p in JOINT_RULES]
+NOT_A_CONTROL_SETUP = ("benchmarks", "datasets", "surveys", "related")
+
+
+def tag_granularity(title, abstract, a3, section):
+    """A3g by rule.  n/a when A3 is n/a or the record is a benchmark, dataset or survey.  When the agent hands control
+    to a learned skill (S2→S1, S2▷S1), joint-level hits describe that skill and are ignored, and Skill is the default.
+    "?" means no rule fired and the abstract has to be read."""
+    if a3 == "n/a" or section in NOT_A_CONTROL_SETUP:
+        return ["n/a"]
+    text = f"{title}. {abstract}".lower()
+    hits = [k for k in A3G_ORDER if any(p.search(text) for p in _A3G[k])]
+    if a3 in ("S2→S1", "S2▷S1"):
+        return hits or ["Skill"]
+    if "Motion" not in hits and any(p.search(text) for p in _JOINT):
+        hits.append("Motion")
+    return hits or ["?"]
+
+
 # ------------------------------------------------------------------ A4 memory & context
 A4_RULES = {
     "H": [r"\bhistory\b", r"\bepisod\w* (memory|context)", r"\bcontext window", r"\bconversation"],

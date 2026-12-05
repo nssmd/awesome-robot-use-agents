@@ -30,7 +30,7 @@ BUILD = os.path.join(os.environ.get("AWESOME_RUA_CACHE", "/tmp/awesome-rua-cache
 W = 500.0
 MX = 6.0
 
-AXIS_HUE = {"A1": "blue", "A2": "green", "A3": "orange", "A4": "purple", "A5": "pink"}
+AXIS_HUE = {"A1": "blue", "A2": "green", "A3": "orange", "A3g": "orange", "A4": "purple", "A5": "pink"}
 SECTION_HUE = ["blue", "pink", "orange", "red", "teal", "green", "purple", "slate"]  # same order as B.SVG_CATS
 GROUP_STYLE = [("purple", "code"), ("orange", "layers"), ("blue", "person"), ("pink", "cycle"), ("teal", "cube")]
 AXES = [
@@ -45,6 +45,11 @@ AXES = [
     ("A5", "Improvement locus", "what changes with experience?", "cycle",
      [("∅", "nothing"), ("Ctx", "context / store"), ("Har", "harness"), ("W", "weights"), ("Co", "co-evolution")]),
 ]
+
+# sub-axis of A3, drawn under it in the mind-map
+A3G_AXIS = ("A3g", "Control granularity", "what one decision commands", "layers",
+            [("Skill", "skills, subgoals, VLA"), ("Program", "code and specs"), ("Motion", "pose, waypoint, joint")])
+TAX_AXES = AXES[:3] + [A3G_AXIS] + AXES[3:]
 
 
 # ---------------------------------------------------------------- data helpers
@@ -322,11 +327,11 @@ def fig_loop():
 # ---------------------------------------------------------------- 3 taxonomy mind-map
 def label_counts(recs):
     t = tagged_papers(recs)
-    cnt = {a: Counter() for a, *_ in AXES}
+    cnt = {a: Counter() for a, *_ in TAX_AXES}
     for r in t:
         cnt["A3"][B.a3k(r)] += 1
         cnt["A5"][B.a5k(r)] += 1
-        for a in ("A1", "A2", "A4"):
+        for a in ("A1", "A2", "A3g", "A4"):
             for v in set(x.split(" ")[0] for x in (r["tags"].get(a) or [])):
                 cnt[a][v] += 1
     return t, cnt
@@ -347,10 +352,10 @@ def rec_labels(r, axis):
 def fig_taxonomy(recs, sel):
     t, cnt = label_counts(recs)
     sw = selected(recs, sel)
-    pitch, agap = 12.6, 6.4
+    pitch, agap, sgap = 12.6, 6.4, 3.0
     top = 30.0
-    rows = sum(len(a[4]) for a in AXES)
-    body = rows * pitch + (len(AXES) - 1) * agap
+    rows = sum(len(a[4]) for a in TAX_AXES)
+    body = rows * pitch + (len(AXES) - 1) * agap + sgap
     f = Fig("taxonomy_map", 10)
     f.title("A Five-Axis Taxonomy of Robot-Use Agents", f"{len(t)} tagged papers; tags name the {len(sw)} selected works")
     rx0, rw = MX, 64.0
@@ -364,7 +369,9 @@ def fig_taxonomy(recs, sel):
     shown = Counter()
     y = top
     layout = []
-    for a, name, q, ic, labels in AXES:
+    for k, (a, name, q, ic, labels) in enumerate(TAX_AXES):
+        if a == "A3g":
+            y += sgap - agap
         ys = [y + pitch / 2 + i * pitch for i in range(len(labels))]
         layout.append((a, name, q, ic, labels, ys))
         y += len(labels) * pitch + agap
@@ -394,29 +401,45 @@ def fig_taxonomy(recs, sel):
                                        ("H", {"style": "italic"}), (", ", {}), ("I", {"style": "italic"}), (", ", {}),
                                        ("W", {"style": "italic"}), (")", {})], 6.5, "#FFFFFF", anchor="middle", bg=C("slate", "solid"))
     f.text(rx0 + rw / 2, ymid + 37, f"{len(AXES)} axes, {rows} labels", 6.0, "#FFFFFF", 400, "italic", "middle", bg=C("slate", "solid"))
+    hub_box = {}
     for a, name, q, ic, labels, ys in layout:
         h = AXIS_HUE[a]
         ay = (ys[0] + ys[-1]) / 2
-        hh = 30.0 if tw(f"{a}  {name}", 7.3, 700) < hw - 26 else 38.0
-        # ribbon root -> hub
-        oy = ymid - 3 + (["A1", "A2", "A3", "A4", "A5"].index(a) - 2) * 1.2
-        f.path(f"M{rx0 + rw:.2f},{oy:.2f} C{rx0 + rw + 8:.2f},{oy:.2f} {hx0 - 8:.2f},{ay - 4:.2f} {hx0:.2f},{ay - 4:.2f} "
-               f"L{hx0:.2f},{ay + 4:.2f} C{hx0 - 8:.2f},{ay + 4:.2f} {rx0 + rw + 8:.2f},{oy + 1.8:.2f} {rx0 + rw:.2f},{oy + 1.8:.2f} Z",
-               fill=C(h), opacity=0.85)
-        f.rect(hx0, ay - hh / 2, hw, hh, C(h, "solid"), rx=5)
-        f.icon(ic, hx0 + 4.5, ay - 6.5, 13, "#FFFFFF", 1.9)
-        if hh == 30.0:
-            f.text(hx0 + 21, ay - 1.4, [(a, {}), ("  " + name, {})], 7.3, "#FFFFFF", 700, bg=C(h, "solid"))
-            f.text(hx0 + 21, ay + 8.6, q, 5.9, "#FFFFFF", 400, "italic", bg=C(h, "solid"))
+        if a == "A3g":   # sub-axis: a lighter hub hanging from the A3 hub
+            sx0, sh = hx0 + 14, 26.0
+            hub_r = hx0 + hw
+            px, py = hub_box["A3"]
+            f.path(f"M{px:.2f},{py:.2f} L{px:.2f},{ay - 3:.2f} Q{px:.2f},{ay:.2f} {px + 3:.2f},{ay:.2f} L{sx0:.2f},{ay:.2f}",
+                   C(h), 1.3)
+            f.rect(sx0, ay - sh / 2, hub_r - sx0, sh, C(h, "tint"), C(h, "solid"), 0.9, rx=5)
+            f.icon(ic, sx0 + 3.5, ay - 5, 10, C(h, "ink"), 1.9)
+            f.text(sx0 + 15.5, ay - 1.2, [(a, {}), ("  " + name, {})], 6.6, C(h, "ink"), 700, bg=C(h, "tint"))
+            f.text(sx0 + 15.5, ay + 7.4, q, 5.6, C(h, "ink"), 400, "italic", bg=C(h, "tint"))
+            assert tw(f"{a}  {name}", 6.6, 700) < hub_r - sx0 - 17 and tw(q, 5.6, 400, "italic") < hub_r - sx0 - 17
         else:
-            w1 = wrap(f"{a}  {name}", 7.3, hw - 25, 700)
-            for j, ln in enumerate(w1[:2]):
-                f.text(hx0 + 21, ay - 7.5 + j * 8.6, ln, 7.3, "#FFFFFF", 700, bg=C(h, "solid"))
-            f.text(hx0 + 21, ay + 12.2, q, 5.9, "#FFFFFF", 400, "italic", bg=C(h, "solid"))
+            hh = 30.0 if tw(f"{a}  {name}", 7.3, 700) < hw - 26 else 38.0
+            hub_box[a] = (hx0 + 7, ay + hh / 2)
+            hub_r = hx0 + hw
+            # ribbon root -> hub
+            oy = ymid - 3 + (["A1", "A2", "A3", "A4", "A5"].index(a) - 2) * 1.2
+            f.path(f"M{rx0 + rw:.2f},{oy:.2f} C{rx0 + rw + 8:.2f},{oy:.2f} {hx0 - 8:.2f},{ay - 4:.2f} {hx0:.2f},{ay - 4:.2f} "
+                   f"L{hx0:.2f},{ay + 4:.2f} C{hx0 - 8:.2f},{ay + 4:.2f} {rx0 + rw + 8:.2f},{oy + 1.8:.2f} {rx0 + rw:.2f},{oy + 1.8:.2f} Z",
+                   fill=C(h), opacity=0.85)
+            f.rect(hx0, ay - hh / 2, hw, hh, C(h, "solid"), rx=5)
+            f.icon(ic, hx0 + 4.5, ay - 6.5, 13, "#FFFFFF", 1.9)
+            if hh == 30.0:
+                f.text(hx0 + 21, ay - 1.4, [(a, {}), ("  " + name, {})], 7.3, "#FFFFFF", 700, bg=C(h, "solid"))
+                f.text(hx0 + 21, ay + 8.6, q, 5.9, "#FFFFFF", 400, "italic", bg=C(h, "solid"))
+            else:
+                w1 = wrap(f"{a}  {name}", 7.3, hw - 25, 700)
+                for j, ln in enumerate(w1[:2]):
+                    f.text(hx0 + 21, ay - 7.5 + j * 8.6, ln, 7.3, "#FFFFFF", 700, bg=C(h, "solid"))
+                f.text(hx0 + 21, ay + 12.2, q, 5.9, "#FFFFFF", 400, "italic", bg=C(h, "solid"))
         for (lab, desc), yy in zip(labels, ys):
-            f.path(f"M{hx0 + hw:.2f},{ay:.2f} C{hx0 + hw + 8:.2f},{ay:.2f} {lx0 - 8:.2f},{yy:.2f} {lx0:.2f},{yy:.2f}", C(h), 1.3)
+            f.path(f"M{hub_r:.2f},{ay:.2f} C{hub_r + 8:.2f},{ay:.2f} {lx0 - 8:.2f},{yy:.2f} {lx0:.2f},{yy:.2f}", C(h), 1.3)
             f.rect(lx0, yy - 5.2, lw, 10.4, C(h, "tint"), C(h), 0.8, rx=3)
             f.text(lx0 + 3.5, yy + 2.3, [(lab, {"weight": 700}), (" " + desc, {})], 6.4, C(h, "ink"), bg=C(h, "tint"))
+            assert spans_w([(lab, {"weight": 700}), (" " + desc, {})], 6.4) < lw - 5, (lab, desc)
             fit, more = chips[(a, lab)]
             f.line(lx0 + lw, yy, tx0 if fit else cx, yy, C(h), 0.9)
             v = str(cnt[a].get(lab, 0))
@@ -825,6 +848,134 @@ def fig_heatmap(recs):
     return f
 
 
+# ---------------------------------------------------------------- 5b control granularity by period
+G_LEVELS = [("Skill", "skills, subgoals, VLA"), ("Program", "code and specs"), ("Motion", "pose, waypoint, joint")]
+G_FILL = {"Skill": C("orange", "tint"), "Program": C("orange"), "Motion": C("orange", "solid")}
+G_PERIODS = [("2020–23", "2020-01", "2023-12"), ("2024", "2024-01", "2024-12"), ("2025", "2025-01", "2025-12"),
+             ("2026 Jan–Jun", "2026-01", "2026-06"), ("2026 Jul–Aug", "2026-07", "2026-08"), ("2026 Sep", "2026-09", "2026-09"),
+             ("2026 Oct", "2026-10", "2026-10"), ("2026 Nov–Dec", "2026-11", "2026-12")]
+
+
+def fig_granularity(recs):
+    t = [r for r in tagged_papers(recs) if re.match(r"\d{4}-\d{2}", r.get("date") or "")]
+    levels = [k for k, _ in G_LEVELS]
+    rows = []
+    for name, a, b in G_PERIODS:
+        share, n = Counter(), 0
+        for r in t:
+            g = [x for x in r["tags"].get("A3g") or [] if x in levels]
+            if g and a <= r["date"][:7] <= b:
+                n += 1
+                for x in g:
+                    share[x] += 1 / len(g)
+        rows.append((name, n, share))
+    total = sum(n for _, n, _ in rows)
+    f = Fig("granularity_years", 10)
+    top = f.title("What One Agent Decision Commands (A3g), by Period",
+                  f"Share of {total} papers labelled Skill, Program or Motion; a paper with two labels counts half to each") + 2
+    # legend
+    x = MX
+    for k, desc in G_LEVELS:
+        fc = G_FILL[k]
+        f.rect(x, top, 9, 7, fc, C("orange", "solid") if k == "Skill" else "none", 0.5, rx=1.5)
+        x += 12
+        x += f.text(x, top + 5.8, [(k, {"weight": 700}), ("  " + desc, {"style": "italic", "fill": INK2})], 6.3, INK) + 12
+    lx, lw = MX, 58.0
+    nx = W - MX - 26
+    bx0, bx1 = lx + lw + 4, nx - 6
+    bh, gap = 13.0, 3.6
+    y0 = top + 14
+    f.text(nx + 13, y0 - 2.5, "papers", 5.8, INK2, 400, "italic", "middle")
+    for i, (name, n, share) in enumerate(rows):
+        y = y0 + i * (bh + gap)
+        f.text(lx + lw, y + bh / 2 + 2.3, name, 6.6, INK, 700 if name.startswith("2026") else 400, anchor="end")
+        x = bx0
+        for k in levels:
+            w_ = (bx1 - bx0) * share[k] / n if n else 0
+            if w_ <= 0:
+                continue
+            fc = G_FILL[k]
+            f.rect(x, y, w_, bh, fc)
+            pct = f"{100 * share[k] / n:.0f}%"
+            if w_ > tw(pct, 6.0, 700) + 4:
+                f.text(x + w_ / 2, y + bh / 2 + 2.1, pct, 6.0, ink_on(fc), 700, anchor="middle", bg=fc)
+            x += w_
+        f.rect(bx0, y, bx1 - bx0, bh, "none", C("orange", "solid"), 0.5)
+        f.text(nx + 13, y + bh / 2 + 2.2, str(n), 6.6, C("orange", "ink"), 700, anchor="middle")
+    yb = y0 + len(rows) * (bh + gap) - gap
+    for p in (0, 25, 50, 75, 100):
+        xx = bx0 + (bx1 - bx0) * p / 100
+        f.line(xx, yb + 1.5, xx, yb + 3.5, INK2, 0.5)
+        f.text(xx, yb + 9.5, f"{p}%", 5.6, INK2, anchor="middle")
+    f.H = yb + 13
+    return f
+
+
+# ---------------------------------------------------------------- 5c Defining RUA: granularity x loop grid
+def fig_rua_grid(recs, sel):
+    g, ex = B.grid_examples(recs, sel)
+    f = Fig("rua_grid", 10)
+    top = f.title("Robot-Use Agent Paradigms: Control Granularity × Loop",
+                  "Columns: what one agent decision commands (A3g). Rows: how the loop closes. Tags name works placed in each cell.") + 3
+    lx, lw = MX, 82.0
+    gap = 3.0
+    gx = lx + lw + gap
+    cw = (W - MX - gx - 2 * gap) / 3
+    hh = 22.0
+    for j, c in enumerate(g["cols"]):
+        x = gx + j * (cw + gap)
+        fc = mix("#FFFFFF", C("orange"), 0.25 + 0.3 * j)
+        f.rect(x, top, cw, hh, fc, rx=4)
+        f.text(x + cw / 2, top + 9.2, c["en"], 7.6, ink_on(fc), 700, anchor="middle", bg=fc)
+        f.text(x + cw / 2, top + 17.6, c["sub_en"], 6.0, ink_on(fc), 400, "italic", "middle", bg=fc)
+    f.text(gx - 4, top + 9.2, "granularity: coarse → fine", 6.0, INK2, 400, "italic", "end")
+    f.text(gx - 4, top + 17.6, "loop: loose → tight ↓", 6.0, INK2, 400, "italic", "end")
+    pad, chip_h = 4.0, 9.0
+    y = top + hh + gap
+    cells = {(c["row"], c["col"]): c for c in g["cells"]}
+    for i, rw in enumerate(g["rows"]):
+        # lay out every cell of the row first, to get the row height
+        lay = []
+        for j, c in enumerate(g["cols"]):
+            cell = cells[(rw["key"], c["key"])]
+            dl = wrap(cell["def_en"], 6.0, cw - 2 * pad)
+            chips, cx_, cy_ = [], 0.0, 0
+            for r, nm in ex[(rw["key"], c["key"])]:
+                lab = [(nm, {"weight": 700 if (r["date"] or "") >= "2026" else 400}), (" " + year_tag(r["date"]), {})]
+                wch = spans_w([(nm, {"weight": lab[0][1]["weight"]}), (" " + year_tag(r["date"]), {})], 6.0) + 5.2
+                if cx_ and cx_ + wch > cw - 2 * pad:
+                    cx_, cy_ = 0.0, cy_ + 1
+                chips.append((cx_, cy_, lab, r))
+                cx_ += wch + 2.4
+            lay.append((cell, dl, chips))
+        h = max(pad + 9 + len(dl) * 7.2 + (max([cy for _, cy, _, _ in chips], default=-1) + 1) * (chip_h + 2.4) + pad
+                for _, dl, chips in lay)
+        fr = mix("#FFFFFF", C("slate"), 0.12 + 0.34 * i)
+        f.rect(lx, y, lw, h, fr, rx=4)
+        nl = wrap(rw["en"], 7.0, lw - 8, 700)
+        sl = wrap(rw["sub_en"], 6.0, lw - 8, 400, "italic")
+        ty = y + h / 2 - (len(nl) * 8.4 + len(sl) * 7.0) / 2 + 6.4
+        for k, ln in enumerate(nl):
+            f.text(lx + 4, ty + k * 8.4, ln, 7.0, ink_on(fr), 700, bg=fr)
+        for k, ln in enumerate(sl):
+            f.text(lx + 4, ty + len(nl) * 8.4 + k * 7.0, ln, 6.0, ink_on(fr), 400, "italic", bg=fr)
+        for j, (cell, dl, chips) in enumerate(lay):
+            x = gx + j * (cw + gap)
+            fc = mix("#FFFFFF", C("orange"), 0.05 + 0.065 * (i + j))
+            f.rect(x, y, cw, h, fc, C("orange"), 0.5, rx=4)
+            f.text(x + pad, y + pad + 6.6, cell["en"], 7.0, INK, 700, bg=fc)
+            for k, ln in enumerate(dl):
+                f.text(x + pad, y + pad + 14.4 + k * 7.2, ln, 6.0, INK2 if contrast(INK2, fc) >= 4.5 else INK, bg=fc)
+            yc = y + pad + 9 + len(dl) * 7.2 + 2.4 + chip_h / 2
+            for cx_, cy_, lab, r in chips:
+                new = (r["date"] or "") >= "2026"
+                f.chip(x + pad + cx_, yc + cy_ * (chip_h + 2.4), lab, h=chip_h, size=6.0, fill="#FFFFFF",
+                       stroke=C("orange", "solid"), sw=0.7 if new else 0.5, dash=None if new else "1.6,1.0", padx=2.6, rx=4)
+        y += h + gap
+    f.H = y + 1
+    return f
+
+
 # ---------------------------------------------------------------- 6 benchmarks
 TOPIC_NAME = {"training": "training", "selfimprove": "self-improvement", "mobile": "mobile, legged, aerial", "safety": "safety",
               "multirobot": "multi-robot", "perspective": "perspective", "dataset": "dataset"}
@@ -1105,7 +1256,8 @@ def main():
     only = set(sys.argv[1:])
     jobs = [("banner", lambda: fig_banner(recs, today)), ("rua_loop", fig_loop),
             ("taxonomy_map", lambda: fig_taxonomy(recs, sel)), ("timeline", lambda: fig_timeline(recs, sel)),
-            ("a3_a5_heatmap", lambda: fig_heatmap(recs)), ("benchmarks", lambda: fig_benchmarks(recs)),
+            ("a3_a5_heatmap", lambda: fig_heatmap(recs)), ("granularity_years", lambda: fig_granularity(recs)),
+            ("rua_grid", lambda: fig_rua_grid(recs, sel)), ("benchmarks", lambda: fig_benchmarks(recs)),
             ("leaderboard_robodojo", lambda: fig_leaderboard(lb)), ("top_repos", lambda: fig_repos(recs)),
             ("open_weights", lambda: fig_weights(recs))]
     rd = Renderer(BUILD)

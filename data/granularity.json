@@ -1,0 +1,2087 @@
+{
+ "about": "A3g control granularity judged by hand from the full abstract (or project/demo text), for selected works, records tagged by hand, and records the keyword rules in scripts/taxonomy_rules.py leave as ?. Training-time agents that only build rewards, environments or data get n/a.",
+ "labels": {
+  "article:goosebumps a paradigm shift is occurring in robotics": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "perspective post on coding agents writing robot programs"
+  },
+  "article:gpt 6 astra on robotic manipulation": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post compares models under one agent policy; how it acts is not stated"
+  },
+  "article:introducing auto engineering for robotics": {
+   "A3g": [
+    "?"
+   ],
+   "note": "blog: agents author skills and repair components; how the robot is commanded is not described"
+  },
+  "article:nvidia brings agents to life with dgx spark and reachy mini": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "ReAct tool calls trigger Reachy Mini robot behaviors"
+  },
+  "article:robot use agents": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "perspective essay on robot-use agents"
+  },
+  "arxiv:2010.03768": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "BUTLER agent issues text commands mapped to grounded ALFRED actions"
+  },
+  "arxiv:2204.01691": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM proposes skills ranked by affordance value functions"
+  },
+  "arxiv:2207.04429": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: GPT-3, CLIP and ViNG combined; what GPT-3 outputs is not described"
+  },
+  "arxiv:2207.05608": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM chooses skills and replans from language feedback"
+  },
+  "arxiv:2209.07753": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM writes policy code that calls perception and control APIs"
+  },
+  "arxiv:2209.11302": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM writes program-like task plans over the available actions"
+  },
+  "arxiv:2210.03629": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM interleaves reasoning with task-specific actions (ALFWorld)"
+  },
+  "arxiv:2303.11366": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: verbal reflection in memory; how actions are issued is not described"
+  },
+  "arxiv:2303.12153": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM proposes skill sequences from a learned skill library"
+  },
+  "arxiv:2305.16291": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes executable code skills (Minecraft)"
+  },
+  "arxiv:2306.15724": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "language planner replans skills from LLM failure explanations"
+  },
+  "arxiv:2306.17582": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "ChatGPT writes code over a high-level function library"
+  },
+  "arxiv:2307.00329": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM plans textual steps for low-level controllers"
+  },
+  "arxiv:2307.01928": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM planner selects next step from multiple-choice options"
+  },
+  "arxiv:2307.05973": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM writes code that composes 3D value maps for a motion planner"
+  },
+  "arxiv:2307.06135": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM writes task plans of high-level actions and replans from simulator feedback"
+  },
+  "arxiv:2308.12682": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM generates plan actions from a domain action model"
+  },
+  "arxiv:2310.07263": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM task planner generates and replans action plans executed by motion generation"
+  },
+  "arxiv:2310.07889": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "fine-tuned LM selects a navigation action each step"
+  },
+  "arxiv:2310.12931": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "LLM writes reward code for RL training; it does not command the robot"
+  },
+  "arxiv:2311.10678": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM plans tasks and sets skill-primitive parameters, corrected online by language feedback"
+  },
+  "arxiv:2401.12963": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM proposes language instructions executed by robot policies or teleoperation"
+  },
+  "arxiv:2402.05188": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM controller re-issues execution commands in feedback loop; command format not given"
+  },
+  "arxiv:2402.07872": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM iteratively selects annotated candidate actions, coordinates or trajectories"
+  },
+  "arxiv:2402.18796": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "task planner coordinates low-level modules such as visuomotor picking"
+  },
+  "arxiv:2403.03174": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM predicts keypoint affordances on images that become robot motions"
+  },
+  "arxiv:2404.07972": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "computer-use benchmark, no robot"
+  },
+  "arxiv:2405.15793": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "software engineering agent interface; no robot control"
+  },
+  "arxiv:2406.01967": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "LLM writes rewards and randomization ranges for RL training; it does not command the robot"
+  },
+  "arxiv:2406.05572": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM writes plan function with open parameters solved as a CCSP"
+  },
+  "arxiv:2406.12045": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "benchmark for API tool agents in customer domains; no robot"
+  },
+  "arxiv:2407.20635": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM proposes language tasks to a learned goal-reaching policy"
+  },
+  "arxiv:2409.01652": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "VLM writes keypoint constraints as Python functions that an optimizer solves"
+  },
+  "arxiv:2502.13143": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM agent generates 6-DoF actions from semantic orientation"
+  },
+  "arxiv:2502.19417": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "high-level VLM chooses the next step for a low-level VLA"
+  },
+  "arxiv:2503.07885": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM writes temporal-logic specifications that control synthesis enforces on plans"
+  },
+  "arxiv:2503.12533": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "foundation model language plans become skill commands via Connector"
+  },
+  "arxiv:2505.03728": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "kinematic optimization toolkit; no agent"
+  },
+  "arxiv:2505.07532": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: ROS 2 agent framework with tools; how agents command robots not given"
+  },
+  "arxiv:2506.12374": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM selects among candidate waypoint trajectories; scores guide the next proposals"
+  },
+  "arxiv:2510.03342": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "embodied reasoning model plans steps that the VLA executes"
+  },
+  "arxiv:2603.02772": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "VLM revises motion-planner parameters and loss weights the planner optimizes"
+  },
+  "arxiv:2603.03148": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM calls high-level navigation, grasping and placement tools"
+  },
+  "arxiv:2603.05493": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "motion generation library; LLMs only help write its code"
+  },
+  "arxiv:2603.11558": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM agent orchestrates learned policy primitives"
+  },
+  "arxiv:2603.12939": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: memory for a VLM planner; how actions are issued is not described"
+  },
+  "arxiv:2603.22435": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agents synthesize and execute programs over perception and control primitives"
+  },
+  "arxiv:2603.26997": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: model acts through discovered ROS 2 tool schemas; action format is not given"
+  },
+  "arxiv:2604.07039": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "persistent agent composes executable skills from capability modules"
+  },
+  "arxiv:2604.07799": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "fixed decision layer dispatches versioned skill modules"
+  },
+  "arxiv:2604.26988": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM selects camera views; TAMP plans task and motion"
+  },
+  "arxiv:2605.10332": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: skill-text evolution for ALFWorld/EmbodiedBench agent; action format not described"
+  },
+  "arxiv:2605.18729": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: VLM evaluator validates navigation action plans; action format not given"
+  },
+  "arxiv:2605.18746": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agents choose which perception, locomotion or manipulation abilities to deploy"
+  },
+  "arxiv:2606.04226": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM planners produce skill plans with preconditions checked in simulation"
+  },
+  "arxiv:2606.08610": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "agents write environment and reward code for RL training; they do not command the robot"
+  },
+  "arxiv:2606.13673": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "spatial reasoning agent answering benchmarks; no robot control"
+  },
+  "arxiv:2606.16458": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents search for policy repositories that compose primitives"
+  },
+  "arxiv:2606.19980": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "coding agents write training and algorithm code; the trained policy moves the robot"
+  },
+  "arxiv:2606.23565": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "AgentOS compiles instructions into skill graphs and re-plans from feedback"
+  },
+  "arxiv:2607.00272": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes and refines code-as-policy robot programs"
+  },
+  "arxiv:2607.05369": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents generate computation graphs of perception, planning and control nodes"
+  },
+  "arxiv:2607.08448": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "planner composes a frozen VLA primitive with analytic primitives"
+  },
+  "arxiv:2607.11119": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "agent sets end-effector target poses through tools in a visual workspace"
+  },
+  "arxiv:2607.14047": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM parses corrections into stored adjustments; how actions are issued is not described"
+  },
+  "arxiv:2607.17213": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "programming model and runtime for asynchronous robot agent pipelines"
+  },
+  "arxiv:2607.18060": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent decomposes tasks and routes them to VLA, WAM, RL and TAMP policies"
+  },
+  "arxiv:2607.27180": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM issues one atomic skill command per step"
+  },
+  "arxiv:2607.27599": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: agent searches action plans with world model; action format not given"
+  },
+  "arxiv:2608.03924": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "planner picks one tool or skill call at a time; plugin exposes move_to"
+  },
+  "arxiv:2608.04933": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: memory grounds goals before planning and execution; action format not given"
+  },
+  "arxiv:2608.11246": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agentic loop calls robot capabilities wrapped as tools"
+  },
+  "arxiv:2608.11350": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "frozen model plans over reusable skills it evolves"
+  },
+  "arxiv:2608.15549": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agents invoke Misty skills and bind sensor events to skills"
+  },
+  "arxiv:2608.16590": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "harness evolves code-based runtime critics and recovery skills around a frozen base policy"
+  },
+  "arxiv:2608.22971": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "planner selects among executable skill sequences and executes the first action"
+  },
+  "arxiv:2608.29896": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "main agent invokes skills through a functional skill interface"
+  },
+  "arxiv:2609.08402": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "MLLM makes verification and cooperation judgments; algorithmic routing moves robots"
+  },
+  "arxiv:2609.08444": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM planner selects high-level actions checked by a risk predictor"
+  },
+  "arxiv:2609.10522": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM picks discrete semantic action units that interpreters ground into local robot motion"
+  },
+  "arxiv:2609.10895": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "MLLM commits a reaction plan with chosen action and interception point"
+  },
+  "arxiv:2609.11225": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent runtime orchestrates navigation and inspection skills on the quadruped"
+  },
+  "arxiv:2609.11737": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM agent organizations for wildfire missions; action interface not given"
+  },
+  "arxiv:2609.12541": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "agent writes programs and issues motion commands, revising after each physical outcome"
+  },
+  "arxiv:2609.13335": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM writes pseudo-code plan of tool calls; tool granularity not described"
+  },
+  "arxiv:2609.15976": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: persistent memory for VLM planners; how actions are issued is not described"
+  },
+  "arxiv:2609.18520": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM decisions select governed UAV skills"
+  },
+  "arxiv:2609.19138": {
+   "A3g": [
+    "?"
+   ],
+   "note": "VLM proposes robot-tool actions executed one at a time; tool action format is not given"
+  },
+  "arxiv:2609.19315": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM generates symbolic plan actions checked by graph world model"
+  },
+  "arxiv:2609.19906": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes closed-loop policy code run as a policy"
+  },
+  "arxiv:2609.20056": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "high-level decisions orchestrate low-level skills"
+  },
+  "arxiv:2609.20330": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: navigation agent explores and proposes candidates; action interface is not described"
+  },
+  "arxiv:2609.20388": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent decomposes instructions into sub-goals executed by local visual navigation"
+  },
+  "arxiv:2609.22538": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "planner agent selects subtasks through parameterized mid-level skills"
+  },
+  "arxiv:2609.23841": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "reasoners generate sensing waypoints the quadrotor flies before next pass"
+  },
+  "arxiv:2609.26499": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "VLM writes and runs its own code over a kinematics and vision service"
+  },
+  "arxiv:2609.27612": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "harness dispatches heterogeneous robot skills from model proposals"
+  },
+  "arxiv:2609.28530": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: body model guides VLM action selection; action format is not given"
+  },
+  "arxiv:2609.29389": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM measures scene with tools, chooses next motion, measures again"
+  },
+  "arxiv:2609.30428": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM hypotheses grounded via language map; action format not described"
+  },
+  "arxiv:2609.31418": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "language agent calls typed tools for navigation and re-observation requests"
+  },
+  "arxiv:2609.31770": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "GPT-6-Astra writes robot-control programs, including a visual-feedback routine"
+  },
+  "arxiv:2609.32862": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent calls atomic skills and compositions from a hierarchical skill system"
+  },
+  "arxiv:2609.34276": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: navigation agent uses simple tools and memory; action format is not given"
+  },
+  "arxiv:2609.34969": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model selects among candidate waypoint actions each navigation step"
+  },
+  "arxiv:2609.35318": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "agent generates trajectories offline as training data"
+  },
+  "arxiv:2609.35432": {
+   "A3g": [
+    "Program",
+    "Skill"
+   ],
+   "note": "code-as-policy agent calls perception, planning and control tools including VLAs"
+  },
+  "arxiv:2609.35965": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM scheduler assigns subtasks; execution module produces collision-free routes"
+  },
+  "arxiv:2609.36151": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "VLM agent writes the reference trajectory and interaction contract executed by the kernel"
+  },
+  "arxiv:2609.36171": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM agent invokes and parameterizes RL-trained interaction skills"
+  },
+  "arxiv:2609.37359": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes policy program against perception and action API, then freezes it"
+  },
+  "arxiv:2609.37583": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "VLM picks subtasks and grounds object-relative geometric strategies for executor"
+  },
+  "arxiv:2609.38905": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: agent guides corrective data and policy updates; its action format is not given"
+  },
+  "arxiv:2609.39166": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: frozen VLM controller chooses actions from belief; action format not given"
+  },
+  "arxiv:2609.39304": {
+   "A3g": [
+    "Motion",
+    "Skill"
+   ],
+   "note": "agent poses a virtual target gripper via tools; one tool hands control to a policy"
+  },
+  "arxiv:2609.39915": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "Goal Agent sets adaptive goals executed by a Visuomotor Agent"
+  },
+  "arxiv:2610.01178": {
+   "A3g": [
+    "Program",
+    "Skill"
+   ],
+   "note": "agent tests corrective programs in twin and invokes learned or programmatic recovery"
+  },
+  "arxiv:2610.01569": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: per-UAV SLM in reason-act-observe loop; action format is not given"
+  },
+  "arxiv:2610.01939": {
+   "A3g": [
+    "Program",
+    "Skill"
+   ],
+   "note": "agent writes Python cells that compose primitives and VLA policies, then reads requested images"
+  },
+  "arxiv:2610.02204": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "MLLM coordinates control through a library of symbolic skills"
+  },
+  "arxiv:2610.02459": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes ROS 2 control programs, including closed-loop ones"
+  },
+  "arxiv:2610.02788": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent learns executable skills through a shared robot API and composes them"
+  },
+  "arxiv:2610.03615": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "frontier model sends language instructions to a fast local policy"
+  },
+  "arxiv:2610.05964": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent's social intent mapped to robot-native gestures, speech and facial expressions"
+  },
+  "arxiv:2610.06510": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM selects projected candidate nodes as next navigation waypoint"
+  },
+  "arxiv:2610.07327": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "model selects a typed candidate per behavior-tree node; a separate system executes"
+  },
+  "arxiv:2610.07621": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM outputs target end-effector positions and gripper open/close each step"
+  },
+  "arxiv:2610.07650": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: knowledge packet exchange between robots; how the agent acts is not described"
+  },
+  "arxiv:2610.10479": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes a policy that runs multiple observe-act steps per invocation"
+  },
+  "arxiv:2610.12126": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "MLLM marks destination points in images; navigation tools execute motion"
+  },
+  "arxiv:2610.12424": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agents act through skill code that is repaired from execution evidence"
+  },
+  "arxiv:2610.12457": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: frozen model controls robot directly; action format not given"
+  },
+  "arxiv:2610.12549": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes task programs on shared robot APIs"
+  },
+  "arxiv:2610.12761": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLMs output symbolic task plans that a verifier grounds into trajectories"
+  },
+  "arxiv:2610.12957": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "ReAct agent issues function calls to skills"
+  },
+  "arxiv:2610.13376": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes and revises robot policies tested in physical runs"
+  },
+  "arxiv:2610.13534": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agents act through a structured skill-level interface"
+  },
+  "arxiv:2610.13862": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM selects predefined behavior-tree skills through structured tool calls"
+  },
+  "arxiv:2610.14018": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents control robots by writing code in a minimal harness"
+  },
+  "arxiv:2610.14117": {
+   "A3g": [
+    "?"
+   ],
+   "note": "Astra executes environment steps during recovery; action format is not given"
+  },
+  "arxiv:2610.14224": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "harness self-improvement on office and job benchmarks; no robot control"
+  },
+  "arxiv:2610.15224": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM assigns robots parameterized subtasks or delegates them to a protocol"
+  },
+  "arxiv:2610.17089": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM selects navigation, exploration and interaction actions over an interaction graph"
+  },
+  "arxiv:2610.17657": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "reference agent calls skills executed by rule-based oracle System 1"
+  },
+  "arxiv:2610.17881": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "agent generates reference motion and reward for policy training"
+  },
+  "arxiv:2610.18835": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "real2sim simulation toolkit; agents tune physics, not robot control"
+  },
+  "arxiv:2610.19913": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "orchestrator dispatches each manipulation unit to a registry policy"
+  },
+  "arxiv:2610.20474": {
+   "A3g": [
+    "Program",
+    "Skill"
+   ],
+   "note": "coding agent refines procedures and tests alternative instructions sent to VLA"
+  },
+  "arxiv:2610.21586": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "framework passes point goals to X-NavDP and verifies each node arrival"
+  },
+  "arxiv:2610.22471": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "System-2 reasoner coordinates a System-1 controller such as π0.5 in closed loop"
+  },
+  "arxiv:2610.22736": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "coding agent writes spatial memory code; no robot motion commanded"
+  },
+  "arxiv:2610.23098": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes team behavior trees as collaboration programs, revised from feedback"
+  },
+  "arxiv:2610.23479": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "agent calls motion and perception tools in one Python cell per turn"
+  },
+  "arxiv:2610.23826": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "system builds robot skills and experimental workflows in place of manual programming"
+  },
+  "arxiv:2610.24016": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "VLM agent calls perception and grasp skills and emits grasp poses and 3D waypoints"
+  },
+  "arxiv:2610.25114": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "frontier model writes skill code offline; frozen skills run as code"
+  },
+  "arxiv:2610.25287": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "frontier LMs command end-effector poses on real arms"
+  },
+  "arxiv:2610.25946": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents write multi-agent pathfinding policies as code evaluated in simulation"
+  },
+  "arxiv:2610.26848": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: benchmark of VLM agents improving on manipulation; action format is not given"
+  },
+  "arxiv:2610.27039": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "benchmark of task environments; no own agent system or action interface described"
+  },
+  "arxiv:2610.27350": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "harness loop asks model for the next motion each step"
+  },
+  "arxiv:2610.27613": {
+   "A3g": [
+    "?"
+   ],
+   "note": "agent selects actions through general-purpose robot tools; tool action format is not given"
+  },
+  "arxiv:2610.29677": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "survey of recursive self-improvement in robot learning"
+  },
+  "arxiv:2610.30043": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "frozen MLLM acts through multi-level executable skills run by robot policies"
+  },
+  "arxiv:2610.30136": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "one model writes parameterized skill code and emits low-level motor commands"
+  },
+  "arxiv:2610.30197": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM planner emits validated JSON output; the action content is not given"
+  },
+  "arxiv:2610.30478": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: memory study for VLM on a reach task; action format not given"
+  },
+  "arxiv:2610.30587": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: local and cloud models hand off control; action format is not given"
+  },
+  "arxiv:2610.31013": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM selects predefined executable robot capabilities for a request"
+  },
+  "arxiv:2610.32348": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: memory for VLM planner using motion planner or direct control; command format not given"
+  },
+  "arxiv:2610.32633": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM emits JSON destination and constraint policies projected into Nav2 costmaps"
+  },
+  "arxiv:2610.32636": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes industrial robot programs in vendor languages"
+  },
+  "arxiv:2610.33446": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent constructs executable loco-manipulation programs realized by IK and whole-body interfaces"
+  },
+  "arxiv:2610.34370": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent calls perception, navigation, manipulation and locomotion tools and skills"
+  },
+  "arxiv:2610.35051": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: meta-agent edits robot harnesses; how the acting agent issues actions is not described"
+  },
+  "arxiv:2610.35172": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: memory and retry briefs for navigation; how actions are issued is not described"
+  },
+  "arxiv:2610.35604": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: harness allocates control between policy and agent; action format not described"
+  },
+  "arxiv:2610.36013": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "high-level decision model coordinates manipulation and navigation skills"
+  },
+  "arxiv:2610.37533": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: VLM failure diagnosis and repair policy; repair action format not given"
+  },
+  "arxiv:2610.38388": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes task programs composing controllers from a library"
+  },
+  "arxiv:2610.39180": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent pursues subgoals with EmbodiedBench high-level actions on EB-Habitat and EB-ALFRED"
+  },
+  "arxiv:2610.39446": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "agent picks waypoints, pixels, discrete adjustments or object-directed navigation"
+  },
+  "arxiv:2610.40799": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "agent writes code against guarded-motion primitives, reading a receipt after every call"
+  },
+  "arxiv:2610.41216": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: harness evolution and distillation for VLM planner; action format is not given"
+  },
+  "arxiv:2610.41383": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent matches protocol steps to validated skills and invokes them"
+  },
+  "arxiv:2610.41844": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM agent measures primitives and mate frames that a planner executes"
+  },
+  "arxiv:2610.41868": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM agent generates programs for robot control"
+  },
+  "arxiv:2610.42141": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding model rewrites control harness code around frozen policy"
+  },
+  "arxiv:2611.01560": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: open-model robot-use harness and scores; action format not described"
+  },
+  "arxiv:2611.01581": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes exoskeleton assistance policies as executable control code"
+  },
+  "arxiv:2611.02391": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLM coding agents write code patches that the multi-robot planner then runs"
+  },
+  "arxiv:2611.02691": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: agent probes scene to identify physics; how it acts is not described"
+  },
+  "arxiv:2611.05058": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "LLM synthesizes policies offline and acts online with metric residual checkpoints per action"
+  },
+  "arxiv:2611.05320": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "coding agent writes scene, expert controller and judge code to generate training data"
+  },
+  "arxiv:2611.06654": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "learned policy refined by offline RL; no agent decision layer commands the robot"
+  },
+  "arxiv:2611.06768": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents refine robot code into reusable executable skills"
+  },
+  "arxiv:2611.08039": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM selects 3D points and sends pelvis, torso, hand, gaze targets to tracker"
+  },
+  "arxiv:2611.09030": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents implement and revise robot policy code"
+  },
+  "arxiv:2611.09847": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "CUA issues keyboard and mouse actions on rendered controls each step"
+  },
+  "arxiv:2611.10748": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: LLM tactical-layer outputs grounded and stored as rules; output format not described"
+  },
+  "arxiv:2611.11509": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: MLLM under direct control with text memories; action format not given"
+  },
+  "arxiv:2611.11690": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent chooses mixture formulations that automated instruments dispense and measure"
+  },
+  "arxiv:2611.11941": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent writes graph-based flipping code that runs the robot"
+  },
+  "arxiv:2611.12139": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agents produce action plans for robotic execution of experiment protocols"
+  },
+  "arxiv:2611.12409": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM planner selects symbolic actions grouped into bimanual stages with conditions"
+  },
+  "arxiv:2611.12654": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM outputs typed plans assigning robots pickups, goals and formations"
+  },
+  "arxiv:2611.12885": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: frozen model learns task memory by rehearsal; action format is not given"
+  },
+  "arxiv:2611.12983": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM stages propose task goals and execution details for skill execution"
+  },
+  "arxiv:2611.13039": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM planner sequences atomic skills executed by a skill-conditioned VLA"
+  },
+  "arxiv:2611.13251": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "system executes each printed protocol step, setting its parameters and speed"
+  },
+  "arxiv:2611.13292": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "LLM explains rover planner trajectories and reruns planner; does not command rover"
+  },
+  "arxiv:2611.14115": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: safety benchmark and gating harness; action format not described"
+  },
+  "arxiv:2611.15317": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "LLM writes PDDL; temporal planner schedules skill actions for both arms"
+  },
+  "arxiv:2611.16009": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model drives the arm directly through a fixed harness; each motion can be stopped early"
+  },
+  "arxiv:2611.16487": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: KV-cache reuse for agent memory; how actions are issued is not described"
+  },
+  "arxiv:2611.16872": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agent revises code policies, frozen programs run without agent"
+  },
+  "arxiv:2611.17110": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "latent-action training for an embodied foundation model; no agent decision layer"
+  },
+  "arxiv:2611.17598": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agentic workflow turns the instruction into subtasks run by MELIOR navigation model"
+  },
+  "arxiv:2611.18026": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "multimodal planner generates primitive plans checked by a safety inspector"
+  },
+  "arxiv:2611.18298": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "VLM writes staged cost program that a sampling-based MPC executes"
+  },
+  "arxiv:2611.18562": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model generates the next end-effector pose after each observation, without a harness"
+  },
+  "arxiv:2611.19912": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: agent authorizes a bounded action set; the action format is not given"
+  },
+  "arxiv:2611.20230": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "step records are agent goals, not motions"
+  },
+  "arxiv:2611.27499": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "LLM issues primitive navigation actions from RGB in closed loop"
+  },
+  "arxiv:2611.27689": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: Actor acts through a robot-control interface; its action format is not given"
+  },
+  "arxiv:2611.29912": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent chooses areas and memory nodes; occupancy map supplies executable routes"
+  },
+  "arxiv:2611.30997": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: planner controls robots through tool calls; tool level is not described"
+  },
+  "arxiv:2611.31053": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: harness optimized around frozen execution policies; how the agent issues actions is not described"
+  },
+  "arxiv:2611.31201": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "frontier model acts as policy via spatial targets and short multi-action sequences"
+  },
+  "arxiv:2611.31894": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents evolve task graphs and skill code, deployed as frozen programs"
+  },
+  "arxiv:2611.32093": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes and repairs executable robot control programs"
+  },
+  "arxiv:2611.32186": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM harness selects among learned RL locomotion skills"
+  },
+  "arxiv:2611.32238": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent invokes visuomotor policies and hands off at their boundary"
+  },
+  "arxiv:2611.32533": {
+   "A3g": [
+    "?"
+   ],
+   "note": "agent takes control for reasoning and recovery; its action format is not given"
+  },
+  "arxiv:2611.32649": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: benchmark with UI harness for agents; robot action format not given"
+  },
+  "arxiv:2611.32813": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "VLM and PDDL solver plan learned skills, steered by language"
+  },
+  "arxiv:2611.33915": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "manipulation encoded as executable procedures that compute actions from observations"
+  },
+  "arxiv:2611.34750": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "LLM writes 6-DoF end-effector keyposes per call, observes, writes next"
+  },
+  "arxiv:2611.39553": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agentic brain writes intents that the world-action model turns into actions"
+  },
+  "arxiv:2611.39595": {
+   "A3g": [
+    "?"
+   ],
+   "note": "agent drives the arm through nine low-level tools; tool action format is not given"
+  },
+  "arxiv:2611.39655": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM points in overhead view or BEV to select navigation targets"
+  },
+  "arxiv:2611.39816": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: agent redesigns its own hardware from feedback; how it issues motion is not described"
+  },
+  "arxiv:2611.40946": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "planner commits follow-up skills, waits for observations or reacts to reports"
+  },
+  "arxiv:2612.01893": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "coding agent runs short checked Python programs; local agent makes step-limited fine motions"
+  },
+  "arxiv:2612.02557": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "models issue end-effector commands each step in closed-loop manipulation"
+  },
+  "arxiv:2612.03077": {
+   "A3g": [
+    "?"
+   ],
+   "note": "abstract: distilled VLM planner with tool feedback; action format not described"
+  },
+  "arxiv:2612.03276": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "evaluated with EB-ALFRED and EB-Habitat high-level action sets"
+  },
+  "arxiv:2612.03729": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "student calls a shared skill interface and picks retry parameters or replan target"
+  },
+  "benchmark:aa robotics sim v0 1": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "LLMs in coding-agent harnesses control the humanoid through code they write"
+  },
+  "benchmark:robowild": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agents run in ReAct and coding-agent harnesses; ReAct action format not given"
+  },
+  "demo:akira sasaki robot dog training and design": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "Astra writes RL training and CAD code; the trained policy moves the robot"
+  },
+  "demo:andre infante fridge to sink can transfer": {
+   "A3g": [
+    "?"
+   ],
+   "note": "background: sim can transfer; action interface not disclosed"
+  },
+  "demo:artur ishmaev architectural painting and portrait": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra took control of the painting robot; the interface is not described"
+  },
+  "demo:axel video conditioned mobile manipulation": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model chooses end-effector or joint-space actions itself"
+  },
+  "demo:dhvanil camera guided brush calibration": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "Astra nudges arm and observes camera response between nudges"
+  },
+  "demo:dmytro hrybov dexterous hand drawing": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Astra writes the MuJoCo setup and drawing controller code"
+  },
+  "demo:dmytro hrybov six legged dual arm transport": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "model builds the MuJoCo embodiment and writes the controller"
+  },
+  "demo:eren chen balancing on a ball": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: model produced an RL demo; how it built or drives the policy is not given"
+  },
+  "demo:flood sung g1 cola bottle pickup": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Codex agent controls G1; how it acts is not stated"
+  },
+  "demo:flood sung g1 navigation": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: GPT-6 agent guides simulated G1; trajectory interface is not described"
+  },
+  "demo:gpt policy eval": {
+   "A3g": [
+    "?"
+   ],
+   "note": "background: inputs and tasks described; how model commands robot not given"
+  },
+  "demo:h four robot juggling": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "Astra built the MuJoCo juggling demo; no real-time model control"
+  },
+  "demo:h thermalpastor g1 bicycle controller": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Astra writes and debugs the bicycle control code"
+  },
+  "demo:h thermalpastor g1 stair climbing failure": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model outputs 29 joint targets per 20 ms step"
+  },
+  "demo:h thermalpastor two robot juggling": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: model orchestrates two robots in MuJoCo; interface is not given"
+  },
+  "demo:hakim phun robodojo tasks": {
+   "A3g": [
+    "?"
+   ],
+   "note": "task clips only; control interface is not stated"
+  },
+  "demo:jay chooi robocurve block placement puzzle insertion": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "agent requests absolute end-effector poses through move_to each turn"
+  },
+  "demo:jay chooi robocurve stationerybench": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "Astra outputs end-effector poses executed through IK"
+  },
+  "demo:jiafei duan tabletop control harness": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra in an LLM harness solves a sim task; action interface not described"
+  },
+  "demo:jiawei gu humanclaw": {
+   "A3g": [
+    "?"
+   ],
+   "note": "harness drives pretrained motion generator; what Astra sends it is not given"
+  },
+  "demo:k7agar instruction following manipulation": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "Astra plans targets executed by an inverse-kinematics layer"
+  },
+  "demo:k7agar standing a block upright": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post shows the outcome only; action interface is not given"
+  },
+  "demo:k7agar table wiping attempt": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: wiping attempt shown; action interface not described"
+  },
+  "demo:kaifeng zhang ethernet cable insertion": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra plugs in a cable; how it commands the robot is not given"
+  },
+  "demo:kaifeng zhang keyboard typing": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post describes Astra learning to type; action interface not given"
+  },
+  "demo:lingxiao guo video to wuji hand retargeting": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: model asked for real2sim and retargeting; interface not given"
+  },
+  "demo:ludocomito color ordered stacking": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: stacking comparison; how model acts on robot not described"
+  },
+  "demo:ludocomito three layer pyramid and recovery": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: model plans on the fly from camera and robot state; action format not given"
+  },
+  "demo:ludovico comito carla driving planner": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra as high-level driving planner in CARLA; output format not described"
+  },
+  "demo:qineng wang interlocking parts and rope threading": {
+   "A3g": [
+    "?"
+   ],
+   "note": "demo shows solved puzzles; how Astra commands the robot is not given"
+  },
+  "demo:ramya iyer astra paints": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "VLM plans brush strokes each round after seeing the canvas"
+  },
+  "demo:srinivas go1 blind stair locomotion": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model outputs 50 Hz joint targets directly each call"
+  },
+  "demo:srinivas go1 walking through direct actions": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "model emits 50 Hz joint targets like an RL policy"
+  },
+  "demo:techniahqrobot humanoid table climbing": {
+   "A3g": [
+    "?"
+   ],
+   "note": "clip shows humanoid climbing; how actions are generated is not stated"
+  },
+  "demo:thijs so 101 brush painting": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra plans one-minute action batches and monitors; action format not given"
+  },
+  "demo:wenli xiao tonghe zhang video conditioned robot imitation": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Codex coding agent is prompted to drive the arm from a human video"
+  },
+  "demo:wentao zhu chengyang li sharpa pen spinning": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "Astra codes the Isaac Lab task and trains the RL policy that controls the hand"
+  },
+  "demo:xiao hu dexgpt hand video retargeting": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Astra wrote the tracking, IK retargeting and grasp refinement pipeline"
+  },
+  "demo:yanjie ze robot hand rubik s cube": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post states action interface is not detailed"
+  },
+  "demo:yassine yousfi yad use robot interface": {
+   "A3g": [
+    "?"
+   ],
+   "note": "function-call and MCP access to arm; call format not given"
+  },
+  "demo:zhiyang frank dou so101 red pen pickup": {
+   "A3g": [
+    "Program",
+    "Motion"
+   ],
+   "note": "model writes motion scripts using kinematics code, checks camera between scripts"
+  },
+  "demo:zhiyang frank dou wuji2 hand self righting": {
+   "A3g": [
+    "?"
+   ],
+   "note": "post: Astra moves the hand from camera feedback; action format is not given"
+  },
+  "gh:agenticros/agenticros": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agents call ROS 2 capabilities as named skills over MCP"
+  },
+  "gh:alee792/robojev": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "typed decisions sequence reusable manipulation primitives"
+  },
+  "gh:anonymous-report-421/eval-of-gpt-6-astra-as-policy": {
+   "A3g": [
+    "?"
+   ],
+   "note": "Astra controls directly and corrects pi0.5 actions; action format is not given"
+  },
+  "gh:automatika-robotics/embodied-agents": {
+   "A3g": [
+    "?"
+   ],
+   "note": "background: ROS 2 component graphs with models; motion command format not described"
+  },
+  "gh:cerulion-inc/cerulion": {
+   "A3g": [
+    "?"
+   ],
+   "note": "harness offers arm-control MCP tools; their command format is not given"
+  },
+  "gh:dimensionalos/dimos": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "runtime exposes agent skills, navigation and perception via Python, CLI or MCP"
+  },
+  "gh:eust-w/open-robotics-plugin": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "installer adapting robotics skills to coding-agent harnesses"
+  },
+  "gh:fast-rua/making-rua-fast": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Codex agent writes Python actions queued on execution kernel"
+  },
+  "gh:fbddcz/embodied-jev": {
+   "A3g": [
+    "Skill",
+    "Motion"
+   ],
+   "note": "model selects skills or makes stepwise XYZ and gripper decisions"
+  },
+  "gh:google-deepmind/robotics-antigravity-plugin": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "coding agents generate controllers tested in MuJoCo before hardware"
+  },
+  "gh:hao-ai-lab/ora": {
+   "A3g": [
+    "?"
+   ],
+   "note": "model calls perception and bounded motion tools; tool arguments are not described"
+  },
+  "gh:haosulab/mplib": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "motion planning library; no agent"
+  },
+  "gh:hebbian-robotics/rua": {
+   "A3g": [
+    "?"
+   ],
+   "note": "SDK compiles model-requested actions; action format is not given"
+  },
+  "gh:hku-sail/real2sim_gpt6_astra": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "visual reconstruction and replay scripts; no agent control"
+  },
+  "gh:ianhequn/agent-home-robot-hub": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "sensor-onboarding skill and metadata validator; infrastructure tool"
+  },
+  "gh:jianglongye/dexterous-astra": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "Astra-written zero-shot controller scripts for pen spinning and cube manipulation"
+  },
+  "gh:kevinxu02/aha-3d": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "video-to-scene reconstruction tool, no robot control"
+  },
+  "gh:kevinzakka/mjbatch": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "batched MuJoCo simulation backend"
+  },
+  "gh:lpigeon/ros-skill": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "CLI tool exposing ROS commands to agents"
+  },
+  "gh:lykycy123/robojev": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "JEV issues XYZ motion and gripper commands per model call"
+  },
+  "gh:lzr-s/flying-agent": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "vision model calls flight tools to adjust drone viewpoint step by step"
+  },
+  "gh:moveit/moveit2": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "motion planning library used as a tool"
+  },
+  "gh:nasa-jpl/rosa": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent operates ROS robots through configured tools"
+  },
+  "gh:nssmd/roborsi": {
+   "A3g": [
+    "?"
+   ],
+   "note": "code and report on robot self-evolution; action format not described"
+  },
+  "gh:nvidia/skills": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "catalog of agent skills and plugins"
+  },
+  "gh:omnilink-tech/omnisim": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "simulator with HTTP and MCP interfaces"
+  },
+  "gh:openmoss/openeta": {
+   "A3g": [
+    "?"
+   ],
+   "note": "framework with swappable planners and MCP tools; tool level is not described"
+  },
+  "gh:openrobokit/robokit": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "IK, motion planning and grasp optimization library"
+  },
+  "gh:openroboto-ai/jev-robot-control": {
+   "A3g": [
+    "?"
+   ],
+   "note": "README: model comparison on xArm7; control interface not described"
+  },
+  "gh:opensensenova/sensenova-roborsi": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent calls robot tools over MCP and VLA skills"
+  },
+  "gh:physical-intelligence/openpi": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "robot policy implementations and training code; no agent layer"
+  },
+  "gh:real2gym/real2gym": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent writes Python stage code executed with visual feedback between stages"
+  },
+  "gh:robosimstudio/robosimstudio": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "Real2Sim simulation toolkit"
+  },
+  "gh:robotecai/rai": {
+   "A3g": [
+    "?"
+   ],
+   "note": "ROS 2 agent framework with robot-specific tools; command format not given"
+  },
+  "gh:robotmcp/ros-mcp-server": {
+   "A3g": [
+    "?"
+   ],
+   "note": "background: MCP bridge sending ROS messages; command granularity not described"
+  },
+  "gh:ros-navigation/navigation2": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "navigation stack tool that agents can send goals to"
+  },
+  "gh:stacx-lab/kinex": {
+   "A3g": [
+    "?"
+   ],
+   "note": "harness: agents use skills and tools on devices; action format is not given"
+  },
+  "gh:starvla/starroboeval": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "benchmark integration"
+  },
+  "gh:steerix-home/robo-jev": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "model emits 10 Hz typed decisions; gripper, path, force delegated to rules"
+  },
+  "gh:strands-labs/robots": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent calls robot tools and policy execution"
+  },
+  "gh:xiao-yang25/robot-harness": {
+   "A3g": [
+    "Skill"
+   ],
+   "note": "agent proposals dispatched as robot skills to backend executors"
+  },
+  "gh:yidayang/embodify": {
+   "A3g": [
+    "Motion"
+   ],
+   "note": "MCP motion tools return displacement and remaining error after each motion"
+  },
+  "learning:agentic robotics": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "video walkthrough of papers; learning resource"
+  },
+  "project:ros 2": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "robot middleware"
+  },
+  "report:cl o from robot use to robot dev agents": {
+   "A3g": [
+    "n/a"
+   ],
+   "note": "agent builds sim, teachers and data, then trains the policy the robot runs"
+  },
+  "report:physicalrsi 1 0 recursive self harness for scaling embodied skills": {
+   "A3g": [
+    "Program"
+   ],
+   "note": "agent rewrites robot-control code, tools and skills from execution feedback"
+  },
+  "report:transferring the intelligence of vlms to robotic control": {
+   "A3g": [
+    "?"
+   ],
+   "note": "only the title is given; action format not described"
+  }
+ }
+}
