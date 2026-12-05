@@ -8,7 +8,7 @@
 
 </div>
 
-本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 606 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-04。
+本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 607 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-04。
 
 ## 目录
 
@@ -53,7 +53,7 @@
 | **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
-| **W** | 47 | 68 | 0 | 6 | 8 | 129 |
+| **W** | 47 | 69 | 0 | 6 | 8 | 130 |
 | **Co** | 1 | 8 | 0 | 0 | 0 | 9 |
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
@@ -283,7 +283,7 @@
 <tr><td width="230"><img src="assets/thumbs/2403.01823.webp" width="220"></td><td><b>RT-H: Action Hierarchies Using Language</b><br><sub>Suneel Belkhale et al. · 2024-03-04</sub><br>RT-H 在任务与动作之间插入“move arm forward”这类语言动作，使差异较大的任务能共享数据，人们也可以用语言纠正策略。<br><sub>[<a href="https://arxiv.org/abs/2403.01823">论文</a>] [<a href="https://rt-hierarchy.github.io">主页</a>] &nbsp; A1 n/a · A3 n/a · A5 W</sub></td></tr>
 </table>
 
-另有 53 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
+另有 54 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
 
 另有 46 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
@@ -352,7 +352,7 @@
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
 | S2 · 仅智能体 | [312](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
-| S2→S1 · 智能体调用学习到的技能 | [201](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
+| S2→S1 · 智能体调用学习到的技能 | [202](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · 按需调用智能体 | [9](TAXONOMY_INDEX_zh.md#s1s2--按需调用智能体) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · 智能体审查 / 引导策略 | [10](TAXONOMY_INDEX_zh.md#s2s1--智能体审查--引导策略) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
 | n/a | [73](TAXONOMY_INDEX_zh.md#na) | [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) · [ROAM-Bench](https://arxiv.org/abs/2611.33143) |
@@ -364,7 +364,7 @@
 | T · 工具调用 | [235](TAXONOMY_INDEX_zh.md#t--工具调用) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | C · 代码 / 程序 | [254](TAXONOMY_INDEX_zh.md#c--代码--程序) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
 | N · 原生软件栈（终端、ROS 2） | [22](TAXONOMY_INDEX_zh.md#n--原生软件栈终端ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
-| S · 调用学习到的技能（VLA） | [201](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
+| S · 调用学习到的技能（VLA） | [202](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
 | ? · 摘要中无法判断 | [20](TAXONOMY_INDEX_zh.md#--摘要中无法判断) | [HeMeR](https://arxiv.org/abs/2611.16487) · [BioMARS 2.0](https://arxiv.org/abs/2611.12139) · [Closing the Dynamics Gap through Self-Directed Robotic…](https://arxiv.org/abs/2611.02691) · [RetroNav](https://arxiv.org/abs/2610.35172) |
 | n/a · 不适用（综述、基准、数据集、仿真器、硬件、端到端策略） | [71](TAXONOMY_INDEX_zh.md#na--不适用综述基准数据集仿真器硬件端到端策略) | [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) · [ROAM-Bench](https://arxiv.org/abs/2611.33143) |
 
@@ -584,10 +584,11 @@
 <tr><td></td><td><b>Cléo: From Robot-Use To Robot-Dev Agents</b><br><sub>2026-12-01</sub><br>机器人开发智能体 Cléo 在仿真中构建场景孪生，从 RL 或特权状态教师获取示范并对策略进行后训练，将真实机器人拾取成功率从 18.3% 提升到 88.3%。<br><sub>[<a href="https://cleo.blog/">主页</a>] &nbsp; A1 C · A3 S2▷S1 · A5 W</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2611.40946.webp" width="220"></td><td><b>RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling</b><br><sub>Chi Zhang et al. · 2026-11-30</sub><br>RA-RT 允许规划器在执行过程中提交后续技能、等待新观测或响应中间报告，其 9B 规划器无需真实机器人微调即可迁移到四种真实机械臂配置。<br><sub>[<a href="https://arxiv.org/abs/2611.40946">论文</a>] [<a href="https://research.beingbeyond.com/ra-rt">主页</a>] &nbsp; A1 T · A3 S2 · A5 W</sub></td></tr>
 </table>
-<details><summary>展开其余 57 条</summary>
+<details><summary>展开其余 58 条</summary>
 
 <table>
 <tr><td width="230"><img src="assets/thumbs/2611.39194.webp" width="220"></td><td><b>ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video</b><br><sub>Junli Ren et al. · 2026-11-29</sub><br>ATLAS 根据一段人类视频和一条提示生成编辑后的动作参考，交由冻结的人形机器人全身跟踪器执行，在线 RL 将真实环境中从地面拾取物体的成功率从 25% 提升到 63%。<br><sub>[<a href="https://arxiv.org/abs/2611.39194">论文</a>] [<a href="https://atlas-humanoid.github.io/">主页</a>] &nbsp; A1 S · A3 S2→S1 · A5 W</sub></td></tr>
+<tr><td width="230"><img src="assets/thumbs/2611.39553.webp" width="220"></td><td><b>AWAM-0: Agentic World Action Model for Embodied Intelligence</b><br><sub>Ruiqi Song et al. · 2026-11-29</sub><br>AWAM-0 由两部分组成：智能体推理脑负责生成和修正意图，世界-动作脑据此同时预测未来状态和可执行动作，并把预测出的后果反馈给推理脑形成闭环。<br><sub>[<a href="https://arxiv.org/abs/2611.39553">论文</a>] &nbsp; A1 S · A3 S2→S1 · A5 W</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2611.34750.webp" width="220"></td><td><b>SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator</b><br><sub>Xiang Li et al. · 2026-11-25</sub><br>SOLVE 让免训练的多模态 LLM 每次调用写出少量有序的 6-DoF 关键位姿交给运动规划器，在 RoboDojo 和 RoboLab 上分别达到 74.5% 和 84.5%，每回合平均成本 1.7 美元。<br><sub>[<a href="https://arxiv.org/abs/2611.34750">论文</a>] [<a href="https://serenos.github.io/solve-website/">主页</a>] &nbsp; A1 T · A3 S2 · A5 Ctx</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2611.32016.webp" width="220"></td><td><b>RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation</b><br><sub>Liyang Li et al. · 2026-11-24</sub><br>RoboHarness-RL 先用教师示范微调 Qwen3.5-9B，再对工具调用进行多轮 RL，将 RoboTwin 2.0 上的成功率从 31.2% 提升到 44.0%，LIBERO-Pro 上从 57.8% 提升到 73.3%。<br><sub>[<a href="https://arxiv.org/abs/2611.32016">论文</a>] [<a href="https://aim-uofa.github.io/RoboHarness-RL/">主页</a>] &nbsp; A1 T,S · A3 S2→S1 · A5 W</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2611.31201.webp" width="187"></td><td><b>Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness</b><br><sub>Xiao-Ming Wu et al. · 2026-11-23</sub><br>Embo-Harness 在由前沿模型直接充当策略的 harness 中考察提示、规划、动作执行和工具使用，并将六项发现总结为一套方案，在 RoboLab-120 上达到 83.3%。<br><sub>[<a href="https://arxiv.org/abs/2611.31201">论文</a>] [<a href="https://github.com/DravenALG/Embo-Harness">代码 ★82</a>] [<a href="https://dravenalg.github.io/projects/Embo-Harness/">主页</a>] &nbsp; A1 T · A3 S2 · A5 W</sub></td></tr>
@@ -768,7 +769,7 @@
 <tr><td width="230"><img src="assets/thumbs/2609.13335.webp" width="193"></td><td><b>Bridging Thought and Action: Taming Long-Horizon Instability in Open-Source LLM Agents with a MetaTool-Enhanced ROS Framework</b><br><sub>Kazi Abrar Mahmud et al. · 2026-09-11</sub><br>一个面向开源 LLM 的 ROS-Agent 变体加入 MetaTool，让模型在行动前先写出工具调用的伪代码计划，在复杂任务上最多提升约 24%。<br><sub>[<a href="https://arxiv.org/abs/2609.13335">论文</a>] &nbsp; A1 C,N · A3 S2 · A5 ∅</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2609.12285.webp" width="188"></td><td><b>AnchorVLN: Geometry-Anchored Vision-Language Grounding Reasoning for Open-Vocabulary Navigation</b><br><sub>Long Giang Vu et al. · 2026-09-10</sub><br>AnchorVLN 把导航封装为 MCP 服务器，其工具从不接受米或弧度作为参数，因此语义由 VLM 提供、数值由几何计算决定，在 CMU 挑战赛的指令跟随任务上得分 64.4%。<br><sub>[<a href="https://arxiv.org/abs/2609.12285">论文</a>] [<a href="https://github.com/aryanmangal769/embodied-nav-mcp">代码 ★1</a>] &nbsp; A1 T · A3 S2 · A5 ∅</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2607.27180.webp" width="202"></td><td><b>HumanCLAW: Can Vision-Language Models Act Through a Body?</b><br><sub>Li Siyao et al. · 2026-07-29</sub><br>HumanCLAW 让 VLM 每步发出一条原子技能指令，再转为不到一秒的全身运动执行，平衡误差被排除在外，九个 VLM 中最好的成功率为 16.8%。<br><sub>[<a href="https://arxiv.org/abs/2607.27180">论文</a>] &nbsp; A1 T · A3 S2 · A5 ∅</sub></td></tr>
-<tr><td width="230"><img src="assets/thumbs/2607.11119.webp" width="220"></td><td><b>VIA: Visual Interface Agent for Robot Control</b><br><sub>Hengyuan Hu et al. · 2026-07-13</sub><br>VIA 让现成的智能体用类似鼠标的工具探查像素并为虚拟末端执行器设定目标位姿，以零样本方式完成仿真中的桌面任务并操控真实移动操作机器人。<br><sub>[<a href="https://arxiv.org/abs/2607.11119">论文</a>] [<a href="https://github.com/hengyuan-hu/via">代码 ★12</a>] [<a href="https://via.hengyuanhu.com/">主页</a>] &nbsp; A1 T · A3 S2 · A5 ∅</sub></td></tr>
+<tr><td width="230"><img src="assets/thumbs/2607.11119.webp" width="220"></td><td><b>VIA: Visual Interface Agent for Robot Control</b><br><sub>Hengyuan Hu et al. · 2026-07-13</sub><br>VIA 让现成的 agent 通过一个虚拟的可视化工作台直接操控机械臂：用类似鼠标的工具查看像素、设定末端目标位姿，在仿真和真实移动操作机器人上都是零样本完成任务。<br><sub>[<a href="https://arxiv.org/abs/2607.11119">论文</a>] [<a href="https://github.com/hengyuan-hu/via">代码 ★12</a>] [<a href="https://via.hengyuanhu.com/">主页</a>] &nbsp; A1 T · A3 S2 · A5 ∅</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2607.07459.webp" width="179"></td><td><b>EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI</b><br><sub>Xinjie Wang et al. · 2026-07-08</sub><br>EmbodiedGen V2 把语言、图像和编辑指令转换为可直接用于仿真的 3D 世界，在其中进行 RL 训练使真实机器人成功率从 21.7% 提高到 75.0%。<br><sub>[<a href="https://arxiv.org/abs/2607.07459">论文</a>] [<a href="https://github.com/HorizonRobotics/EmbodiedGen">代码 ★736</a>] [<a href="https://horizonrobotics.github.io/EmbodiedGen/">主页</a>] [<a href="https://huggingface.co/datasets/HorizonRobotics/EmbodiedGenData">数据</a>]</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2606.10577.webp" width="134"></td><td><b>AgenticNav: Zero-Shot Vision-and-Language Navigation as a Tool-Calling Harness</b><br><sub>Yijian Li et al. · 2026-06-09</sub><br>AgenticNav 把零样本 VLN-CE 当作工具调用，VLM 选择目标像素、按需请求深度并回忆过去的视角，在 R2R-CE 上达到 76% 的成功率。<br><sub>[<a href="https://arxiv.org/abs/2606.10577">论文</a>] &nbsp; A1 T · A3 S1→S2 · A5 Ctx</sub></td></tr>
 <tr><td width="230"><img src="assets/thumbs/2606.08278.webp" width="220"></td><td><b>SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation</b><br><sub>Songlin Wei et al. · 2026-06-06</sub><br>SIMPLE 在一个人形机器人移动操作测试平台中结合 MuJoCo 的接触动力学与 IsaacSim 的渲染，包含 16 个全身任务、50 个场景和 1,000 多个物体，其中仿真策略得分与真实世界得分相符。<br><sub>[<a href="https://arxiv.org/abs/2606.08278">论文</a>] [<a href="https://github.com/physical-superintelligence-lab/SIMPLE">代码 ★384</a>] [<a href="https://psi-lab.ai/SIMPLE/">主页</a>] [<a href="https://huggingface.co/USC-PSI-Lab/psi-model">权重</a>] [<a href="https://huggingface.co/datasets/USC-PSI-Lab/psi-data">数据</a>] &nbsp; A1 S · A3 S2→S1 · A5 ∅</sub></td></tr>

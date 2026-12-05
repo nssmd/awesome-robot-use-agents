@@ -51,5 +51,102 @@
   "topics": [],
   "summary_source": "ours",
   "section": "benchmarks"
+ },
+ {
+  "id": "arxiv:2607.11119",
+  "type": "paper",
+  "title": "VIA: Visual Interface Agent for Robot Control",
+  "date": "2026-07-13",
+  "venue": null,
+  "arxiv": "2607.11119",
+  "authors": [
+   "Hengyuan Hu",
+   "Jensen Gao",
+   "Priya Sundaresan",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2607.11119"
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "taxonomy"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [],
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [
+    "H"
+   ],
+   "A5": [
+    "∅"
+   ]
+  },
+  "tag_source": "manual",
+  "topics": [],
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "taxonomy"
+ },
+ {
+  "id": "arxiv:2611.39553",
+  "type": "paper",
+  "title": "AWAM-0: Agentic World Action Model for Embodied Intelligence",
+  "date": "2026-11-29",
+  "venue": null,
+  "arxiv": "2611.39553",
+  "authors": [
+   "Ruiqi Song",
+   "Baiyong Ding",
+   "Shimin Shu",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2611.39553"
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "training"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [],
+  "tags": {
+   "A1": [
+    "S"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "topics": [],
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "training"
  }
 ]

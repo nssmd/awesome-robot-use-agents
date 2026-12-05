@@ -2182,8 +2182,8 @@
   "summary_zh": "Zero2Skill 的数据采集循环自主完成采集、验证和复位，同时由 LLM 把每条语言修正保存为可复用的调整，使人工工作时间降至遥操作的 16%。"
  },
  "arxiv:2607.11119": {
-  "summary": "VIA lets an off-the-shelf agent probe pixels with mouse-like tools and set target poses for a virtual end-effector, running tabletop tasks in simulation and a real mobile manipulator zero-shot.",
-  "summary_zh": "VIA 让现成的智能体用类似鼠标的工具探查像素并为虚拟末端执行器设定目标位姿，以零样本方式完成仿真中的桌面任务并操控真实移动操作机器人。"
+  "summary": "VIA lets an off-the-shelf agent drive a manipulator directly through a virtual visual workspace, probing pixels with mouse-like tools and setting end-effector target poses, zero-shot in simulation and on a real mobile manipulator.",
+  "summary_zh": "VIA 让现成的 agent 通过一个虚拟的可视化工作台直接操控机械臂：用类似鼠标的工具查看像素、设定末端目标位姿，在仿真和真实移动操作机器人上都是零样本完成任务。"
  },
  "arxiv:2607.08448": {
   "summary": "Harness VLA treats a frozen VLA as one retryable contact-rich primitive beside a few analytic ones and learns when each works, beating the best baselines by 38.6 points on LIBERO-Pro.",
@@ -3241,5 +3241,9 @@
   "summary": "starRoboEval wraps 14 simulation benchmarks, including LIBERO, RoboDojo, RoboTwin, RoboCasa365 and BEHAVIOR, as services with one protocol so any agent can be scored by each benchmark's native evaluator; a native GPT-6-Astra policy reaches 34.5% on its LIBERO selection and 20.0% on RoboDojo.",
   "summary_zh": "starRoboEval 把 LIBERO、RoboDojo、RoboTwin、RoboCasa365、BEHAVIOR 等 14 个仿真基准封装成统一协议的服务，任何 agent 都能接入并由各基准原生的评测器打分；直接用 GPT-6-Astra 当策略，在其 LIBERO 子集上成功率 34.5%，RoboDojo 上 20.0%。",
   "stresses": "one agent interface across 14 simulation benchmarks"
+ },
+ "arxiv:2611.39553": {
+  "summary": "AWAM-0 pairs an agentic reasoning brain that writes and refines intents with a world-action brain that predicts future states and actions, feeding predicted consequences back to close the loop.",
+  "summary_zh": "AWAM-0 由两部分组成：智能体推理脑负责生成和修正意图，世界-动作脑据此同时预测未来状态和可执行动作，并把预测出的后果反馈给推理脑形成闭环。"
  }
 }

@@ -330,6 +330,7 @@ Back to [README](README.md).
 - [Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs](https://arxiv.org/abs/2611.41406) <sub>2026-11-30 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453) <sub>2026-11-29 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
 - [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) <sub>2026-11-29 · A1 S · A3 S2→S1 · A5 W</sub>
+- [AWAM-0: Agentic World Action Model for Embodied Intelligence](https://arxiv.org/abs/2611.39553) <sub>2026-11-29 · A1 S · A3 S2→S1 · A5 W · judged by hand</sub>
 - [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041) <sub>2026-11-27 · A1 T,C,S · A3 S2→S1 · A5 Ctx</sub>
 - [LEAP: Lean as Policy for Verifiable Robot Control](https://arxiv.org/abs/2611.36564) <sub>2026-11-26 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
 - [LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670) <sub>2026-11-26 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
@@ -1157,6 +1158,7 @@ Back to [README](README.md).
 - [Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572) <sub>2026-11-29 · A1 C,S · A3 S2 · A5 ∅</sub>
 - [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453) <sub>2026-11-29 · A1 C,S · A3 S2→S1 · A5 Ctx</sub>
 - [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) <sub>2026-11-29 · A1 S · A3 S2→S1 · A5 W</sub>
+- [AWAM-0: Agentic World Action Model for Embodied Intelligence](https://arxiv.org/abs/2611.39553) <sub>2026-11-29 · A1 S · A3 S2→S1 · A5 W · judged by hand</sub>
 - [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041) <sub>2026-11-27 · A1 T,C,S · A3 S2→S1 · A5 Ctx</sub>
 - [LEAP: Lean as Policy for Verifiable Robot Control](https://arxiv.org/abs/2611.36564) <sub>2026-11-26 · A1 C,S · A3 S2→S1 · A5 ∅</sub>
 - [LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670) <sub>2026-11-26 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
