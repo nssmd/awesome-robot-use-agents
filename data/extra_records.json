@@ -1,0 +1,55 @@
+[
+ {
+  "id": "gh:starvla/starroboeval",
+  "type": "project",
+  "title": "starRoboEval: A Unified Embodied Benchmark Integration for Agentic Robotics",
+  "date": "2026-11-16",
+  "venue": null,
+  "links": {
+   "code": [
+    "https://github.com/starVLA/starRoboEval"
+   ],
+   "article": [
+    "https://starvla.github.io/blogs/starRoboEval/"
+   ]
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Benchmarks"
+   }
+  ],
+  "author": "starVLA",
+  "article_type": null,
+  "demo_tags": null,
+  "github": [
+   {
+    "repo": "starVLA/starRoboEval",
+    "stars": 4,
+    "stars_text": "4",
+    "pushed_at": "2026-11-18",
+    "via": "api",
+    "last_push": "2026-11",
+    "fetched": "2026-12-05"
+   }
+  ],
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark integration service, no single agent",
+  "topics": [],
+  "summary_source": "ours",
+  "section": "benchmarks"
+ }
+]

@@ -5967,6 +5967,62 @@
   "section": "training"
  },
  {
+  "id": "gh:starvla/starroboeval",
+  "type": "project",
+  "title": "starRoboEval: A Unified Embodied Benchmark Integration for Agentic Robotics",
+  "date": "2026-11-16",
+  "venue": null,
+  "links": {
+   "code": [
+    "https://github.com/starVLA/starRoboEval"
+   ],
+   "article": [
+    "https://starvla.github.io/blogs/starRoboEval/"
+   ]
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Benchmarks"
+   }
+  ],
+  "author": "starVLA",
+  "article_type": null,
+  "demo_tags": null,
+  "github": [
+   {
+    "repo": "starVLA/starRoboEval",
+    "stars": 4,
+    "stars_text": "4",
+    "pushed_at": "2026-11-18",
+    "via": "api",
+    "last_push": "2026-11",
+    "fetched": "2026-12-05"
+   }
+  ],
+  "tags": {
+   "A1": [
+    "n/a"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A4": [],
+   "A5": [
+    "n/a"
+   ]
+  },
+  "tag_source": "manual",
+  "tag_note": "benchmark integration service, no single agent",
+  "topics": [],
+  "summary_source": "ours",
+  "section": "benchmarks",
+  "summary": "starRoboEval wraps 14 simulation benchmarks, including LIBERO, RoboDojo, RoboTwin, RoboCasa365 and BEHAVIOR, as services with one protocol so any agent can be scored by each benchmark's native evaluator; a native GPT-6-Astra policy reaches 34.5% on its LIBERO selection and 20.0% on RoboDojo.",
+  "summary_zh": "starRoboEval 把 LIBERO、RoboDojo、RoboTwin、RoboCasa365、BEHAVIOR 等 14 个仿真基准封装成统一协议的服务，任何 agent 都能接入并由各基准原生的评测器打分；直接用 GPT-6-Astra 当策略，在其 LIBERO 子集上成功率 34.5%，RoboDojo 上 20.0%。",
+  "stresses": "one agent interface across 14 simulation benchmarks"
+ },
+ {
   "id": "arxiv:2611.20230",
   "type": "paper",
   "title": "A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots",

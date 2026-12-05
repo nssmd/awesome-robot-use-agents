@@ -398,11 +398,22 @@ def main():
         rec.update(over.get(rid, {}))
         out.append(rec)
 
+    # records added by hand that are not in the upstream lists (data/extra_records.json, same schema as papers.json)
+    seen = {r["id"] for r in out}
+    for rec in load(os.path.join(ROOT, "data", "extra_records.json"), []):
+        if rec["id"] not in seen:
+            s_extra = summ.get(rec["id"], {})
+            rec.setdefault("summary", s_extra.get("summary"))
+            if s_extra.get("summary_zh"):
+                rec.setdefault("summary_zh", s_extra["summary_zh"])
+            if s_extra.get("stresses"):
+                rec.setdefault("stresses", s_extra["stresses"])
+            out.append(rec)
     out.sort(key=lambda r: (r.get("date") or "0000"), reverse=True)
     json.dump(out, open(os.path.join(ROOT, "data", "papers.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(check, open(os.path.join(CACHE, "check.json"), "w"), indent=1, ensure_ascii=False)
     for r in out:
-        summary_inputs[r["id"]]["section"] = r["section"]
+        if r["id"] in summary_inputs: summary_inputs[r["id"]]["section"] = r["section"]
     json.dump(summary_inputs, open(os.path.join(CACHE, "summary_inputs.json"), "w"), indent=1, ensure_ascii=False)
     from collections import Counter
     print("records", len(out), Counter(r["type"] for r in out))

@@ -3236,5 +3236,10 @@
  "related-list:awesome astra embodied ai": {
   "summary": "A GitHub list collecting resources on how GPT-6 Astra is used in embodied AI and robotics.",
   "summary_zh": "一个 GitHub 列表，收集 GPT-6 Astra 在具身智能和机器人领域应用的相关资源。"
+ },
+ "gh:starvla/starroboeval": {
+  "summary": "starRoboEval wraps 14 simulation benchmarks, including LIBERO, RoboDojo, RoboTwin, RoboCasa365 and BEHAVIOR, as services with one protocol so any agent can be scored by each benchmark's native evaluator; a native GPT-6-Astra policy reaches 34.5% on its LIBERO selection and 20.0% on RoboDojo.",
+  "summary_zh": "starRoboEval 把 LIBERO、RoboDojo、RoboTwin、RoboCasa365、BEHAVIOR 等 14 个仿真基准封装成统一协议的服务，任何 agent 都能接入并由各基准原生的评测器打分；直接用 GPT-6-Astra 当策略，在其 LIBERO 子集上成功率 34.5%，RoboDojo 上 20.0%。",
+  "stresses": "one agent interface across 14 simulation benchmarks"
  }
 }
