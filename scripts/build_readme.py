@@ -65,8 +65,7 @@ L = {
             "rua_loop": "Diagram of one robot-use agent step: harness with model, interface, world, the return path, and properties P1 to P4",
             "taxonomy_map": "Mind-map of the five-axis taxonomy with the number of papers for each label and selected works as examples",
             "a3_a5_heatmap": "Heat map of paper counts, A5 improvement locus by A3 control hierarchy, with totals",
-            "granularity_years": "Stacked bars of the share of Skill, Program and Motion labels (A3g) among papers in each period",
-            "rua_grid": "Three-by-three grid of robot-use agent paradigms: control granularity (skill, program, motion) by loop (open, closed, closed with retained improvement), with example works",
+            "rua_grid": "Three-by-three grid of robot-use agent paradigms: control granularity (skill, program, motion) by feedback loop (open loop, checkpoint feedback, step feedback), with example works; a loop mark shows works that keep improvements across episodes",
             "benchmarks": "Benchmarks per release period, and a bubble grid of the topic tags they share",
             "leaderboard_robodojo": "Dumbbell chart of the RoboDojo official leaderboard agent entries, average score and success rate",
             "top_repos": "Bar chart of the most-starred repositories in the list",
@@ -92,8 +91,8 @@ L = {
                       "?": "? · the source does not say what one decision commands",
                       "n/a": "n/a · not an agent control setup"},
         "defining": "Defining RUA",
-        "grid_intro": "Robot-use agent systems differ in what one agent decision commands (A3g) and in how the loop closes around it. Closed loop means the agent is called again with execution feedback within the episode; an executor's own control loop does not count. Each cell names a paradigm, with works whose tags place them there.",
-        "grid_corner": "Loop \\ granularity", "grid_table": "The grid as a table",
+        "grid_intro": "Robot-use agent systems differ in what one agent decision commands (A3g) and in when the agent is called again with execution feedback. In open loop the agent plans or writes the program once and gets no feedback while it runs. With checkpoint feedback it is called again at subgoal boundaries or on failure, after a skill, program or motion segment finishes. With step feedback it observes after every command and decides the next one. An executor's own control loop does not count. Each cell names a paradigm, with works placed there from their abstracts; ↻ marks works that also keep improvements across episodes (A5 is Ctx, Har, W or Co).",
+        "grid_corner": "Feedback \\ granularity", "grid_table": "The grid as a table",
         "papers_intro": "Method papers not covered by the topical sections below, grouped by improvement locus (A5) and then by control hierarchy (A3).",
         "a5_names": {"∅": "∅ · nothing improves (fixed agent)", "Ctx": "Ctx · context, memory or skill store improves",
                      "Har": "Har · the harness improves", "W": "W · the weights improve", "Co": "Co · model and harness co-evolve",
@@ -157,8 +156,7 @@ L = {
             "rua_loop": "机器人使用智能体的一步：含模型的 harness、接口、外部世界、返回路径，以及性质 P1 至 P4",
             "taxonomy_map": "五轴分类思维导图，附每个标签的论文数和作为示例的精选工作",
             "a3_a5_heatmap": "热力图：A5 改进位置 × A3 控制层级的论文数，附合计",
-            "granularity_years": "堆叠条形图：各时期论文中 Skill、Program、Motion（A3g）标签的占比",
-            "rua_grid": "三乘三网格：控制粒度（技能、程序、动作）× 闭环程度（开环、闭环、闭环并保留改进）的机器人使用智能体范式，附示例工作",
+            "rua_grid": "三乘三网格：控制粒度（技能、程序、动作）× 反馈环（开环、检查点反馈、逐步反馈）的机器人使用智能体范式，附示例工作；循环标记表示在回合之间保留改进的工作",
             "benchmarks": "各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）",
             "leaderboard_robodojo": "哑铃图：RoboDojo 官方榜单上智能体条目的平均分和成功率",
             "top_repos": "条形图：列表中 GitHub 星标最多的仓库",
@@ -182,8 +180,8 @@ L = {
                       "?": "? · 原文没有说明一次决策给出什么",
                       "n/a": "n/a · 不是智能体控制设置"},
         "defining": "RUA 的定义",
-        "grid_intro": "机器人使用智能体系统的差别在于：一次决策给出什么（A3g），以及闭环如何围绕它形成。闭环指智能体在同一回合内带着执行反馈再次被调用，执行器自身的控制环不算。每格是一种范式，示例是标签落在该格的工作。",
-        "grid_corner": "闭环 \\ 粒度", "grid_table": "以表格查看网格",
+        "grid_intro": "机器人使用智能体系统的差别在于：一次决策给出什么（A3g），以及智能体何时带着执行反馈再次被调用。开环时，智能体只规划或编写一次程序，执行中得不到反馈。检查点反馈时，智能体在子目标边界或失败时再次被调用，即一个技能、一段程序或一段动作结束之后。逐步反馈时，智能体每条指令后都观察，再决定下一条。执行器自身的控制环不算。每格是一种范式，示例按摘要放入该格；↻ 表示该工作还在回合之间保留改进（A5 为 Ctx、Har、W 或 Co）。",
+        "grid_corner": "反馈 \\ 粒度", "grid_table": "以表格查看网格",
         "papers_intro": "不属于下面各专题的方法论文，先按改进位置（A5）、再按控制层级（A3）分组。",
         "a5_names": {"∅": "∅ · 不改进（固定智能体）", "Ctx": "Ctx · 上下文、记忆或技能库改进", "Har": "Har · harness 改进",
                      "W": "W · 模型权重改进", "Co": "Co · 模型与 harness 共同演化",
@@ -561,22 +559,24 @@ def load_grid():
 
 
 def grid_examples(recs, sel):
-    """{(row, col): [(record, short name)]} from data/rua_grid.json; every example is checked against its tags:
-    the column needs a matching A3g label, the improvement row an A5 locus, the other rows A5 = ∅."""
+    """{(row, col): [(record, short name, improves)]} from data/rua_grid.json. Rows are judged by hand from the abstract
+    (row_note); every example's column is checked against its A3g tags, and the improvement mark comes from its A5 tag."""
     g = load_grid()
     by_id = {r["id"]: r for r in recs}
     names = {w["id"]: w["name"] for w in sel["works"]}
     cols = {c["key"]: c for c in g["cols"]}
+    rows = {rw["key"] for rw in g["rows"]}
+    keep = set(g["improve_marker"]["a5"])
     out = {}
     for c in g["cells"]:
+        assert c["row"] in rows and c["col"] in cols, (c["row"], c["col"])
         ex = []
         for e in c["examples"]:
             r = by_id[e["id"]]
             assert set(cols[c["col"]]["a3g"]) & set(r["tags"].get("A3g") or []), (e["id"], c["col"], r["tags"].get("A3g"))
-            a5 = a5k(r)
-            assert (a5 in ("Ctx", "Har", "W", "Co")) if c["row"] == "improve" else a5 == "∅", (e["id"], c["row"], a5)
+            assert e.get("row_note"), e["id"]
             nm = e.get("name") or names.get(r["id"]) or r.get("display_name") or re.split(r":\s", r["title"])[0]
-            ex.append((r, nm))
+            ex.append((r, nm, a5k(r) in keep))
         out[(c["row"], c["col"])] = ex
     return g, out
 
@@ -588,6 +588,7 @@ def paren(a, b, lang):
 def rua_grid_section(lang, recs, sel):
     g, ex = grid_examples(recs, sel)
     k = "zh" if lang == "zh" else "en"
+    mark = g["improve_marker"]["glyph"]
     md = [L[lang]["grid_intro"] + "\n", figure(lang, "rua_grid")]
     md.append(f"<details><summary>{L[lang]['grid_table']}</summary>\n")
     md.append(f"| {L[lang]['grid_corner']} | " + " | ".join(paren(c[k], c['sub_' + k], lang) for c in g["cols"]) + " |")
@@ -597,9 +598,11 @@ def rua_grid_section(lang, recs, sel):
         row = []
         for c in g["cols"]:
             cell = cells[(rw["key"], c["key"])]
-            names = " · ".join(f"[{esc(nm)}]({primary_url(r)})" for r, nm in ex[(rw["key"], c["key"])])
+            names = " · ".join(f"[{esc(nm)}]({primary_url(r)})" + (" " + mark if imp else "")
+                               for r, nm, imp in ex[(rw["key"], c["key"])])
             row.append(f"**{cell[k]}**{'：' if lang == 'zh' else ': '}{cell['def_' + k]}" + (f" {names}" if names else ""))
         md.append(f"| {paren('**' + rw[k] + '**', rw['sub_' + k], lang)} | " + " | ".join(row) + " |")
+    md.append(f"\n{mark} {g['improve_marker'][k]}")
     md.append("\n</details>\n")
     return md
 
@@ -734,7 +737,6 @@ def build(lang, recs, leaderboard, sel):
             continue
         md.append(f"| **{a5}** | " + " | ".join(str(x) for x in row) + f" | {sum(row)} |")
     md.append("\n</details>\n")
-    md.append(figure(lang, "granularity_years"))
 
     # Selected works
     md.append(heading(2, H["selected"]))

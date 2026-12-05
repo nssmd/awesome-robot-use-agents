@@ -34,17 +34,19 @@
 
 ### RUA 的定义
 
-机器人使用智能体系统的差别在于：一次决策给出什么（A3g），以及闭环如何围绕它形成。闭环指智能体在同一回合内带着执行反馈再次被调用，执行器自身的控制环不算。每格是一种范式，示例是标签落在该格的工作。
+机器人使用智能体系统的差别在于：一次决策给出什么（A3g），以及智能体何时带着执行反馈再次被调用。开环时，智能体只规划或编写一次程序，执行中得不到反馈。检查点反馈时，智能体在子目标边界或失败时再次被调用，即一个技能、一段程序或一段动作结束之后。逐步反馈时，智能体每条指令后都观察，再决定下一条。执行器自身的控制环不算。每格是一种范式，示例按摘要放入该格；↻ 表示该工作还在回合之间保留改进（A5 为 Ctx、Har、W 或 Co）。
 
-<p align="center"><img src="assets/rua_grid.svg" alt="三乘三网格：控制粒度（技能、程序、动作）× 闭环程度（开环、闭环、闭环并保留改进）的机器人使用智能体范式，附示例工作" width="900"></p>
+<p align="center"><img src="assets/rua_grid.svg" alt="三乘三网格：控制粒度（技能、程序、动作）× 反馈环（开环、检查点反馈、逐步反馈）的机器人使用智能体范式，附示例工作；循环标记表示在回合之间保留改进的工作" width="900"></p>
 
 <details><summary>以表格查看网格</summary>
 
-| 闭环 \ 粒度 | 技能级（技能、子目标、给 VLA 的语言指令） | 程序级（代码与规约） | 动作级（末端位姿、路径点、关节） |
+| 反馈 \ 粒度 | 技能级（技能、子目标、给 VLA 的语言指令） | 程序级（代码与规约） | 动作级（末端位姿、路径点、关节） |
 |---|---|---|---|
-| **开环**（一次规划或编程，然后执行） | **技能规划器**：一次规划出技能序列，执行时智能体不检查结果。 [SayCan](https://arxiv.org/abs/2204.01691) · [SayPlan](https://arxiv.org/abs/2307.06135) | **代码即策略**：写出一段程序或规约并运行到结束，之后智能体才再次观察。 [Code as Policies](https://arxiv.org/abs/2209.07753) · [ProgPrompt](https://arxiv.org/abs/2209.11302) · [VoxPoser](https://arxiv.org/abs/2307.05973) | **一次性动作规划**：一次输出位姿或轨迹，由执行器完成，智能体不再介入。 |
-| **闭环**（回合内带着反馈再次调用） | **技能调用智能体**：每次调用一个技能或给 VLA 一条指令，读到结果后再决定下一步。 [Inner Monologue](https://arxiv.org/abs/2207.05608) · [Hi Robot](https://arxiv.org/abs/2502.19417) · [Gemini Robotics 1.5](https://arxiv.org/abs/2510.03342) | **交互式编程智能体**：逐段运行代码，在两段之间读取输出和图像。 [OpenRUA](https://arxiv.org/abs/2610.02459) · [ChatGPT for Robotics](https://arxiv.org/abs/2306.17582) | **直接控制智能体**：每次观测后给出下一个位姿或关节指令。 [VIA](https://arxiv.org/abs/2607.11119) · [PIVOT](https://arxiv.org/abs/2402.07872) · [JustRUA](https://arxiv.org/abs/2611.16009) |
-| **闭环 + 保留的改进**（改进被保留并在之后的回合复用） | **自我改进的技能智能体**：闭环调用技能，并把学到的东西保留在记忆、技能、harness 或权重中。 [DROC](https://arxiv.org/abs/2311.10678) · [Skill-Harness Evolution](https://arxiv.org/abs/2608.11350) · [RoboClaw](https://arxiv.org/abs/2603.11558) | **自我改进的编程智能体**：根据执行反馈编写和修复程序，并保留有效的程序。 [ASPIRE](https://arxiv.org/abs/2607.00272) · [Skill-RSI](https://arxiv.org/abs/2610.25114) · [Voyager](https://arxiv.org/abs/2305.16291) | **自我改进的直接控制智能体**：闭环给出位姿或关节指令，并在回合之间保留改进。 [PEAR](https://arxiv.org/abs/2611.18562) · [SOLVE](https://arxiv.org/abs/2611.34750) · [Agent as Policy](https://arxiv.org/abs/2609.12541) |
+| **开环**（只规划一次，执行中没有反馈） | **技能规划器**：规划出技能序列，然后交给执行。 [SayCan](https://arxiv.org/abs/2204.01691) · [SayPlan](https://arxiv.org/abs/2307.06135) · [SMART-LLM](https://arxiv.org/abs/2309.10062) | **代码即策略**：写出一段程序，运行到结束。 [Code as Policies](https://arxiv.org/abs/2209.07753) · [ProgPrompt](https://arxiv.org/abs/2209.11302) · [VoxPoser](https://arxiv.org/abs/2307.05973) | **一次性动作规划**：一次输出关键点、位姿或路径点。 [MOKA](https://arxiv.org/abs/2403.03174) ↻ · [SoFar](https://arxiv.org/abs/2502.13143) · [AntiGrounding](https://arxiv.org/abs/2506.12374) |
+| **检查点反馈**（在子目标结束或失败时再次调用） | **重规划的技能规划器**：技能失败或一步结束时重新规划。 [DoReMi](https://arxiv.org/abs/2307.00329) · [DROC](https://arxiv.org/abs/2311.10678) ↻ · [ActiveMoMa](https://arxiv.org/abs/2612.03729) ↻ | **编写、运行、修复**：程序运行结束或失败后修复程序。 [Code-as-Monitor](https://arxiv.org/abs/2412.04455) · [Voyager](https://arxiv.org/abs/2305.16291) ↻ · [ASPIRE](https://arxiv.org/abs/2607.00272) ↻ | **分段重规划器**：规划一段动作，检查后再规划。 [SketchMate](https://arxiv.org/abs/2610.41844) ↻ · [WORLDS](https://arxiv.org/abs/2609.23841) · [AVALON](https://arxiv.org/abs/2610.21586) ↻ |
+| **逐步反馈**（每条指令后都观察） | **技能调用智能体**：调用一个技能，读取结果，再选下一个。 [Inner Monologue](https://arxiv.org/abs/2207.05608) · [Hi Robot](https://arxiv.org/abs/2502.19417) · [Gemini Robotics 1.5](https://arxiv.org/abs/2510.03342) | **交互式编程智能体**：一次运行一个代码单元，读取输出。 [OpenRUA](https://arxiv.org/abs/2610.02459) · [PyRUA-Lean](https://arxiv.org/abs/2610.01939) ↻ · [CaPtain](https://arxiv.org/abs/2610.40799) ↻ | **直接控制智能体**：每次观测后给出下一个位姿。 [VIA](https://arxiv.org/abs/2607.11119) · [Show-Harness](https://arxiv.org/abs/2609.10522) ↻ · [PEAR](https://arxiv.org/abs/2611.18562) ↻ |
+
+↻ 在回合之间保留改进
 
 </details>
 
@@ -84,8 +86,6 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
 </details>
-
-<p align="center"><img src="assets/granularity_years.svg" alt="堆叠条形图：各时期论文中 Skill、Program、Motion（A3g）标签的占比" width="900"></p>
 
 ## 精选工作
 

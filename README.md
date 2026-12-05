@@ -34,17 +34,19 @@ A robot-use agent (RUA) is a tuple (M, H, I, W): a foundation model M runs insid
 
 ### Defining RUA
 
-Robot-use agent systems differ in what one agent decision commands (A3g) and in how the loop closes around it. Closed loop means the agent is called again with execution feedback within the episode; an executor's own control loop does not count. Each cell names a paradigm, with works whose tags place them there.
+Robot-use agent systems differ in what one agent decision commands (A3g) and in when the agent is called again with execution feedback. In open loop the agent plans or writes the program once and gets no feedback while it runs. With checkpoint feedback it is called again at subgoal boundaries or on failure, after a skill, program or motion segment finishes. With step feedback it observes after every command and decides the next one. An executor's own control loop does not count. Each cell names a paradigm, with works placed there from their abstracts; ↻ marks works that also keep improvements across episodes (A5 is Ctx, Har, W or Co).
 
-<p align="center"><img src="assets/rua_grid.svg" alt="Three-by-three grid of robot-use agent paradigms: control granularity (skill, program, motion) by loop (open, closed, closed with retained improvement), with example works" width="900"></p>
+<p align="center"><img src="assets/rua_grid.svg" alt="Three-by-three grid of robot-use agent paradigms: control granularity (skill, program, motion) by feedback loop (open loop, checkpoint feedback, step feedback), with example works; a loop mark shows works that keep improvements across episodes" width="900"></p>
 
 <details><summary>The grid as a table</summary>
 
-| Loop \ granularity | Skill (skills, subgoals, language to a VLA) | Program (code and specifications) | Motion (end-effector pose, waypoint, joint) |
+| Feedback \ granularity | Skill (skills, subgoals, language to a VLA) | Program (code and specifications) | Motion (end-effector pose, waypoint, joint) |
 |---|---|---|---|
-| **Open loop** (plan or program once, then execute) | **Skill planner**: Plans a skill sequence once; the skills run without the agent checking results. [SayCan](https://arxiv.org/abs/2204.01691) · [SayPlan](https://arxiv.org/abs/2307.06135) | **Code as policies**: Writes one program or specification that runs to the end before the agent looks again. [Code as Policies](https://arxiv.org/abs/2209.07753) · [ProgPrompt](https://arxiv.org/abs/2209.11302) · [VoxPoser](https://arxiv.org/abs/2307.05973) | **One-shot motion plan**: Outputs poses or a trajectory once; an executor carries it out without the agent. |
-| **Closed loop** (re-invoked with feedback within the episode) | **Skill-calling agent**: Calls one skill or VLA instruction at a time and reads the result before the next. [Inner Monologue](https://arxiv.org/abs/2207.05608) · [Hi Robot](https://arxiv.org/abs/2502.19417) · [Gemini Robotics 1.5](https://arxiv.org/abs/2510.03342) | **Interactive coding agent**: Runs code a piece at a time and reads outputs and images in between. [OpenRUA](https://arxiv.org/abs/2610.02459) · [ChatGPT for Robotics](https://arxiv.org/abs/2306.17582) | **Direct-control agent**: Sets the next pose or joint command after each observation. [VIA](https://arxiv.org/abs/2607.11119) · [PIVOT](https://arxiv.org/abs/2402.07872) · [JustRUA](https://arxiv.org/abs/2611.16009) |
-| **Closed loop + retained improvement** (changes kept and reused across episodes) | **Self-improving skill agent**: Calls skills in closed loop and keeps what it learns in memory, skills, harness or weights. [DROC](https://arxiv.org/abs/2311.10678) · [Skill-Harness Evolution](https://arxiv.org/abs/2608.11350) · [RoboClaw](https://arxiv.org/abs/2603.11558) | **Self-improving coding agent**: Writes and repairs programs from execution feedback and keeps the ones that work. [ASPIRE](https://arxiv.org/abs/2607.00272) · [Skill-RSI](https://arxiv.org/abs/2610.25114) · [Voyager](https://arxiv.org/abs/2305.16291) | **Self-improving direct-control agent**: Commands poses or joints in closed loop and keeps improvements across episodes. [PEAR](https://arxiv.org/abs/2611.18562) · [SOLVE](https://arxiv.org/abs/2611.34750) · [Agent as Policy](https://arxiv.org/abs/2609.12541) |
+| **Open loop** (plans once, then runs without feedback) | **Skill planner**: Plans a skill sequence, then lets it run. [SayCan](https://arxiv.org/abs/2204.01691) · [SayPlan](https://arxiv.org/abs/2307.06135) · [SMART-LLM](https://arxiv.org/abs/2309.10062) | **Code as policies**: Writes one program that runs to the end. [Code as Policies](https://arxiv.org/abs/2209.07753) · [ProgPrompt](https://arxiv.org/abs/2209.11302) · [VoxPoser](https://arxiv.org/abs/2307.05973) | **One-shot motion plan**: Outputs keypoints, poses or waypoints once. [MOKA](https://arxiv.org/abs/2403.03174) ↻ · [SoFar](https://arxiv.org/abs/2502.13143) · [AntiGrounding](https://arxiv.org/abs/2506.12374) |
+| **Checkpoint feedback** (called again at subgoal ends or on failure) | **Replanning skill planner**: Replans when a skill fails or a step ends. [DoReMi](https://arxiv.org/abs/2307.00329) · [DROC](https://arxiv.org/abs/2311.10678) ↻ · [ActiveMoMa](https://arxiv.org/abs/2612.03729) ↻ | **Write, run, repair**: Repairs the program after it runs or fails. [Code-as-Monitor](https://arxiv.org/abs/2412.04455) · [Voyager](https://arxiv.org/abs/2305.16291) ↻ · [ASPIRE](https://arxiv.org/abs/2607.00272) ↻ | **Segment replanner**: Plans a motion segment, checks it, plans again. [SketchMate](https://arxiv.org/abs/2610.41844) ↻ · [WORLDS](https://arxiv.org/abs/2609.23841) · [AVALON](https://arxiv.org/abs/2610.21586) ↻ |
+| **Step feedback** (observes after every command) | **Skill-calling agent**: Calls one skill, reads the result, picks the next. [Inner Monologue](https://arxiv.org/abs/2207.05608) · [Hi Robot](https://arxiv.org/abs/2502.19417) · [Gemini Robotics 1.5](https://arxiv.org/abs/2510.03342) | **Interactive coding agent**: Runs code a cell at a time, reading outputs. [OpenRUA](https://arxiv.org/abs/2610.02459) · [PyRUA-Lean](https://arxiv.org/abs/2610.01939) ↻ · [CaPtain](https://arxiv.org/abs/2610.40799) ↻ | **Direct-control agent**: Sets the next pose after each observation. [VIA](https://arxiv.org/abs/2607.11119) · [Show-Harness](https://arxiv.org/abs/2609.10522) ↻ · [PEAR](https://arxiv.org/abs/2611.18562) ↻ |
+
+↻ keeps improvements across episodes
 
 </details>
 
@@ -84,8 +86,6 @@ A3g labels, named after what consumes the agent's output (a system that mixes le
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
 </details>
-
-<p align="center"><img src="assets/granularity_years.svg" alt="Stacked bars of the share of Skill, Program and Motion labels (A3g) among papers in each period" width="900"></p>
 
 ## Selected Works
 

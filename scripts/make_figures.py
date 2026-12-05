@@ -848,131 +848,198 @@ def fig_heatmap(recs):
     return f
 
 
-# ---------------------------------------------------------------- 5b control granularity by period
-G_LEVELS = [("Skill", "skills, subgoals, VLA"), ("Program", "code and specs"), ("Motion", "pose, waypoint, joint")]
-G_FILL = {"Skill": C("orange", "tint"), "Program": C("orange"), "Motion": C("orange", "solid")}
-G_PERIODS = [("2020–23", "2020-01", "2023-12"), ("2024", "2024-01", "2024-12"), ("2025", "2025-01", "2025-12"),
-             ("2026 Jan–Jun", "2026-01", "2026-06"), ("2026 Jul–Aug", "2026-07", "2026-08"), ("2026 Sep", "2026-09", "2026-09"),
-             ("2026 Oct", "2026-10", "2026-10"), ("2026 Nov–Dec", "2026-11", "2026-12")]
+# ---------------------------------------------------------------- 5c Defining RUA: granularity x feedback grid
+def _lin(c):
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
 
 
-def fig_granularity(recs):
-    t = [r for r in tagged_papers(recs) if re.match(r"\d{4}-\d{2}", r.get("date") or "")]
-    levels = [k for k, _ in G_LEVELS]
-    rows = []
-    for name, a, b in G_PERIODS:
-        share, n = Counter(), 0
-        for r in t:
-            g = [x for x in r["tags"].get("A3g") or [] if x in levels]
-            if g and a <= r["date"][:7] <= b:
-                n += 1
-                for x in g:
-                    share[x] += 1 / len(g)
-        rows.append((name, n, share))
-    total = sum(n for _, n, _ in rows)
-    f = Fig("granularity_years", 10)
-    top = f.title("What One Agent Decision Commands (A3g), by Period",
-                  f"Share of {total} papers labelled Skill, Program or Motion; a paper with two labels counts half to each") + 2
-    # legend
-    x = MX
-    for k, desc in G_LEVELS:
-        fc = G_FILL[k]
-        f.rect(x, top, 9, 7, fc, C("orange", "solid") if k == "Skill" else "none", 0.5, rx=1.5)
-        x += 12
-        x += f.text(x, top + 5.8, [(k, {"weight": 700}), ("  " + desc, {"style": "italic", "fill": INK2})], 6.3, INK) + 12
-    lx, lw = MX, 58.0
-    nx = W - MX - 26
-    bx0, bx1 = lx + lw + 4, nx - 6
-    bh, gap = 13.0, 3.6
-    y0 = top + 14
-    f.text(nx + 13, y0 - 2.5, "papers", 5.8, INK2, 400, "italic", "middle")
-    for i, (name, n, share) in enumerate(rows):
-        y = y0 + i * (bh + gap)
-        f.text(lx + lw, y + bh / 2 + 2.3, name, 6.6, INK, 700 if name.startswith("2026") else 400, anchor="end")
-        x = bx0
-        for k in levels:
-            w_ = (bx1 - bx0) * share[k] / n if n else 0
-            if w_ <= 0:
-                continue
-            fc = G_FILL[k]
-            f.rect(x, y, w_, bh, fc)
-            pct = f"{100 * share[k] / n:.0f}%"
-            if w_ > tw(pct, 6.0, 700) + 4:
-                f.text(x + w_ / 2, y + bh / 2 + 2.1, pct, 6.0, ink_on(fc), 700, anchor="middle", bg=fc)
-            x += w_
-        f.rect(bx0, y, bx1 - bx0, bh, "none", C("orange", "solid"), 0.5)
-        f.text(nx + 13, y + bh / 2 + 2.2, str(n), 6.6, C("orange", "ink"), 700, anchor="middle")
-    yb = y0 + len(rows) * (bh + gap) - gap
-    for p in (0, 25, 50, 75, 100):
-        xx = bx0 + (bx1 - bx0) * p / 100
-        f.line(xx, yb + 1.5, xx, yb + 3.5, INK2, 0.5)
-        f.text(xx, yb + 9.5, f"{p}%", 5.6, INK2, anchor="middle")
-    f.H = yb + 13
-    return f
+def _gam(c):
+    return 12.92 * c if c <= 0.0031308 else 1.055 * c ** (1 / 2.4) - 0.055
 
 
-# ---------------------------------------------------------------- 5c Defining RUA: granularity x loop grid
+def oklab(h):
+    h = h.lstrip("#")
+    r, g, b = [_lin(int(h[i:i + 2], 16) / 255) for i in (0, 2, 4)]
+    l_ = (0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b) ** (1 / 3)
+    m_ = (0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b) ** (1 / 3)
+    s_ = (0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b) ** (1 / 3)
+    return (0.2104542553 * l_ + 0.7936177850 * m_ - 0.0040720468 * s_,
+            1.9779984951 * l_ - 2.4285922050 * m_ + 0.4505937099 * s_,
+            0.0259040371 * l_ + 0.7827717662 * m_ - 0.8086757660 * s_)
+
+
+def from_oklab(L, a, b):
+    l_, m_, s_ = [v ** 3 for v in (L + 0.3963377774 * a + 0.2158037573 * b, L - 0.1055613458 * a - 0.0638541728 * b,
+                                   L - 0.0894841775 * a - 1.2914855480 * b)]
+    rgb = [4.0767416621 * l_ - 3.3077115913 * m_ + 0.2309699292 * s_, -1.2684380046 * l_ + 2.6097574011 * m_ - 0.3413193965 * s_,
+           -0.0041960863 * l_ - 0.7034186147 * m_ + 1.7076147010 * s_]
+    return "#%02X%02X%02X" % tuple(max(0, min(255, round(_gam(max(0.0, x)) * 255))) for x in rgb)
+
+
+GRID_COL_HUE, GRID_ROW_HUE, GRID_MARK_HUE = "orange", "teal", "pink"
+PILL_STROKE = mix(C("slate"), "#FFFFFF", 0.3)
+
+
+def grid_tone(i, j, depth=0.0):
+    """Bivariate tint for cell (row i, column j) of the 3 x 3 grid: the column hue grows to the right, the row hue
+    downwards, mixed in OKLab so the far corner stays light and clean. depth > 0 gives a deeper tone of the same mix."""
+    def unit(h):
+        _, a, b = oklab(C(h))
+        n = math.hypot(a, b)
+        return a / n, b / n
+    (ca, cb), (ra, rb) = unit(GRID_COL_HUE), unit(GRID_ROW_HUE)
+    k = 0.04
+    a = k * (0.25 + 0.75 * j / 2) * ca + k * (0.25 + 0.75 * i / 2) * ra
+    b = k * (0.25 + 0.75 * j / 2) * cb + k * (0.25 + 0.75 * i / 2) * rb
+    L = 0.985 - 0.0115 * (i + j)
+    if depth:
+        return from_oklab(L - 0.22 * depth, a * (1 + 1.2 * depth), b * (1 + 1.2 * depth))
+    return from_oklab(L, a, b)
+
+
+def loop_glyph(f, x, y, w, kind, color):
+    """Mini schematic of one row: four commands on a time line; an arc spans what runs between two agent calls."""
+    n, sq = 4, 4.4
+    step = (w - sq) / (n - 1)
+    xs = [x + k * step for k in range(n)]
+    f.line(x - 2, y, x + w + 3, y, mix(color, "#FFFFFF", 0.45), 0.6, marker=mix(color, "#FFFFFF", 0.45))
+    for xx in xs:
+        f.rect(xx, y - sq / 2, sq, sq, "#FFFFFF", color, 0.6, rx=1.0)
+    spans = {"open": [], "checkpoint": [(0, 1), (2, 3)], "step": [(k, k) for k in range(n)]}[kind]
+    mid = f.marker(color, 3.0)
+    for a, b in spans:
+        x0, x1 = xs[a] - 1.0, xs[b] + sq + 1.0
+        hgt = 6.0 + 1.0 * (b - a)
+        f.add(f'<path d="M{x1:.2f},{y - sq / 2 - 0.6:.2f} C{x1:.2f},{y - sq / 2 - hgt:.2f} {x0:.2f},{y - sq / 2 - hgt:.2f} '
+              f'{x0:.2f},{y - sq / 2 - 0.9:.2f}" fill="none" stroke="{color}" stroke-width="0.7" stroke-linecap="round" '
+              f'marker-end="url(#{mid})"/>')
+    if kind == "open":
+        f.text(x + w / 2 + 0.5, y - sq / 2 - 2.2, "no return", 5.0, mix(color, INK, 0.55), 400, "italic", "middle")
+
+
+def wrap_even(s, size, maxw, weight=400, style="normal"):
+    """wrap() with the same number of lines but the breaks placed so the lines are as even as possible."""
+    n = len(wrap(s, size, maxw, weight, style))
+    words = s.split()
+    best, best_w = None, 1e9
+    def splits(ws, k):
+        if k == 1:
+            yield [" ".join(ws)]
+            return
+        for i in range(1, len(ws) - k + 2):
+            for rest in splits(ws[i:], k - 1):
+                yield [" ".join(ws[:i])] + rest
+    for cand in splits(words, n):
+        w_ = max(tw(ln, size, weight, style) for ln in cand)
+        if w_ < best_w:
+            best, best_w = cand, w_
+    return best
+
+
+def mark_icon(f, x, y, s=5.0):
+    """The improvement mark: the A5 cycle icon, top-left (x, y), size s."""
+    f.icon("cycle", x, y, s, C(GRID_MARK_HUE, "ink"), sw=2.6)
+
+
 def fig_rua_grid(recs, sel):
     g, ex = B.grid_examples(recs, sel)
     f = Fig("rua_grid", 10)
-    top = f.title("Robot-Use Agent Paradigms: Control Granularity × Loop",
-                  "Columns: what one agent decision commands (A3g). Rows: how the loop closes. Tags name works placed in each cell.") + 3
-    lx, lw = MX, 82.0
-    gap = 3.0
+    top = f.title("Robot-Use Agent Paradigms: Control Granularity × Feedback Loop",
+                  "Columns: what one agent decision commands (A3g). Rows: when the agent is called again with feedback.") + 4
+    lx, lw, gap = MX, 100.0, 4.0
     gx = lx + lw + gap
     cw = (W - MX - gx - 2 * gap) / 3
+    rowh = C(GRID_ROW_HUE)
+    # axis banners
+    bh = 13.0
+    f.rect(gx, top, W - MX - gx, bh, C(GRID_COL_HUE, "solid"), rx=3.5)
+    f.icon("layers", gx + 4.5, top + 2.5, 8, "#FFFFFF", sw=2.0)
+    xx = gx + 16
+    xx += f.text(xx, top + 9.0, "A3g Control granularity", 7.4, "#FFFFFF", 700, bg=C(GRID_COL_HUE, "solid"))
+    f.text(xx + 4, top + 9.0, "what one decision commands", 6.2, "#FFFFFF", 400, "italic", bg=C(GRID_COL_HUE, "solid"))
+    f.text(W - MX - 5, top + 9.0, "coarse → fine", 6.2, "#FFFFFF", 400, "italic", "end", bg=C(GRID_COL_HUE, "solid"))
+    gsol = C(GRID_ROW_HUE, "solid")
+    f.rect(lx, top, lw, bh, gsol, rx=3.5)
+    f.icon("cycle", lx + 4.5, top + 2.5, 8, "#FFFFFF", sw=2.0)
+    f.text(lx + 16, top + 9.0, "Feedback loop", 7.4, "#FFFFFF", 700, bg=gsol)
+    # column headers
+    y = top + bh + gap
     hh = 22.0
+    f.rect(lx, y, lw, hh, "#FFFFFF", mix(rowh, "#FFFFFF", 0.5), 0.5, rx=4, dash="1.6,1.2")
+    f.text(lx + lw / 2, y + 8.6, [("rows: loose → tight ↓", {"weight": 700, "style": "normal", "fill": C(GRID_ROW_HUE, "ink")})],
+           6.0, INK2, 400, "italic", "middle")
+    f.text(lx + lw / 2, y + 16.6, "arc: what runs between two agent calls", 5.6, INK2, 400, "italic", "middle")
     for j, c in enumerate(g["cols"]):
         x = gx + j * (cw + gap)
-        fc = mix("#FFFFFF", C("orange"), 0.25 + 0.3 * j)
-        f.rect(x, top, cw, hh, fc, rx=4)
-        f.text(x + cw / 2, top + 9.2, c["en"], 7.6, ink_on(fc), 700, anchor="middle", bg=fc)
-        f.text(x + cw / 2, top + 17.6, c["sub_en"], 6.0, ink_on(fc), 400, "italic", "middle", bg=fc)
-    f.text(gx - 4, top + 9.2, "granularity: coarse → fine", 6.0, INK2, 400, "italic", "end")
-    f.text(gx - 4, top + 17.6, "loop: loose → tight ↓", 6.0, INK2, 400, "italic", "end")
-    pad, chip_h = 4.0, 9.0
-    y = top + hh + gap
+        fc = grid_tone(-0.6, j)
+        st = grid_tone(-0.6, j, 0.8)
+        f.rect(x, y, cw, hh, fc, st, 0.7, rx=4)
+        name_w = tw(c["en"], 8.0, 700)
+        ix = x + cw / 2 - (name_w + 11) / 2
+        f.icon(c["icon"], ix, y + 2.6, 8.4, C(GRID_COL_HUE, "ink"), sw=2.1)
+        f.text(ix + 11, y + 9.6, c["en"], 8.0, C(GRID_COL_HUE, "ink"), 700, bg=fc)
+        f.text(x + cw / 2, y + 17.8, c["sub_en"], 6.0, INK2, 400, "italic", "middle", bg=fc)
+    y += hh + gap
+    # lay out every cell first, so all rows share one height
+    pad, chip_h, cgap, lgap = 5.0, 9.4, 2.6, 2.8
     cells = {(c["row"], c["col"]): c for c in g["cells"]}
+    lay, hmax = {}, 0.0
     for i, rw in enumerate(g["rows"]):
-        # lay out every cell of the row first, to get the row height
-        lay = []
         for j, c in enumerate(g["cols"]):
             cell = cells[(rw["key"], c["key"])]
-            dl = wrap(cell["def_en"], 6.0, cw - 2 * pad)
             chips, cx_, cy_ = [], 0.0, 0
-            for r, nm in ex[(rw["key"], c["key"])]:
-                lab = [(nm, {"weight": 700 if (r["date"] or "") >= "2026" else 400}), (" " + year_tag(r["date"]), {})]
-                wch = spans_w([(nm, {"weight": lab[0][1]["weight"]}), (" " + year_tag(r["date"]), {})], 6.0) + 5.2
+            for r, nm, imp in ex[(rw["key"], c["key"])]:
+                new = (r["date"] or "") >= "2026"
+                lab = [(nm, {"weight": 700 if new else 400}), (" " + year_tag(r["date"]), {"fill": INK2})]
+                wch = spans_w(lab, 6.1) + 2 * 3.0 + (6.4 if imp else 0)
                 if cx_ and cx_ + wch > cw - 2 * pad:
                     cx_, cy_ = 0.0, cy_ + 1
-                chips.append((cx_, cy_, lab, r))
-                cx_ += wch + 2.4
-            lay.append((cell, dl, chips))
-        h = max(pad + 9 + len(dl) * 7.2 + (max([cy for _, cy, _, _ in chips], default=-1) + 1) * (chip_h + 2.4) + pad
-                for _, dl, chips in lay)
-        fr = mix("#FFFFFF", C("slate"), 0.12 + 0.34 * i)
-        f.rect(lx, y, lw, h, fr, rx=4)
-        nl = wrap(rw["en"], 7.0, lw - 8, 700)
-        sl = wrap(rw["sub_en"], 6.0, lw - 8, 400, "italic")
-        ty = y + h / 2 - (len(nl) * 8.4 + len(sl) * 7.0) / 2 + 6.4
-        for k, ln in enumerate(nl):
-            f.text(lx + 4, ty + k * 8.4, ln, 7.0, ink_on(fr), 700, bg=fr)
-        for k, ln in enumerate(sl):
-            f.text(lx + 4, ty + len(nl) * 8.4 + k * 7.0, ln, 6.0, ink_on(fr), 400, "italic", bg=fr)
-        for j, (cell, dl, chips) in enumerate(lay):
+                chips.append((cx_, cy_, lab, wch, new, imp))
+                cx_ += wch + cgap
+            nrow = max([cy for _, cy, *_ in chips], default=-1) + 1
+            h = pad + 8.0 + 8.6 + 3.4 + nrow * chip_h + max(nrow - 1, 0) * lgap + pad + 0.6
+            lay[(i, j)] = (cell, chips)
+            hmax = max(hmax, h)
+    for i, rw in enumerate(g["rows"]):
+        # row header
+        fr = grid_tone(i, -0.6)
+        f.rect(lx, y, lw, hmax, fr, grid_tone(i, -0.6, 0.8), 0.7, rx=4)
+        f.text(lx + 6, y + pad + 8.0, rw["en"], 7.8, C(GRID_ROW_HUE, "ink"), 700, bg=fr)
+        for k, ln in enumerate(wrap_even(rw["sub_en"], 6.0, lw - 12, 400, "italic")):
+            f.text(lx + 6, y + pad + 16.4 + k * 7.0, ln, 6.0, INK2, 400, "italic", bg=fr)
+        loop_glyph(f, lx + 10, y + hmax - 8.0, lw - 28, rw["key"], C(GRID_ROW_HUE, "ink"))
+        for j, c in enumerate(g["cols"]):
+            cell, chips = lay[(i, j)]
             x = gx + j * (cw + gap)
-            fc = mix("#FFFFFF", C("orange"), 0.05 + 0.065 * (i + j))
-            f.rect(x, y, cw, h, fc, C("orange"), 0.5, rx=4)
-            f.text(x + pad, y + pad + 6.6, cell["en"], 7.0, INK, 700, bg=fc)
-            for k, ln in enumerate(dl):
-                f.text(x + pad, y + pad + 14.4 + k * 7.2, ln, 6.0, INK2 if contrast(INK2, fc) >= 4.5 else INK, bg=fc)
-            yc = y + pad + 9 + len(dl) * 7.2 + 2.4 + chip_h / 2
-            for cx_, cy_, lab, r in chips:
-                new = (r["date"] or "") >= "2026"
-                f.chip(x + pad + cx_, yc + cy_ * (chip_h + 2.4), lab, h=chip_h, size=6.0, fill="#FFFFFF",
-                       stroke=C("orange", "solid"), sw=0.7 if new else 0.5, dash=None if new else "1.6,1.0", padx=2.6, rx=4)
-        y += h + gap
-    f.H = y + 1
+            fc, st = grid_tone(i, j), grid_tone(i, j, 0.5)
+            f.rect(x, y, cw, hmax, fc, st, 0.6, rx=4)
+            f.text(x + pad, y + pad + 7.6, cell["en"], 7.4, INK, 700, bg=fc)
+            assert tw(cell["def_en"], 6.0, 400, "italic") <= cw - 2 * pad, cell["def_en"]
+            f.text(x + pad, y + pad + 16.0, cell["def_en"], 6.0, INK2, 400, "italic", bg=fc)
+            yc = y + pad + 16.0 + 3.4 + 2.6 + chip_h / 2
+            ps = PILL_STROKE
+            for cx_, cy_, lab, wch, new, imp in chips:
+                x0 = x + pad + cx_
+                yy = yc + cy_ * (chip_h + lgap)
+                f.rect(x0, yy - chip_h / 2, wch, chip_h, "#FFFFFF", ps, 0.75 if new else 0.6, rx=chip_h / 2,
+                       dash=None if new else "1.6,1.0")
+                f.text(x0 + 3.0, yy + 6.1 * 0.34, lab, 6.1, INK, 400)
+                if imp:
+                    mark_icon(f, x0 + wch - 8.0, yy - 2.6, 5.2)
+        y += hmax + gap
+    # legend
+    y += 3
+    x = gx
+    _, x1 = f.chip(x, y, [("2026", {"weight": 700})], h=chip_h, size=6.1, fill="#FFFFFF", stroke=PILL_STROKE, sw=0.75, padx=3.0)
+    x = x1 + 3
+    _, x1 = f.chip(x, y, "2022–25", h=chip_h, size=6.1, fill="#FFFFFF", stroke=PILL_STROKE, sw=0.6, padx=3.0, dash="1.6,1.0")
+    x = x1 + 10
+    mark_icon(f, x, y - 2.8, 5.6)
+    x += 8
+    mk = g["improve_marker"]
+    x += f.text(x, y + 2.1, [(mk["en"], {"fill": C(GRID_MARK_HUE, "ink"), "weight": 700}),
+                             ("  (A5: " + ", ".join(mk["a5"]) + ")", {"fill": INK2})], 6.2, INK, 400)
+    f.H = y + 8
     return f
 
 
@@ -1256,7 +1323,7 @@ def main():
     only = set(sys.argv[1:])
     jobs = [("banner", lambda: fig_banner(recs, today)), ("rua_loop", fig_loop),
             ("taxonomy_map", lambda: fig_taxonomy(recs, sel)), ("timeline", lambda: fig_timeline(recs, sel)),
-            ("a3_a5_heatmap", lambda: fig_heatmap(recs)), ("granularity_years", lambda: fig_granularity(recs)),
+            ("a3_a5_heatmap", lambda: fig_heatmap(recs)),
             ("rua_grid", lambda: fig_rua_grid(recs, sel)), ("benchmarks", lambda: fig_benchmarks(recs)),
             ("leaderboard_robodojo", lambda: fig_leaderboard(lb)), ("top_repos", lambda: fig_repos(recs)),
             ("open_weights", lambda: fig_weights(recs))]
