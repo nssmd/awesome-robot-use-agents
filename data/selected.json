@@ -388,6 +388,18 @@
    "github_stars": 1363,
    "lab": "OpenSenseNova (repository owner)",
    "reason": "1363 GitHub stars; OpenSenseNova (repository owner)"
+  },
+  {
+   "id": "arxiv:2611.18562",
+   "name": "PEAR",
+   "group": "Agent harnesses and frontier models as policies",
+   "date": "2026-11-13",
+   "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
+   "citations": null,
+   "influential_citations": null,
+   "citations_source": null,
+   "lab": "MIT Han Lab (project/code under mit-han-lab)",
+   "reason": "added at the user's request; open weights and code from MIT Han Lab"
   }
  ]
 }

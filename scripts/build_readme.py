@@ -453,7 +453,8 @@ def entry_row(r, lang, show_thumb=True):
     meta = [x for x in (authors(r), r.get("date") or "n.d.", f"<i>{h(r['venue'])}</i>" if r.get("venue") else "") if x]
     meta_s = " · ".join(h(x) if not x.startswith("<i>") else x for x in meta)
     tg = tag_text(r)
-    right = f"<b>{h(r['title'])}</b><br><sub>{meta_s}</sub><br>{h(summary(r, lang))}<br><sub>{links_html(r, lang)}"
+    shown = f"{r['display_name']}: {r['title']}" if r.get('display_name') and not r['title'].lower().startswith(r['display_name'].lower()) else r['title']
+    right = f"<b>{h(shown)}</b><br><sub>{meta_s}</sub><br>{h(summary(r, lang))}<br><sub>{links_html(r, lang)}"
     right += (f" &nbsp; {h(tg)}" if tg else "") + "</sub>"
     return f"<tr>{cell_img(r, show_thumb)}<td>{right}</td></tr>"
 

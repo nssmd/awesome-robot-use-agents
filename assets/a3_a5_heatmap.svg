@@ -73,10 +73,10 @@
 <use xlink:href="#700n-three" href="#700n-three" transform="translate(468.40,124.60) scale(0.00720,-0.00720)" fill="#BE1768"/><use xlink:href="#700n-six" href="#700n-six" transform="translate(472.00,124.60) scale(0.00720,-0.00720)" fill="#BE1768"/>
 <rect x="6" y="134.7" width="104" height="17" rx="3" fill="#FADBEA" stroke="#E84393" stroke-width="0.6"/>
 <use xlink:href="#700n-W" href="#700n-W" transform="translate(12.00,145.60) scale(0.00680,-0.00680)" fill="#BE1768"/><use xlink:href="#400n-w" href="#400n-w" transform="translate(22.20,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-e" href="#400n-e" transform="translate(27.11,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-i" href="#400n-i" transform="translate(30.13,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-g" href="#400n-g" transform="translate(32.02,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-h" href="#400n-h" transform="translate(35.42,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-t" href="#400n-t" transform="translate(38.82,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/><use xlink:href="#400n-s" href="#400n-s" transform="translate(40.71,145.60) scale(0.00680,-0.00680)" fill="#1A1A1A"/>
-<rect x="116" y="134.7" width="63.68" height="17" rx="3" fill="#169F84"/>
-<use xlink:href="#700n-four" href="#700n-four" transform="translate(144.14,145.80) scale(0.00740,-0.00740)" fill="#1A1A1A"/><use xlink:href="#700n-six" href="#700n-six" transform="translate(147.84,145.80) scale(0.00740,-0.00740)" fill="#1A1A1A"/>
-<rect x="182.08" y="134.7" width="63.68" height="17" rx="3" fill="#13856F"/>
-<use xlink:href="#700n-six" href="#700n-six" transform="translate(210.22,145.80) scale(0.00740,-0.00740)" fill="#FFFFFF"/><use xlink:href="#700n-nine" href="#700n-nine" transform="translate(213.92,145.80) scale(0.00740,-0.00740)" fill="#FFFFFF"/>
+<rect x="116" y="134.7" width="63.68" height="17" rx="3" fill="#169E83"/>
+<use xlink:href="#700n-four" href="#700n-four" transform="translate(144.14,145.80) scale(0.00740,-0.00740)" fill="#1A1A1A"/><use xlink:href="#700n-seven" href="#700n-seven" transform="translate(147.84,145.80) scale(0.00740,-0.00740)" fill="#1A1A1A"/>
+<rect x="182.08" y="134.7" width="63.68" height="17" rx="3" fill="#12846E"/>
+<use xlink:href="#700n-six" href="#700n-six" transform="translate(210.22,145.80) scale(0.00740,-0.00740)" fill="#FFFFFF"/><use xlink:href="#700n-eight" href="#700n-eight" transform="translate(213.92,145.80) scale(0.00740,-0.00740)" fill="#FFFFFF"/>
 <rect x="248.16" y="134.7" width="63.68" height="17" rx="3" fill="#F4F6F6"/>
 <circle cx="280" cy="143.2" r="0.8" fill="#AEB6BF"/>
 <rect x="314.24" y="134.7" width="63.68" height="17" rx="3" fill="#74D6C3"/>
@@ -124,11 +124,11 @@
 <rect x="116" y="194.9" width="63.68" height="17" rx="3" fill="#FEF5E7" stroke="#F39C12" stroke-width="0.5"/>
 <rect x="121" y="207.3" width="53.68" height="1.8" rx="0.9" fill="#FFFFFF"/>
 <rect x="121" y="207.3" width="53.68" height="1.8" rx="0.9" fill="#F39C12"/>
-<use xlink:href="#700n-three" href="#700n-three" transform="translate(142.44,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-one" href="#700n-one" transform="translate(146.04,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-two" href="#700n-two" transform="translate(149.64,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
+<use xlink:href="#700n-three" href="#700n-three" transform="translate(142.44,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-one" href="#700n-one" transform="translate(146.04,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-three" href="#700n-three" transform="translate(149.64,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
 <rect x="182.08" y="194.9" width="63.68" height="17" rx="3" fill="#FEF5E7" stroke="#F39C12" stroke-width="0.5"/>
 <rect x="187.08" y="207.3" width="53.68" height="1.8" rx="0.9" fill="#FFFFFF"/>
-<rect x="187.08" y="207.3" width="34.75" height="1.8" rx="0.9" fill="#F39C12"/>
-<use xlink:href="#700n-two" href="#700n-two" transform="translate(208.52,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-zero" href="#700n-zero" transform="translate(212.12,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-two" href="#700n-two" transform="translate(215.72,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
+<rect x="187.08" y="207.3" width="34.47" height="1.8" rx="0.9" fill="#F39C12"/>
+<use xlink:href="#700n-two" href="#700n-two" transform="translate(208.52,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-zero" href="#700n-zero" transform="translate(212.12,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-one" href="#700n-one" transform="translate(215.72,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
 <rect x="248.16" y="194.9" width="63.68" height="17" rx="3" fill="#FEF5E7" stroke="#F39C12" stroke-width="0.5"/>
 <rect x="253.16" y="207.3" width="53.68" height="1.8" rx="0.9" fill="#FFFFFF"/>
 <rect x="253.16" y="207.3" width="1.8" height="1.8" rx="0.9" fill="#F39C12"/>
@@ -139,7 +139,7 @@
 <use xlink:href="#700n-one" href="#700n-one" transform="translate(342.48,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-zero" href="#700n-zero" transform="translate(346.08,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
 <rect x="380.32" y="194.9" width="63.68" height="17" rx="3" fill="#FEF5E7" stroke="#F39C12" stroke-width="0.5"/>
 <rect x="385.32" y="207.3" width="53.68" height="1.8" rx="0.9" fill="#FFFFFF"/>
-<rect x="385.32" y="207.3" width="12.56" height="1.8" rx="0.9" fill="#F39C12"/>
+<rect x="385.32" y="207.3" width="12.52" height="1.8" rx="0.9" fill="#F39C12"/>
 <use xlink:href="#700n-seven" href="#700n-seven" transform="translate(408.56,204.20) scale(0.00720,-0.00720)" fill="#935D07"/><use xlink:href="#700n-three" href="#700n-three" transform="translate(412.16,204.20) scale(0.00720,-0.00720)" fill="#935D07"/>
 <rect x="450" y="194.9" width="44" height="17" rx="3" fill="#34495E"/>
 <use xlink:href="#700n-six" href="#700n-six" transform="translate(466.45,206.00) scale(0.00740,-0.00740)" fill="#FFFFFF"/><use xlink:href="#700n-zero" href="#700n-zero" transform="translate(470.15,206.00) scale(0.00740,-0.00740)" fill="#FFFFFF"/><use xlink:href="#700n-six" href="#700n-six" transform="translate(473.85,206.00) scale(0.00740,-0.00740)" fill="#FFFFFF"/>

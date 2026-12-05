@@ -6446,27 +6446,31 @@
   ],
   "tags": {
    "A1": [
-    "S"
+    "T"
    ],
-   "A2": [],
+   "A2": [
+    "I"
+   ],
    "A3": [
-    "S2→S1"
+    "S2"
    ],
    "A4": [
-    "D"
+    "E"
    ],
    "A5": [
     "W"
    ]
   },
-  "tag_source": "auto",
+  "tag_source": "manual",
   "topics": [
    "training"
   ],
   "summary": "PEAR trains an open 27B reasoning model to use robots by RL in simulation alone, emitting end-effector poses without a harness, and LIBERO success rises from 1.6% to 74.4%.",
   "summary_zh": "PEAR 仅在仿真中用 RL 训练一个开放的 27B 推理模型使用机器人，模型不借助 harness 直接输出末端执行器位姿，LIBERO 成功率从 1.6% 提升到 74.4%。",
   "summary_source": "ours (from arXiv abstract)",
-  "section": "training"
+  "section": "training",
+  "tag_note": "PEAR: open 27B reasoning model trained by RL in simulation to emit end-effector poses itself (no harness, no learned skill); improvement in weights",
+  "display_name": "PEAR"
  },
  {
   "id": "arxiv:2611.18176",

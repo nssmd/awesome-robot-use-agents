@@ -49,6 +49,7 @@ Back to [README](README.md).
 - [ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](https://arxiv.org/abs/2611.21099) <sub>2026-11-16 · A1 T,S · A3 S2 · A5 W</sub>
 - [A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots](https://arxiv.org/abs/2611.20230) <sub>2026-11-15 · A1 T · A3 S2 · A5 Ctx</sub>
 - [AgenticJevNav: Agentic Object Search and Navigation via Event-Driven Verification](https://arxiv.org/abs/2611.19912) <sub>2026-11-15 · A1 T · A3 S2 · A5 ∅ · judged by hand</sub>
+- [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) <sub>2026-11-13 · A1 T · A3 S2 · A5 W · judged by hand</sub>
 - [Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation](https://arxiv.org/abs/2611.18298) <sub>2026-11-13 · A1 C,N · A3 S2 · A5 ∅</sub>
 - [A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space](https://arxiv.org/abs/2611.18026) <sub>2026-11-13 · A1 T · A3 S2 · A5 Ctx</sub>
 - [ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience](https://arxiv.org/abs/2611.16872) <sub>2026-11-12 · A1 C · A3 S2 · A5 Ctx · judged by hand</sub>
@@ -362,7 +363,6 @@ Back to [README](README.md).
 - [RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081) <sub>2026-11-14 · A1 C,S · A3 S2→S1 · A5 Co</sub>
 - [Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning](https://arxiv.org/abs/2611.19198) <sub>2026-11-14 · A1 S · A3 S2→S1 · A5 W</sub>
 - [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359) <sub>2026-11-13 · A1 T · A3 S2→S1 · A5 ∅</sub>
-- [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) <sub>2026-11-13 · A1 S · A3 S2→S1 · A5 W</sub>
 - [ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176) <sub>2026-11-13 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394) <sub>2026-11-12 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](https://arxiv.org/abs/2611.16246) <sub>2026-11-12 · A1 T,S · A3 S2→S1 · A5 W</sub>
@@ -668,6 +668,7 @@ Back to [README](README.md).
 - [A Matrix with Steps: An Episodic and Procedural Memory Method for Tool-Using Agents and Robots](https://arxiv.org/abs/2611.20230) <sub>2026-11-15 · A1 T · A3 S2 · A5 Ctx</sub>
 - [AgenticJevNav: Agentic Object Search and Navigation via Event-Driven Verification](https://arxiv.org/abs/2611.19912) <sub>2026-11-15 · A1 T · A3 S2 · A5 ∅ · judged by hand</sub>
 - [Envisioning Agentic Robotics: A New Era of Robotic Systems](https://arxiv.org/abs/2611.18359) <sub>2026-11-13 · A1 T · A3 S2→S1 · A5 ∅</sub>
+- [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) <sub>2026-11-13 · A1 T · A3 S2 · A5 W · judged by hand</sub>
 - [A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space](https://arxiv.org/abs/2611.18026) <sub>2026-11-13 · A1 T · A3 S2 · A5 Ctx</sub>
 - [Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394) <sub>2026-11-12 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot](https://arxiv.org/abs/2611.16632) <sub>2026-11-12 · A1 T,C,N · A3 S2 · A5 Ctx</sub>
@@ -1192,7 +1193,6 @@ Back to [README](README.md).
 - [Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations](https://arxiv.org/abs/2611.19196) <sub>2026-11-14 · A1 S · A3 S2→S1 · A5 W</sub>
 - [RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution](https://arxiv.org/abs/2611.19081) <sub>2026-11-14 · A1 C,S · A3 S2→S1 · A5 Co</sub>
 - [Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning](https://arxiv.org/abs/2611.19198) <sub>2026-11-14 · A1 S · A3 S2→S1 · A5 W</sub>
-- [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) <sub>2026-11-13 · A1 S · A3 S2→S1 · A5 W</sub>
 - [ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents](https://arxiv.org/abs/2611.18176) <sub>2026-11-13 · A1 C,S · A3 S2→S1 · A5 W</sub>
 - [Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training](https://arxiv.org/abs/2611.17394) <sub>2026-11-12 · A1 T,C,S · A3 S2→S1 · A5 W</sub>
 - [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](https://arxiv.org/abs/2611.16246) <sub>2026-11-12 · A1 T,S · A3 S2→S1 · A5 W</sub>
