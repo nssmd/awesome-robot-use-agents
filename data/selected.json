@@ -400,6 +400,18 @@
    "citations_source": null,
    "lab": "MIT Han Lab (project/code under mit-han-lab)",
    "reason": "added at the user's request; open weights and code from MIT Han Lab"
+  },
+  {
+   "id": "arxiv:2607.11119",
+   "name": "VIA",
+   "group": "Agent harnesses and frontier models as policies",
+   "date": "2026-07-13",
+   "title": "VIA: Visual Interface Agent for Robot Control",
+   "citations": null,
+   "influential_citations": null,
+   "citations_source": null,
+   "lab": "Stanford (authors incl. Jeannette Bohg, Dorsa Sadigh)",
+   "reason": "added at the user's request; agent drives the robot directly through a visual interface"
   }
  ]
 }

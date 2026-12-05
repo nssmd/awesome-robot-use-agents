@@ -408,6 +408,7 @@ def main():
                 rec.setdefault("summary_zh", s_extra["summary_zh"])
             if s_extra.get("stresses"):
                 rec.setdefault("stresses", s_extra["stresses"])
+            rec.update(over.get(rec["id"], {}))
             out.append(rec)
     out.sort(key=lambda r: (r.get("date") or "0000"), reverse=True)
     json.dump(out, open(os.path.join(ROOT, "data", "papers.json"), "w"), indent=1, ensure_ascii=False)

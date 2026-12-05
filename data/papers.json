@@ -31638,13 +31638,11 @@
    ]
   },
   "tag_source": "auto",
-  "topics": [
-   "mobile"
-  ],
+  "topics": [],
   "summary": "VIA lets an off-the-shelf agent drive a manipulator directly through a virtual visual workspace, probing pixels with mouse-like tools and setting end-effector target poses, zero-shot in simulation and on a real mobile manipulator.",
   "summary_zh": "VIA 让现成的 agent 通过一个虚拟的可视化工作台直接操控机械臂：用类似鼠标的工具查看像素、设定末端目标位姿，在仿真和真实移动操作机器人上都是零样本完成任务。",
   "summary_source": "ours (from arXiv abstract)",
-  "section": "multirobot"
+  "section": "taxonomy"
  },
  {
   "id": "arxiv:2607.08448",

@@ -5577,5 +5577,9 @@
   "tag_source": "manual",
   "tag_note": "PEAR: open 27B reasoning model trained by RL in simulation to emit end-effector poses itself (no harness, no learned skill); improvement in weights",
   "display_name": "PEAR"
+ },
+ "arxiv:2607.11119": {
+  "section": "taxonomy",
+  "topics": []
  }
 }
