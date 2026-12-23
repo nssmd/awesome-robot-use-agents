@@ -321,6 +321,7 @@ Back to [README](README.md).
 
 ### S2→S1 · agent calls a learned skill
 
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) <sub>2026-12-18 · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
 - [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) <sub>2026-12-02 · A1 T,C · A3 S2→S1 · A3g Skill · A5 ∅</sub>
 - [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) <sub>2026-12-01 · A1 C,S · A3 S2→S1 · A3g Program · A5 W</sub>
@@ -630,6 +631,7 @@ Back to [README](README.md).
 
 ### Skill · skills, subgoals, language to a VLA
 
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) <sub>2026-12-18 · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W · judged by hand</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
@@ -984,6 +986,7 @@ Back to [README](README.md).
 
 ### Motion · end-effector pose, waypoint, joint
 
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) <sub>2026-12-18 · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W · judged by hand</sub>
 - [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557) <sub>2026-12-01 · A1 T · A3 S2 · A3g Motion · A5 W · judged by hand</sub>
 - [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) <sub>2026-12-01 · A1 C · A3 S2 · A3g Program,Motion · A5 Har · judged by hand</sub>
 - [EmbodiedBrain: 3D Visual Harness for Embodied Agents](https://arxiv.org/abs/2611.39655) <sub>2026-11-29 · A1 C · A3 S2 · A3g Motion · A5 W</sub>
@@ -1291,6 +1294,7 @@ Back to [README](README.md).
 
 ### T · tool calls
 
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) <sub>2026-12-18 · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W · judged by hand</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
@@ -1812,6 +1816,7 @@ Back to [README](README.md).
 
 ### S · learned-skill (VLA) invocation
 
+- [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) <sub>2026-12-18 · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
 - [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290) <sub>2026-12-01 · A1 C,S · A3 S2→S1 · A3g Program · A5 W</sub>
 - [SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225) <sub>2026-12-01 · A1 C,S · A3 S2→S1 · A3g Skill,Program · A5 W</sub>
