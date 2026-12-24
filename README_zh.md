@@ -8,7 +8,7 @@
 
 </div>
 
-本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 608 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-05。
+本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 609 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-23。
 
 ## 目录
 
@@ -78,7 +78,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | A5 \ A3 | S2 | S2→S1 | S1→S2 | S2▷S1 | n/a | Σ |
 |---|---:|---:|---:|---:|---:|---:|
-| **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
+| **∅** | 140 | 70 | 5 | 1 | 2 | 218 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
 | **W** | 47 | 69 | 0 | 6 | 9 | 131 |
@@ -149,19 +149,20 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 ### 固定智能体（A5 = ∅）
 
-**仅智能体（A3 = S2）**, 39
+**仅智能体（A3 = S2）**, 40
 
 <table>
+<tr><td></td><td><b>StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents</b><br><sub>Ruotong Wang · 2026-12-22</sub><br>StreamingRUA 推导出 LLM 仍在作答时同一段运动还能满足哪些请求，其控制器使最终请求的可达时间比跟随最新指令延长 0.78 秒。<br><sub>[<a href="https://arxiv.org/abs/2612.37232">论文</a>] [<a href="https://github.com/mikamikasuki/StreamingRUA/tree/main/data">数据</a>] · A1 T · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.38632.webp" width="220"></td><td><b>Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision</b><br><sub>Zhuoran Li et al. · 2026-11-28</sub><br>CaTS 将一次人类 RGB-D 示范转化为本地运行的程序，其中各阶段的触觉监督器监测接触并触发阶段切换，在六个真实任务和二十个仿真任务上进行了测试。<br><sub>[<a href="https://arxiv.org/abs/2611.38632">论文</a>] [<a href="https://iairplane.github.io/tactile_agent_page/">主页</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.32813.webp" width="220"></td><td><b>Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</b><br><sub>Kaidi Zhang et al. · 2026-11-24</sub><br>Atomic Policy 由 VLM 和 PDDL 求解器规划一系列已学习的技能，harness 通过语言或视觉指点引导每个技能，并在进入下一阶段前检查其结果。<br><sub>[<a href="https://arxiv.org/abs/2611.32813">论文</a>] [<a href="https://aaronzkd.github.io/atomic-policy/">主页</a>] · A1 S · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.18298.webp" width="163"></td><td><b>Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation</b><br><sub>Zihao Lu et al. · 2026-11-13</sub><br>Objectives as Policies 让 VLM 为基于采样的 MPC 编写分阶段的代价程序，并在真实部署前依据数字孪生中的 rollout 加以修订，在四个桌面任务上进行了测试。<br><sub>[<a href="https://arxiv.org/abs/2611.18298">论文</a>] [<a href="https://github.com/ZihaoLu001/OaP">代码 ★2</a>] [<a href="https://zihaolu001.github.io/oap-project/">主页</a>] · A1 C,N · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.13251.webp" width="220"></td><td><b>Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols</b><br><sub>Rumi Loghmani et al. · 2026-11-09</sub><br>Curie's Jarvis 依据打印实验步骤的照片在 Franka Panda 上完成台面化学实验，通过读取标签区分容器，在两个实验套件流程上分别无人工干预地完成 5/5 和 4/5 次运行。<br><sub>[<a href="https://arxiv.org/abs/2611.13251">论文</a>] · A1 C · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.09030.webp" width="220"></td><td><b>A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics</b><br><sub>Kaiyuan Chen et al. · 2026-11-06</sub><br>一项涵盖 631 种实验配置和 28K 次仿真 rollout 的编码智能体改进机器人策略的对照研究发现，瓶颈通常在于把反馈转化为正确的代码修改。<br><sub>[<a href="https://arxiv.org/abs/2611.09030">论文</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.05058.webp" width="220"></td><td><b>Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action</b><br><sub>Yihang Liu et al. · 2026-11-03 · <i>CoRL 2026 Workshop</i></sub><br>语言模型基于以 RGB-D 落地的物体部件 3D 符号抽象进行推理，无需每一步都重新读取图像，并在每个动作后获得带度量残差的文本检查点。<br><sub>[<a href="https://arxiv.org/abs/2611.05058">论文</a>] [<a href="https://geometric-abstraction.github.io/">主页</a>] · A1 T,C · A3 S2 · A3g Program,Motion · A5 ∅</sub></td></tr>
 </table>
-<details><summary>展开其余 33 条</summary>
+<details><summary>展开其余 34 条</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.05058.webp" width="220"></td><td><b>Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action</b><br><sub>Yihang Liu et al. · 2026-11-03 · <i>CoRL 2026 Workshop</i></sub><br>语言模型基于以 RGB-D 落地的物体部件 3D 符号抽象进行推理，无需每一步都重新读取图像，并在每个动作后获得带度量残差的文本检查点。<br><sub>[<a href="https://arxiv.org/abs/2611.05058">论文</a>] [<a href="https://geometric-abstraction.github.io/">主页</a>] · A1 T,C · A3 S2 · A3g Program,Motion · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.04974.webp" width="220"></td><td><b>LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation</b><br><sub>Hong Je-Gal et al. · 2026-11-03 · <i>NeurIPS 2026</i></sub><br>ARPG 让 LLM 设计 RL 流程，逐步构建带局部检查的 MDP 并编写仿真器代码，使状态、动作、奖励和终止条件保持一致，在 Isaac Sim 中进行了评测。<br><sub>[<a href="https://arxiv.org/abs/2611.04974">论文</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.01560.webp" width="214"></td><td><b>Democratizing Robot-Use Agents: A Unified Harness with Open Models</b><br><sub>Jiarui Yuan et al. · 2026-11-01</sub><br>uni-robot-agent harness 让机器人使用智能体基于开放权重模型运行并支持进一步训练，未经修改的 Qwen3.8-Flash-Next 在 RoboDojo 上得分 31.39，高于 GPT-6 Astra-RoboProbe 的 28.97。<br><sub>[<a href="https://arxiv.org/abs/2611.01560">论文</a>] [<a href="https://github.com/Open-RUA/uni-robot-agent">代码 ★593</a>] [<a href="https://uni-robot-agent.com/">主页</a>] · A1 C · A3 S2 · A3g ? · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2610.31841.webp" width="220"></td><td><b>FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation</b><br><sub>Xiao Tan et al. · 2026-10-22</sub><br>FORCA 是一个编程智能体，读取相机图像和腕部力/力矩数据，编写用于接触探测和力响应运动的 Python 程序，并依据力记录加以修改，在五个真实机器人任务上进行了测试。<br><sub>[<a href="https://arxiv.org/abs/2610.31841">论文</a>] [<a href="https://tanoom.github.io/forca/">主页</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
@@ -381,7 +382,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| S2 · 仅智能体 | [312](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
+| S2 · 仅智能体 | [313](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) |
 | S2→S1 · 智能体调用学习到的技能 | [202](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · 按需调用智能体 | [9](TAXONOMY_INDEX_zh.md#s1s2--按需调用智能体) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · 智能体审查 / 引导策略 | [10](TAXONOMY_INDEX_zh.md#s2s1--智能体审查--引导策略) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
@@ -391,7 +392,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| Skill · 技能、子目标、给 VLA 的语言指令 | [227](TAXONOMY_INDEX_zh.md#skill--技能子目标给-vla-的语言指令) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| Skill · 技能、子目标、给 VLA 的语言指令 | [228](TAXONOMY_INDEX_zh.md#skill--技能子目标给-vla-的语言指令) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | Program · 代码与规约 | [121](TAXONOMY_INDEX_zh.md#program--代码与规约) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
 | Motion · 末端位姿、路径点、关节 | [49](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
 | ? · 原文没有说明一次决策给出什么 | [53](TAXONOMY_INDEX_zh.md#--原文没有说明一次决策给出什么) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
@@ -401,7 +402,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| T · 工具调用 | [235](TAXONOMY_INDEX_zh.md#t--工具调用) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| T · 工具调用 | [236](TAXONOMY_INDEX_zh.md#t--工具调用) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | C · 代码 / 程序 | [255](TAXONOMY_INDEX_zh.md#c--代码--程序) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · 原生软件栈（终端、ROS 2） | [22](TAXONOMY_INDEX_zh.md#n--原生软件栈终端ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
 | S · 调用学习到的技能（VLA） | [202](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |

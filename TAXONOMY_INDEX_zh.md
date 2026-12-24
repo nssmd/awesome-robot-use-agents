@@ -6,6 +6,7 @@
 
 ### S2 · 仅智能体
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · 人工判定</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · 人工判定</sub>
 - [On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077) <sub>2026-12-02 · A1 C · A3 S2 · A3g ? · A5 W</sub>
@@ -630,6 +631,7 @@
 
 ### Skill · 技能、子目标、给 VLA 的语言指令
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · 人工判定</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · 人工判定</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
@@ -1291,6 +1293,7 @@
 
 ### T · 工具调用
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · 人工判定</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · 人工判定</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>

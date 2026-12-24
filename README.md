@@ -8,7 +8,7 @@ English · <a href="README_zh.md">中文</a>
 
 </div>
 
-This list collects research on robot-use agents (RUAs): foundation-model agents that operate a robot through tool calls, programs and learned skills, and decide again after reading what the robot and its sensors return. It covers 608 papers and technical reports, 77 open-source projects, 38 open model checkpoints and 61 community demonstrations, organized by a five-axis taxonomy and by topic, together with leaderboard results and a format for reporting evaluations. Last updated 2026-12-05.
+This list collects research on robot-use agents (RUAs): foundation-model agents that operate a robot through tool calls, programs and learned skills, and decide again after reading what the robot and its sensors return. It covers 609 papers and technical reports, 77 open-source projects, 38 open model checkpoints and 61 community demonstrations, organized by a five-axis taxonomy and by topic, together with leaderboard results and a format for reporting evaluations. Last updated 2026-12-23.
 
 ## Contents
 
@@ -78,7 +78,7 @@ A3g labels, named after what consumes the agent's output (a system that mixes le
 
 | A5 \ A3 | S2 | S2→S1 | S1→S2 | S2▷S1 | n/a | Σ |
 |---|---:|---:|---:|---:|---:|---:|
-| **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
+| **∅** | 140 | 70 | 5 | 1 | 2 | 218 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
 | **W** | 47 | 69 | 0 | 6 | 9 | 131 |
@@ -149,19 +149,20 @@ Influential works picked from the whole list, grouped by design.
 
 ### Fixed Agent (A5 = ∅)
 
-**Agent only (A3 = S2)**, 39
+**Agent only (A3 = S2)**, 40
 
 <table>
+<tr><td></td><td><b>StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents</b><br><sub>Ruotong Wang · 2026-12-22</sub><br>StreamingRUA derives which requests one motion can still serve while the LLM is answering, and its controller keeps the final request reachable 0.78 s longer than following the latest command.<br><sub>[<a href="https://arxiv.org/abs/2612.37232">Paper</a>] [<a href="https://github.com/mikamikasuki/StreamingRUA/tree/main/data">Data</a>] · A1 T · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.38632.webp" width="220"></td><td><b>Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision</b><br><sub>Zhuoran Li et al. · 2026-11-28</sub><br>CaTS turns one human RGB-D demonstration into a locally run program with stage-specific tactile supervisors that watch contact and trigger stage changes, tested on six real and twenty simulated tasks.<br><sub>[<a href="https://arxiv.org/abs/2611.38632">Paper</a>] [<a href="https://iairplane.github.io/tactile_agent_page/">Project</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.32813.webp" width="220"></td><td><b>Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</b><br><sub>Kaidi Zhang et al. · 2026-11-24</sub><br>Atomic Policy has a VLM and a PDDL solver plan a sequence of learned skills, which a harness steers by language or visual pointing and checks before the next phase.<br><sub>[<a href="https://arxiv.org/abs/2611.32813">Paper</a>] [<a href="https://aaronzkd.github.io/atomic-policy/">Project</a>] · A1 S · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.18298.webp" width="163"></td><td><b>Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation</b><br><sub>Zihao Lu et al. · 2026-11-13</sub><br>Objectives as Policies has a VLM write a staged cost program for a sampling-based MPC and revise it from digital-twin rollouts before real deployment, tested on four tabletop tasks.<br><sub>[<a href="https://arxiv.org/abs/2611.18298">Paper</a>] [<a href="https://github.com/ZihaoLu001/OaP">Code ★2</a>] [<a href="https://zihaolu001.github.io/oap-project/">Project</a>] · A1 C,N · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.13251.webp" width="220"></td><td><b>Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols</b><br><sub>Rumi Loghmani et al. · 2026-11-09</sub><br>Curie's Jarvis runs bench chemistry on a Franka Panda from a photo of the printed protocol, reading container labels, and completed 5/5 and 4/5 runs of two kit protocols unaided.<br><sub>[<a href="https://arxiv.org/abs/2611.13251">Paper</a>] · A1 C · A3 S2 · A3g Skill · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.09030.webp" width="220"></td><td><b>A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics</b><br><sub>Kaiyuan Chen et al. · 2026-11-06</sub><br>A controlled study of coding agents improving robot policies across 631 configurations and 28K simulated rollouts finds the bottleneck is usually turning feedback into the right code change.<br><sub>[<a href="https://arxiv.org/abs/2611.09030">Paper</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.05058.webp" width="220"></td><td><b>Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action</b><br><sub>Yihang Liu et al. · 2026-11-03 · <i>CoRL 2026 Workshop</i></sub><br>A language model reasons over an RGB-D-grounded 3D symbolic abstraction of object parts instead of re-reading images each step, getting textual checkpoints with metric residuals after each action.<br><sub>[<a href="https://arxiv.org/abs/2611.05058">Paper</a>] [<a href="https://geometric-abstraction.github.io/">Project</a>] · A1 T,C · A3 S2 · A3g Program,Motion · A5 ∅</sub></td></tr>
 </table>
-<details><summary>Show 33 more</summary>
+<details><summary>Show 34 more</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.05058.webp" width="220"></td><td><b>Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action</b><br><sub>Yihang Liu et al. · 2026-11-03 · <i>CoRL 2026 Workshop</i></sub><br>A language model reasons over an RGB-D-grounded 3D symbolic abstraction of object parts instead of re-reading images each step, getting textual checkpoints with metric residuals after each action.<br><sub>[<a href="https://arxiv.org/abs/2611.05058">Paper</a>] [<a href="https://geometric-abstraction.github.io/">Project</a>] · A1 T,C · A3 S2 · A3g Program,Motion · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.04974.webp" width="220"></td><td><b>LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation</b><br><sub>Hong Je-Gal et al. · 2026-11-03 · <i>NeurIPS 2026</i></sub><br>ARPG has LLMs design RL pipelines, formulating the MDP step by step with local checks and writing simulator code so state, action, reward and termination agree, evaluated in Isaac Sim.<br><sub>[<a href="https://arxiv.org/abs/2611.04974">Paper</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.01560.webp" width="214"></td><td><b>Democratizing Robot-Use Agents: A Unified Harness with Open Models</b><br><sub>Jiarui Yuan et al. · 2026-11-01</sub><br>The uni-robot-agent harness runs robot-use agents on open-weight models and supports further training, and an unmodified Qwen3.8-Flash-Next scores 31.39 on RoboDojo against 28.97 for GPT-6 Astra-RoboProbe.<br><sub>[<a href="https://arxiv.org/abs/2611.01560">Paper</a>] [<a href="https://github.com/Open-RUA/uni-robot-agent">Code ★593</a>] [<a href="https://uni-robot-agent.com/">Project</a>] · A1 C · A3 S2 · A3g ? · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2610.31841.webp" width="220"></td><td><b>FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation</b><br><sub>Xiao Tan et al. · 2026-10-22</sub><br>FORCA, a coding agent, reads camera images and wrist force/torque data, writes Python for contact probing and force-responsive motion, and revises it from force logs, tested on five real-robot tasks.<br><sub>[<a href="https://arxiv.org/abs/2610.31841">Paper</a>] [<a href="https://tanoom.github.io/forca/">Project</a>] · A1 C · A3 S2 · A3g Program · A5 ∅</sub></td></tr>
@@ -381,7 +382,7 @@ Influential works picked from the whole list, grouped by design.
 
 | Label | Papers | Most recent |
 |---|--:|---|
-| S2 · agent only | [312](TAXONOMY_INDEX.md#s2--agent-only) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
+| S2 · agent only | [313](TAXONOMY_INDEX.md#s2--agent-only) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) |
 | S2→S1 · agent calls a learned skill | [202](TAXONOMY_INDEX.md#s2s1--agent-calls-a-learned-skill) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · agent on demand | [9](TAXONOMY_INDEX.md#s1s2--agent-on-demand) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · agent reviews / steers the policy | [10](TAXONOMY_INDEX.md#s2s1--agent-reviews--steers-the-policy) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
@@ -391,7 +392,7 @@ Influential works picked from the whole list, grouped by design.
 
 | Label | Papers | Most recent |
 |---|--:|---|
-| Skill · skills, subgoals, language to a VLA | [227](TAXONOMY_INDEX.md#skill--skills-subgoals-language-to-a-vla) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| Skill · skills, subgoals, language to a VLA | [228](TAXONOMY_INDEX.md#skill--skills-subgoals-language-to-a-vla) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | Program · code and specifications | [121](TAXONOMY_INDEX.md#program--code-and-specifications) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
 | Motion · end-effector pose, waypoint, joint | [49](TAXONOMY_INDEX.md#motion--end-effector-pose-waypoint-joint) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
 | ? · the source does not say what one decision commands | [53](TAXONOMY_INDEX.md#--the-source-does-not-say-what-one-decision-commands) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
@@ -401,7 +402,7 @@ Influential works picked from the whole list, grouped by design.
 
 | Label | Papers | Most recent |
 |---|--:|---|
-| T · tool calls | [235](TAXONOMY_INDEX.md#t--tool-calls) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| T · tool calls | [236](TAXONOMY_INDEX.md#t--tool-calls) | [StreamingRUA](https://arxiv.org/abs/2612.37232) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | C · code / programs | [255](TAXONOMY_INDEX.md#c--code--programs) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · native stack (terminal, ROS 2) | [22](TAXONOMY_INDEX.md#n--native-stack-terminal-ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
 | S · learned-skill (VLA) invocation | [202](TAXONOMY_INDEX.md#s--learned-skill-vla-invocation) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |

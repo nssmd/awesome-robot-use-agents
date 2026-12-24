@@ -1,5 +1,61 @@
 [
  {
+  "id": "arxiv:2612.37232",
+  "type": "paper",
+  "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+  "date": "2026-12-22",
+  "venue": null,
+  "arxiv": "2612.37232",
+  "authors": [
+   "Ruotong Wang"
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2612.37232",
+   "code": [
+    "https://github.com/mikamikasuki/StreamingRUA"
+   ],
+   "dataset": [
+    "https://github.com/mikamikasuki/StreamingRUA/tree/main/data"
+   ]
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Papers / Methods & Frameworks"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [],
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ],
+   "A3g": [
+    "Skill"
+   ]
+  },
+  "tag_source": "manual",
+  "topics": [],
+  "summary": "StreamingRUA derives which requests one motion can still serve while the LLM is answering, and its controller keeps the final request reachable 0.78 s longer than following the latest command.",
+  "summary_zh": "StreamingRUA 推导出 LLM 仍在作答时同一段运动还能满足哪些请求，其控制器使最终请求的可达时间比跟随最新指令延长 0.78 秒。",
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "taxonomy",
+  "a3g_source": "manual",
+  "a3g_note": "model names the requested target; an analytic reachability controller moves the arm"
+ },
+ {
   "id": "arxiv:2612.06252",
   "type": "paper",
   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",

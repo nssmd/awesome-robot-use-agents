@@ -6,6 +6,7 @@ Back to [README](README.md).
 
 ### S2 · agent only
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · judged by hand</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · judged by hand</sub>
 - [On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077) <sub>2026-12-02 · A1 C · A3 S2 · A3g ? · A5 W</sub>
@@ -630,6 +631,7 @@ Back to [README](README.md).
 
 ### Skill · skills, subgoals, language to a VLA
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · judged by hand</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
@@ -1291,6 +1293,7 @@ Back to [README](README.md).
 
 ### T · tool calls
 
+- [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232) <sub>2026-12-22 · A1 T · A3 S2 · A3g Skill · A5 ∅ · judged by hand</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · judged by hand</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
