@@ -1,5 +1,87 @@
 [
  {
+  "id": "arxiv:2612.31345",
+  "type": "paper",
+  "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+  "date": "2026-12-18",
+  "venue": null,
+  "arxiv": "2612.31345",
+  "authors": [
+   "Rui Li",
+   "Zexin He",
+   "Chengkai Jin",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2612.31345",
+   "project": [
+    "https://auro-rua.github.io/"
+   ],
+   "code": [
+    "https://github.com/ruili3/auro-rua"
+   ],
+   "weights": [
+    "https://huggingface.co/ruili3/AuroRUA-27B"
+   ]
+  },
+  "upstream": [
+   {
+    "list": "kairunwen",
+    "section": "Papers / Methods & Frameworks"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [
+   {
+    "repo": "ruili3/auro-rua",
+    "stars": 6,
+    "stars_text": "6",
+    "pushed_at": "2026-12-23",
+    "via": "api",
+    "last_push": "2026-12",
+    "fetched": "2026-12-24"
+   }
+  ],
+  "tags": {
+   "A1": [
+    "T",
+    "S"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2→S1"
+   ],
+   "A4": [
+    "H",
+    "D"
+   ],
+   "A5": [
+    "W"
+   ],
+   "A3g": [
+    "Skill",
+    "Motion"
+   ]
+  },
+  "tag_source": "manual",
+  "topics": [
+   "training"
+  ],
+  "summary": "AuroRUA post-trains an open 27B VLM into a tool-calling robot-use agent with reflective fine-tuning, which resumes failed episodes from the root-cause turn with an audit agent's reflection and learns from the recoveries, reaching 80.9% on all four LIBERO-PRO suites and transferring from single-arm simulation to real single-arm and bimanual robots.",
+  "summary_zh": "AuroRUA 用反思式微调把开源 27B VLM 训练成调用工具的机器人使用智能体：从失败的根因轮次带着审计智能体的反思重新探索，并从恢复成功的轨迹中学习，在 LIBERO-PRO 全部四个套件上达到 80.9%，并从单臂仿真训练迁移到真实单臂和双臂机器人。",
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "training",
+  "tag_note": "abstract: harness with a complementary perception and execution toolset, including a VLA tool; weights trained by SFT and reflection-guided self-training",
+  "a3g_source": "manual",
+  "a3g_note": "tool calls either instruct a VLA skill or give end-effector or grasp targets to motion primitives"
+ },
+ {
   "id": "arxiv:2612.06252",
   "type": "paper",
   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",

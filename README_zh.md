@@ -8,7 +8,7 @@
 
 </div>
 
-本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 608 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-05。
+本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 609 篇论文与技术报告、77 个开源项目、39 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-24。
 
 ## 目录
 
@@ -81,7 +81,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
-| **W** | 47 | 69 | 0 | 6 | 9 | 131 |
+| **W** | 47 | 70 | 0 | 6 | 9 | 132 |
 | **Co** | 1 | 8 | 0 | 0 | 0 | 9 |
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
@@ -313,9 +313,9 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 <tr><td><img src="assets/thumbs/2403.01823.webp" width="220"></td><td><b>RT-H: Action Hierarchies Using Language</b><br><sub>Suneel Belkhale et al. · 2024-03-04</sub><br>RT-H 在任务与动作之间插入“move arm forward”这类语言动作，使差异较大的任务能共享数据，人们也可以用语言纠正策略。<br><sub>[<a href="https://arxiv.org/abs/2403.01823">论文</a>] [<a href="https://rt-hierarchy.github.io">主页</a>] · A1 n/a · A3 n/a · A5 W</sub></td></tr>
 </table>
 
-另有 47 篇见[自我改进与 RSI](#自我改进与-rsi)。
+另有 55 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
 
-另有 54 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
+另有 47 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
 另有 18 篇见[基准](#基准)。
 
@@ -382,7 +382,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
 | S2 · 仅智能体 | [312](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
-| S2→S1 · 智能体调用学习到的技能 | [202](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
+| S2→S1 · 智能体调用学习到的技能 | [203](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [AuroRUA](https://arxiv.org/abs/2612.31345) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) |
 | S1→S2 · 按需调用智能体 | [9](TAXONOMY_INDEX_zh.md#s1s2--按需调用智能体) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · 智能体审查 / 引导策略 | [10](TAXONOMY_INDEX_zh.md#s2s1--智能体审查--引导策略) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
 | n/a | [74](TAXONOMY_INDEX_zh.md#na) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) |
@@ -391,9 +391,9 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| Skill · 技能、子目标、给 VLA 的语言指令 | [227](TAXONOMY_INDEX_zh.md#skill--技能子目标给-vla-的语言指令) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| Skill · 技能、子目标、给 VLA 的语言指令 | [228](TAXONOMY_INDEX_zh.md#skill--技能子目标给-vla-的语言指令) | [AuroRUA](https://arxiv.org/abs/2612.31345) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | Program · 代码与规约 | [121](TAXONOMY_INDEX_zh.md#program--代码与规约) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
-| Motion · 末端位姿、路径点、关节 | [49](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
+| Motion · 末端位姿、路径点、关节 | [50](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [AuroRUA](https://arxiv.org/abs/2612.31345) · [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) |
 | ? · 原文没有说明一次决策给出什么 | [53](TAXONOMY_INDEX_zh.md#--原文没有说明一次决策给出什么) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
 | n/a · 不是智能体控制设置 | [194](TAXONOMY_INDEX_zh.md#na--不是智能体控制设置) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) |
 
@@ -401,10 +401,10 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| T · 工具调用 | [235](TAXONOMY_INDEX_zh.md#t--工具调用) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| T · 工具调用 | [236](TAXONOMY_INDEX_zh.md#t--工具调用) | [AuroRUA](https://arxiv.org/abs/2612.31345) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | C · 代码 / 程序 | [255](TAXONOMY_INDEX_zh.md#c--代码--程序) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · 原生软件栈（终端、ROS 2） | [22](TAXONOMY_INDEX_zh.md#n--原生软件栈终端ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
-| S · 调用学习到的技能（VLA） | [202](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
+| S · 调用学习到的技能（VLA） | [203](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [AuroRUA](https://arxiv.org/abs/2612.31345) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | ? · 摘要中无法判断 | [20](TAXONOMY_INDEX_zh.md#--摘要中无法判断) | [HeMeR](https://arxiv.org/abs/2611.16487) · [BioMARS 2.0](https://arxiv.org/abs/2611.12139) · [Closing the Dynamics Gap through Self-Directed Robotic…](https://arxiv.org/abs/2611.02691) · [RetroNav](https://arxiv.org/abs/2610.35172) |
 | n/a · 不适用（综述、基准、数据集、仿真器、硬件、端到端策略） | [71](TAXONOMY_INDEX_zh.md#na--不适用综述基准数据集仿真器硬件端到端策略) | [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) · [ROAM-Bench](https://arxiv.org/abs/2611.33143) |
 
@@ -618,16 +618,17 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 ## 训练开放 RUA 模型
 
 <table>
+<tr><td><img src="assets/thumbs/2612.31345.webp" width="175"></td><td><b>AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</b><br><sub>Rui Li et al. · 2026-12-18</sub><br>AuroRUA 用反思式微调把开源 27B VLM 训练成调用工具的机器人使用智能体：从失败的根因轮次带着审计智能体的反思重新探索，并从恢复成功的轨迹中学习，在 LIBERO-PRO 全部四个套件上达到 80.9%，并从单臂仿真训练迁移到真实单臂和双臂机器人。<br><sub>[<a href="https://arxiv.org/abs/2612.31345">论文</a>] [<a href="https://github.com/ruili3/auro-rua">代码 ★6</a>] [<a href="https://auro-rua.github.io/">主页</a>] [<a href="https://huggingface.co/ruili3/AuroRUA-27B">权重</a>] · A1 T,S · A3 S2→S1 · A3g Skill,Motion · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.03729.webp" width="220"></td><td><b>ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation</b><br><sub>Lin Qian et al. · 2026-12-02</sub><br>ActiveMoMa 利用从 8B 移动操作学生模型自身失败状态执行候选重试所得的结果，教它判断何时重试、何时重新规划，在六个未见过的家庭任务上达到 72.4%。<br><sub>[<a href="https://arxiv.org/abs/2612.03729">论文</a>] [<a href="https://github.com/Gamma-Robot/ActiveMoMa">代码</a>] [<a href="https://activemoma.github.io/">主页</a>] [<a href="https://huggingface.co/GammaRobotics/ActiveMoMa">权重</a>] [<a href="https://huggingface.co/datasets/GammaRobotics/ActiveMoMa-Data">数据</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.03077.webp" width="162"></td><td><b>On-Policy Distillation for Compact VLM Planners in Physical Harnesses</b><br><sub>Junhong Li et al. · 2026-12-02</sub><br>在固定的物理 harness 中用 on-policy 蒸馏训练 4B VLM 规划器，由冻结的教师模型为其自身 rollout 提供标注，在 LIBERO-Pro 上达到 65.1%，比离线 SFT 高 7.75 个百分点。<br><sub>[<a href="https://arxiv.org/abs/2612.03077">论文</a>] [<a href="https://github.com/LilRodriguez/opd4phyAgent">代码</a>] · A1 C · A3 S2 · A3g ? · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.02557.webp" width="220"></td><td><b>Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</b><br><sub>Kehan Li et al. · 2026-12-01</sub><br>Neso 是一对直接输出末端执行器指令的开放权重机器人使用智能体（4B 和 27B），无需示范的 RL 在 LIBERO-Spatial 上将 Neso-27B 的成功率从 0.2% 提升到 70.6%。<br><sub>[<a href="https://arxiv.org/abs/2612.02557">论文</a>] [<a href="https://github.com/molinx-ai/Neso">代码 ★87</a>] [<a href="https://huggingface.co/collections/molinx-ai/neso">权重</a>] [<a href="https://huggingface.co/datasets/molinx-ai/Neso-18K">数据</a>] · A1 T · A3 S2 · A3g Motion · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.01225.webp" width="220"></td><td><b>SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation</b><br><sub>Zhifeng Rao et al. · 2026-12-01</sub><br>SCAR 将操作技能绑定到类型化接口和状态谓词上，并在代码策略的各阶段之间检查回执，使双臂 Cobot Magic 上的任务完成从 0/10 提升到 8/10。<br><sub>[<a href="https://arxiv.org/abs/2612.01225">论文</a>] · A1 C,S · A3 S2→S1 · A3g Skill,Program · A5 W</sub></td></tr>
 <tr><td></td><td><b>Cléo: From Robot-Use To Robot-Dev Agents</b><br><sub>2026-12-01</sub><br>机器人开发智能体 Cléo 在仿真中构建场景孪生，从 RL 或特权状态教师获取示范并对策略进行后训练，将真实机器人拾取成功率从 18.3% 提升到 88.3%。<br><sub>[<a href="https://cleo.blog/">主页</a>] · A1 C · A3 S2▷S1 · A5 W</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.40946.webp" width="220"></td><td><b>RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling</b><br><sub>Chi Zhang et al. · 2026-11-30</sub><br>RA-RT 允许规划器在执行过程中提交后续技能、等待新观测或响应中间报告，其 9B 规划器无需真实机器人微调即可迁移到四种真实机械臂配置。<br><sub>[<a href="https://arxiv.org/abs/2611.40946">论文</a>] [<a href="https://research.beingbeyond.com/ra-rt">主页</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 </table>
-<details><summary>展开其余 58 条</summary>
+<details><summary>展开其余 59 条</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.40946.webp" width="220"></td><td><b>RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling</b><br><sub>Chi Zhang et al. · 2026-11-30</sub><br>RA-RT 允许规划器在执行过程中提交后续技能、等待新观测或响应中间报告，其 9B 规划器无需真实机器人微调即可迁移到四种真实机械臂配置。<br><sub>[<a href="https://arxiv.org/abs/2611.40946">论文</a>] [<a href="https://research.beingbeyond.com/ra-rt">主页</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.39194.webp" width="220"></td><td><b>ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video</b><br><sub>Junli Ren et al. · 2026-11-29</sub><br>ATLAS 根据一段人类视频和一条提示生成编辑后的动作参考，交由冻结的人形机器人全身跟踪器执行，在线 RL 将真实环境中从地面拾取物体的成功率从 25% 提升到 63%。<br><sub>[<a href="https://arxiv.org/abs/2611.39194">论文</a>] [<a href="https://atlas-humanoid.github.io/">主页</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.39553.webp" width="220"></td><td><b>AWAM-0: Agentic World Action Model for Embodied Intelligence</b><br><sub>Ruiqi Song et al. · 2026-11-29</sub><br>AWAM-0 由两部分组成：智能体推理脑负责生成和修正意图，世界-动作脑据此同时预测未来状态和可执行动作，并把预测出的后果反馈给推理脑形成闭环。<br><sub>[<a href="https://arxiv.org/abs/2611.39553">论文</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.34750.webp" width="220"></td><td><b>SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator</b><br><sub>Xiang Li et al. · 2026-11-25</sub><br>SOLVE 让免训练的多模态 LLM 每次调用写出少量有序的 6-DoF 关键位姿交给运动规划器，在 RoboDojo 和 RoboLab 上分别达到 74.5% 和 84.5%，每回合平均成本 1.7 美元。<br><sub>[<a href="https://arxiv.org/abs/2611.34750">论文</a>] [<a href="https://serenos.github.io/solve-website/">主页</a>] · A1 T · A3 S2 · A3g Motion · A5 Ctx</sub></td></tr>
@@ -1049,17 +1050,18 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 |---|---|---|---|---|:-:|
 | OpenRUA (Claude Code, Claude Opus 5) | 87.0% | success rate (%) | LIBERO-PRO | I0 (native interface, no bespoke primitives or task-specific training) | [[11]](https://arxiv.org/abs/2610.02459) |
 | HexaShell (GPT-6 Astra) | 78.3% | success rate (%) | LIBERO-PRO | ≤I1 (no task-specific input) | [[5]](https://arxiv.org/abs/2610.23479) |
-| CaPtain-4B (open weights) | 78.5% | success rate (%) | LIBERO-PRO | n/d | [[12]](https://arxiv.org/abs/2610.40799) |
-| PyRUA-Lean Coder v0.1-4B (open weights) | 18.8% → 44.1% | success rate (%) | unseen LIBERO-PRO task instances | I2 (GRPO on 45 LIBERO-PRO instances) | [[13]](https://arxiv.org/abs/2610.01939) |
-| ASPIRE (Claude Opus 5.5) | 99% | average success (%) | all 80 LIBERO-Pro tasks | n/d | [[14]](https://arxiv.org/abs/2607.00272) |
-| REA | 95.9% | success rate (%) | 3,000 episodes over 60 LIBERO-Pro tasks | n/d | [[15]](https://arxiv.org/abs/2610.42053) |
-| RegHarness (single low-cost model) | 87.8% (158/180) | success rate (%) | paired LIBERO-PRO trials | n/d | [[16]](https://arxiv.org/abs/2611.33739) |
-| CaAP | 53.9% | average zero-shot success (%) | LIBERO-PRO | ≤I1 (zero-shot) | [[17]](https://arxiv.org/abs/2611.40563) |
-| MotorMind | 66.7% / 53.8% | success rate (%): base suites / perturbations | LIBERO-PRO | ≤I1 (no task-specific policy training) | [[18]](https://arxiv.org/abs/2609.38078) |
-| AgenticRoboRL 9B planner | 18.1% → 71.0% | success rate (%) | LIBERO-PRO, no external memory | n/d | [[19]](https://arxiv.org/abs/2610.28589) |
-| Robo-MOPD 9B planner | 72.9% | success rate (%) | LIBERO-PRO | n/d | [[20]](https://arxiv.org/abs/2611.30997) |
+| AuroRUA-27B (open weights) | 80.9% | success rate (%) | LIBERO-PRO, all four suites | n/d | [[12]](https://arxiv.org/abs/2612.31345) |
+| CaPtain-4B (open weights) | 78.5% | success rate (%) | LIBERO-PRO | n/d | [[13]](https://arxiv.org/abs/2610.40799) |
+| PyRUA-Lean Coder v0.1-4B (open weights) | 18.8% → 44.1% | success rate (%) | unseen LIBERO-PRO task instances | I2 (GRPO on 45 LIBERO-PRO instances) | [[14]](https://arxiv.org/abs/2610.01939) |
+| ASPIRE (Claude Opus 5.5) | 99% | average success (%) | all 80 LIBERO-Pro tasks | n/d | [[15]](https://arxiv.org/abs/2607.00272) |
+| REA | 95.9% | success rate (%) | 3,000 episodes over 60 LIBERO-Pro tasks | n/d | [[16]](https://arxiv.org/abs/2610.42053) |
+| RegHarness (single low-cost model) | 87.8% (158/180) | success rate (%) | paired LIBERO-PRO trials | n/d | [[17]](https://arxiv.org/abs/2611.33739) |
+| CaAP | 53.9% | average zero-shot success (%) | LIBERO-PRO | ≤I1 (zero-shot) | [[18]](https://arxiv.org/abs/2611.40563) |
+| MotorMind | 66.7% / 53.8% | success rate (%): base suites / perturbations | LIBERO-PRO | ≤I1 (no task-specific policy training) | [[19]](https://arxiv.org/abs/2609.38078) |
+| AgenticRoboRL 9B planner | 18.1% → 71.0% | success rate (%) | LIBERO-PRO, no external memory | n/d | [[20]](https://arxiv.org/abs/2610.28589) |
+| Robo-MOPD 9B planner | 72.9% | success rate (%) | LIBERO-PRO | n/d | [[21]](https://arxiv.org/abs/2611.30997) |
 
-### RoboTwin 2.0：官方榜单（策略参考） [21]
+### RoboTwin 2.0：官方榜单（策略参考） [22]
 
 | 排名 | 策略 | 机构 | 成功率，clean（%） | 成功率，randomized（%） |
 |--:|---|---|--:|--:|
@@ -1072,11 +1074,11 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | 系统 | 结果 | 指标 | 评测子集 | 信息等级 | 文献 |
 |---|---|---|---|---|:-:|
 | HexaShell (GPT-6 Astra) | 82.2% | success rate (%) | RoboTwin 2.0 | ≤I1 (no task-specific input) | [[5]](https://arxiv.org/abs/2610.23479) |
-| Boundary-Aware Policy Learning | 98.4% | success rate (%) | randomized RoboTwin 2.0 scenes | n/d | [[22]](https://arxiv.org/abs/2611.32238) |
-| RoboScript (World In-Context Learning) | 83.4% | mean success (%), clean + randomized | all 50 RoboTwin 2.0 tasks | I2 (one demonstration per task, no gradient updates) | [[23]](https://arxiv.org/abs/2611.12885) |
+| Boundary-Aware Policy Learning | 98.4% | success rate (%) | randomized RoboTwin 2.0 scenes | n/d | [[23]](https://arxiv.org/abs/2611.32238) |
+| RoboScript (World In-Context Learning) | 83.4% | mean success (%), clean + randomized | all 50 RoboTwin 2.0 tasks | I2 (one demonstration per task, no gradient updates) | [[24]](https://arxiv.org/abs/2611.12885) |
 | KARD (GPT-6 Astra) | 95.0% | average success (%) | 10 RoboTwin 2.0 tasks, no demonstrations | n/d | [[9]](https://arxiv.org/abs/2612.01893) |
-| Harness VLA | 58.4% | success rate (%) | RoboTwin clean-to-randomized (C2R) | n/d | [[24]](https://arxiv.org/abs/2607.08448) |
-| TinyAstral 4B student | 62.8% | success rate (%) | RoboTwin | n/d | [[25]](https://arxiv.org/abs/2610.41216) |
+| Harness VLA | 58.4% | success rate (%) | RoboTwin clean-to-randomized (C2R) | n/d | [[25]](https://arxiv.org/abs/2607.08448) |
+| TinyAstral 4B student | 62.8% | success rate (%) | RoboTwin | n/d | [[26]](https://arxiv.org/abs/2610.41216) |
 
 ### RoboCasa365：论文报告结果
 
@@ -1084,11 +1086,11 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 |---|---|---|---|---|:-:|
 | HexaShell (GPT-6 Astra) | 59.3% | success rate (%) | RoboCasa365 | ≤I1 (no task-specific input) | [[5]](https://arxiv.org/abs/2610.23479) |
 | Auriga (frozen harness) | 73.2% | success rate (%) | RoboCasa365 | n/d | [[2]](https://arxiv.org/abs/2611.01112) |
-| EmbodiedRSI | 77.0% / 71.3% | success rate (%): overall / Composite-Unseen | RoboCasa365 | n/d | [[26]](https://arxiv.org/abs/2610.10498) |
-| InteractVLA (with RSI) | 89.4% | success rate (%) | RoboCasa365 | n/d | [[27]](https://arxiv.org/abs/2611.22584) |
-| GPT-6 Astra + frozen Xiaomi-Robotics-1 | 57.5% → 70.5% | success rate (%) | 200 RoboCasa365 scenes | n/d | [[28]](https://arxiv.org/abs/2611.30550) |
-| Distilled standalone policy (no harness at inference) | 62.2% | success rate (%) | RoboCasa365, official protocol | n/d | [[29]](https://arxiv.org/abs/2609.39304) |
-| Robo-MOPD 9B planner | 44.8% | success rate (%) | RoboCasa365 | n/d | [[20]](https://arxiv.org/abs/2611.30997) |
+| EmbodiedRSI | 77.0% / 71.3% | success rate (%): overall / Composite-Unseen | RoboCasa365 | n/d | [[27]](https://arxiv.org/abs/2610.10498) |
+| InteractVLA (with RSI) | 89.4% | success rate (%) | RoboCasa365 | n/d | [[28]](https://arxiv.org/abs/2611.22584) |
+| GPT-6 Astra + frozen Xiaomi-Robotics-1 | 57.5% → 70.5% | success rate (%) | 200 RoboCasa365 scenes | n/d | [[29]](https://arxiv.org/abs/2611.30550) |
+| Distilled standalone policy (no harness at inference) | 62.2% | success rate (%) | RoboCasa365, official protocol | n/d | [[30]](https://arxiv.org/abs/2609.39304) |
+| Robo-MOPD 9B planner | 44.8% | success rate (%) | RoboCasa365 | n/d | [[21]](https://arxiv.org/abs/2611.30997) |
 
 #### 参考文献
 
@@ -1103,24 +1105,25 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 9. KnowinAgent-for-RoboDojo Technical Report. arXiv:2612.01893. <https://arxiv.org/abs/2612.01893>
 10. EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence. arXiv:2610.18867. <https://arxiv.org/abs/2610.18867>
 11. OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies. arXiv:2610.02459. <https://arxiv.org/abs/2610.02459>
-12. CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic. arXiv:2610.40799. <https://arxiv.org/abs/2610.40799>
-13. Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens. arXiv:2610.01939. <https://arxiv.org/abs/2610.01939>
-14. ASPIRE: Agentic /Skills Discovery for Robotics. arXiv:2607.00272. <https://arxiv.org/abs/2607.00272>
-15. REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control. arXiv:2610.42053. <https://arxiv.org/abs/2610.42053>
-16. RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills. arXiv:2611.33739. <https://arxiv.org/abs/2611.33739>
-17. CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation. arXiv:2611.40563. <https://arxiv.org/abs/2611.40563>
-18. MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation. arXiv:2609.38078. <https://arxiv.org/abs/2609.38078>
-19. AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics. arXiv:2610.28589. <https://arxiv.org/abs/2610.28589>
-20. Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation. arXiv:2611.30997. <https://arxiv.org/abs/2611.30997>
-21. RoboTwin 2.0 官方榜单，policy reference rows。<https://robotwin-platform.github.io/leaderboard>，访问日期 2026-12-03。
-22. Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation. arXiv:2611.32238. <https://arxiv.org/abs/2611.32238>
-23. World In-Context Learning for Agentic Robot Manipulation. arXiv:2611.12885. <https://arxiv.org/abs/2611.12885>
-24. Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. arXiv:2607.08448. <https://arxiv.org/abs/2607.08448>
-25. TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents. arXiv:2610.41216. <https://arxiv.org/abs/2610.41216>
-26. EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution. arXiv:2610.10498. <https://arxiv.org/abs/2610.10498>
-27. InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation. arXiv:2611.22584. <https://arxiv.org/abs/2611.22584>
-28. Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero. arXiv:2611.30550. <https://arxiv.org/abs/2611.30550>
-29. Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents. arXiv:2609.39304. <https://arxiv.org/abs/2609.39304>
+12. AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning. arXiv:2612.31345. <https://arxiv.org/abs/2612.31345>
+13. CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic. arXiv:2610.40799. <https://arxiv.org/abs/2610.40799>
+14. Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens. arXiv:2610.01939. <https://arxiv.org/abs/2610.01939>
+15. ASPIRE: Agentic /Skills Discovery for Robotics. arXiv:2607.00272. <https://arxiv.org/abs/2607.00272>
+16. REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control. arXiv:2610.42053. <https://arxiv.org/abs/2610.42053>
+17. RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills. arXiv:2611.33739. <https://arxiv.org/abs/2611.33739>
+18. CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation. arXiv:2611.40563. <https://arxiv.org/abs/2611.40563>
+19. MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation. arXiv:2609.38078. <https://arxiv.org/abs/2609.38078>
+20. AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics. arXiv:2610.28589. <https://arxiv.org/abs/2610.28589>
+21. Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation. arXiv:2611.30997. <https://arxiv.org/abs/2611.30997>
+22. RoboTwin 2.0 官方榜单，policy reference rows。<https://robotwin-platform.github.io/leaderboard>，访问日期 2026-12-03。
+23. Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation. arXiv:2611.32238. <https://arxiv.org/abs/2611.32238>
+24. World In-Context Learning for Agentic Robot Manipulation. arXiv:2611.12885. <https://arxiv.org/abs/2611.12885>
+25. Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents. arXiv:2607.08448. <https://arxiv.org/abs/2607.08448>
+26. TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents. arXiv:2610.41216. <https://arxiv.org/abs/2610.41216>
+27. EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution. arXiv:2610.10498. <https://arxiv.org/abs/2610.10498>
+28. InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation. arXiv:2611.22584. <https://arxiv.org/abs/2611.22584>
+29. Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero. arXiv:2611.30550. <https://arxiv.org/abs/2611.30550>
+30. Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents. arXiv:2609.39304. <https://arxiv.org/abs/2609.39304>
 
 ## 如何报告结果
 
@@ -1152,6 +1155,7 @@ Cost & latency:    <$ or tokens per success>, <wall-clock per episode>
 
 | 权重 | 所属工作 | 日期 | 链接 |
 |---|---|---|---|
+| [`ruili3/AuroRUA-27B`](https://huggingface.co/ruili3/AuroRUA-27B) | AuroRUA | 2026-12-18 | [<a href="https://arxiv.org/abs/2612.31345">论文</a>] [<a href="https://github.com/ruili3/auro-rua">代码 ★6</a>] [<a href="https://auro-rua.github.io/">主页</a>] [<a href="https://huggingface.co/ruili3/AuroRUA-27B">权重</a>] |
 | [`GammaRobotics/ActiveMoMa`](https://huggingface.co/GammaRobotics/ActiveMoMa) | ActiveMoMa | 2026-12-02 | [<a href="https://arxiv.org/abs/2612.03729">论文</a>] [<a href="https://github.com/Gamma-Robot/ActiveMoMa">代码</a>] [<a href="https://activemoma.github.io/">主页</a>] [<a href="https://huggingface.co/GammaRobotics/ActiveMoMa">权重</a>] [<a href="https://huggingface.co/datasets/GammaRobotics/ActiveMoMa-Data">数据</a>] |
 | [`collections/molinx-ai/neso`](https://huggingface.co/collections/molinx-ai/neso) | Neso | 2026-12-01 | [<a href="https://arxiv.org/abs/2612.02557">论文</a>] [<a href="https://github.com/molinx-ai/Neso">代码 ★87</a>] [<a href="https://huggingface.co/collections/molinx-ai/neso">权重</a>] [<a href="https://huggingface.co/datasets/molinx-ai/Neso-18K">数据</a>] |
 | [`FudanCVL/RoboEscape`](https://huggingface.co/FudanCVL/RoboEscape) | RoboEscape | 2026-12-01 | [<a href="https://arxiv.org/abs/2612.02012">论文</a>] [<a href="https://github.com/FudanCVL/RoboEscape">代码 ★28</a>] [<a href="https://fudancvl.github.io/robotics/roboescape/">主页</a>] [<a href="https://huggingface.co/FudanCVL/RoboEscape">权重</a>] |

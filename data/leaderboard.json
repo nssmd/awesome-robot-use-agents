@@ -279,6 +279,17 @@
      "quote": "With GPT-6-Astra and no task-specific input, HexaShell reaches success rates of 69.9% on RoboDojo, 59.3% on RoboCasa365, 78.3% on LIBERO-PRO and 82.2% on RoboTwin 2.0."
     },
     {
+     "system": "AuroRUA-27B (open weights)",
+     "score": "80.9%",
+     "metric": "success rate (%)",
+     "subset": "LIBERO-PRO, all four suites",
+     "info_level": "n/d",
+     "source_label": "arXiv:2612.31345",
+     "source_type": "paper",
+     "source_url": "https://arxiv.org/abs/2612.31345",
+     "quote": "Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods."
+    },
+    {
      "system": "CaPtain-4B (open weights)",
      "score": "78.5%",
      "metric": "success rate (%)",
