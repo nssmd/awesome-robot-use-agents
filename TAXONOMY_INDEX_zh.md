@@ -6,6 +6,7 @@
 
 ### S2 · 仅智能体
 
+- [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532) <sub>2026-12-24 · A1 T · A3 S2 · A3g Motion · A5 ∅ · 人工判定</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · 人工判定</sub>
 - [On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077) <sub>2026-12-02 · A1 C · A3 S2 · A3g ? · A5 W</sub>
@@ -984,6 +985,7 @@
 
 ### Motion · 末端位姿、路径点、关节
 
+- [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532) <sub>2026-12-24 · A1 T · A3 S2 · A3g Motion · A5 ∅ · 人工判定</sub>
 - [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557) <sub>2026-12-01 · A1 T · A3 S2 · A3g Motion · A5 W · 人工判定</sub>
 - [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) <sub>2026-12-01 · A1 C · A3 S2 · A3g Program,Motion · A5 Har · 人工判定</sub>
 - [EmbodiedBrain: 3D Visual Harness for Embodied Agents](https://arxiv.org/abs/2611.39655) <sub>2026-11-29 · A1 C · A3 S2 · A3g Motion · A5 W</sub>
@@ -1291,6 +1293,7 @@
 
 ### T · 工具调用
 
+- [WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?](https://arxiv.org/abs/2612.40532) <sub>2026-12-24 · A1 T · A3 S2 · A3g Motion · A5 ∅ · 人工判定</sub>
 - [ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation](https://arxiv.org/abs/2612.03729) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 W</sub>
 - [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276) <sub>2026-12-02 · A1 T · A3 S2 · A3g Skill · A5 Ctx · 人工判定</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>

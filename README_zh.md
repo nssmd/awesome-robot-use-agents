@@ -8,7 +8,7 @@
 
 </div>
 
-本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 608 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-05。
+本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 609 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-25。
 
 ## 目录
 
@@ -78,7 +78,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | A5 \ A3 | S2 | S2→S1 | S1→S2 | S2▷S1 | n/a | Σ |
 |---|---:|---:|---:|---:|---:|---:|
-| **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
+| **∅** | 140 | 70 | 5 | 1 | 2 | 218 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
 | **W** | 47 | 69 | 0 | 6 | 9 | 131 |
@@ -381,7 +381,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| S2 · 仅智能体 | [312](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
+| S2 · 仅智能体 | [313](TAXONOMY_INDEX_zh.md#s2--仅智能体) | [WEDex](https://arxiv.org/abs/2612.40532) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) |
 | S2→S1 · 智能体调用学习到的技能 | [202](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · 按需调用智能体 | [9](TAXONOMY_INDEX_zh.md#s1s2--按需调用智能体) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · 智能体审查 / 引导策略 | [10](TAXONOMY_INDEX_zh.md#s2s1--智能体审查--引导策略) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
@@ -393,7 +393,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 |---|--:|---|
 | Skill · 技能、子目标、给 VLA 的语言指令 | [227](TAXONOMY_INDEX_zh.md#skill--技能子目标给-vla-的语言指令) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | Program · 代码与规约 | [121](TAXONOMY_INDEX_zh.md#program--代码与规约) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
-| Motion · 末端位姿、路径点、关节 | [49](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
+| Motion · 末端位姿、路径点、关节 | [50](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [WEDex](https://arxiv.org/abs/2612.40532) · [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) |
 | ? · 原文没有说明一次决策给出什么 | [53](TAXONOMY_INDEX_zh.md#--原文没有说明一次决策给出什么) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
 | n/a · 不是智能体控制设置 | [194](TAXONOMY_INDEX_zh.md#na--不是智能体控制设置) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) |
 
@@ -401,7 +401,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
-| T · 工具调用 | [235](TAXONOMY_INDEX_zh.md#t--工具调用) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
+| T · 工具调用 | [236](TAXONOMY_INDEX_zh.md#t--工具调用) | [WEDex](https://arxiv.org/abs/2612.40532) · [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) |
 | C · 代码 / 程序 | [255](TAXONOMY_INDEX_zh.md#c--代码--程序) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · 原生软件栈（终端、ROS 2） | [22](TAXONOMY_INDEX_zh.md#n--原生软件栈终端ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
 | S · 调用学习到的技能（VLA） | [202](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
@@ -862,6 +862,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 <p align="center"><img src="assets/benchmarks.svg" alt="各时段发布的基准数量，以及同时带有其他主题标签的基准（气泡图）" width="900"></p>
 
 <table>
+<tr><td></td><td><b>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?</b><br><sub>WorldEngine AI Inc. et al. · 2026-12-24</sub><br>WEDex 让七个 GPT、Claude 和 Gemini 模型通过同一套工具调用 harness 控制带两只五指灵巧手的真实双臂机器人，在 33 个任务、4,305 次人工评判的试验中，最好的模型成功率为 45.2%。<br><sub>[<a href="https://arxiv.org/abs/2612.40532">论文</a>] [<a href="https://github.com/worldEngineDev/WEDex-Harness">代码 ★4</a>] [<a href="https://worldengine.ai/wedex/">主页</a>] · A1 T · A3 S2 · A3g Motion · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.02930.webp" width="220"></td><td><b>What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment</b><br><sub>Sajjad Pakdamansavoji · 2026-12-02</sub><br>用 21 个开放权重模型（0.6B 到 32B）重跑一个 code-as-policy 基准的审计发现许多失败是静默的，且当只能使用真实传感器数据时成功率从 26.5% 降至 2.8%。<br><sub>[<a href="https://arxiv.org/abs/2612.02930">论文</a>] [<a href="https://github.com/forall-labs/OpenCaP">代码</a>] [<a href="https://forall-labs.github.io/OpenCaP/">主页</a>] [<a href="https://huggingface.co/datasets/savoji/OpenCaP">数据</a>] · A1 T,C · A3 S2 · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.02012.webp" width="220"></td><td><b>RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents</b><br><sub>Kaining Ying et al. · 2026-12-01</sub><br>RoboEscape 借助符号规划和 Isaac Sim 用可复用机关生成经过验证的密室逃脱关卡，11 个模型中最好的一个能逃出 60% 的单房间关卡和 18.8% 的多房间关卡。<br><sub>[<a href="https://arxiv.org/abs/2612.02012">论文</a>] [<a href="https://github.com/FudanCVL/RoboEscape">代码 ★28</a>] [<a href="https://fudancvl.github.io/robotics/roboescape/">主页</a>] [<a href="https://huggingface.co/FudanCVL/RoboEscape">权重</a>]</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.00957.webp" width="220"></td><td><b>RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?</b><br><sub>Bingxuan Li et al. · 2026-12-01</sub><br>RoboSimReady 检验编码智能体能否把房间视频、物体参考或机器人示范转化为机器人可用的仿真资产，六个智能体中最好的得分为 43/100。<br><sub>[<a href="https://arxiv.org/abs/2612.00957">论文</a>] [<a href="https://github.com/RoboSimReady/code">代码 ★2</a>] [<a href="https://robosimready.github.io/">主页</a>] [<a href="https://huggingface.co/datasets/RoboSimReady/benchmark">数据</a>] · A1 C · A3 S2 · A5 ∅</sub></td></tr>
@@ -869,11 +870,11 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 <tr><td><img src="assets/thumbs/2611.37041.webp" width="220"></td><td><b>RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies</b><br><sub>Shilin Ma et al. · 2026-11-27</sub><br>RoboMite 包含 17 个多轮操作任务套件，后续任务依赖先前任务揭示或改变的信息，为 Code-as-Policy 智能体提供特权物体位姿可使完整序列成功率提高 21.1 个百分点。<br><sub>[<a href="https://arxiv.org/abs/2611.37041">论文</a>] · A1 T,C,S · A3 S2→S1 · A5 Ctx</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.36670.webp" width="156"></td><td><b>LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?</b><br><sub>Yuxiang Xie et al. · 2026-11-26</sub><br>LEAF 在统一的 MCP 接口下提供 40 个操作任务，其中隐藏的陷阱无法靠重复最初策略解决，结果显示前沿智能体主要败在诊断失败原因上。<br><sub>[<a href="https://arxiv.org/abs/2611.36670">论文</a>] [<a href="https://peter-cuhk.github.io/LEAF/">主页</a>] [<a href="https://huggingface.co/datasets/COCOMatrix/LEAF-Bench">数据</a>] · A1 T,C,S · A3 S2→S1 · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.34849.webp" width="220"></td><td><b>Real2SimLab: A Unified Platform for Real-to-Simulation Transfer</b><br><sub>Yongchang Zhang et al. · 2026-11-25</sub><br>Real2SimLab 运行各方法生成的程序，并用各基准自己的评分器为生成的仿真打分，覆盖 6 个基准上的 47 个编码智能体和 5 个其他方法。<br><sub>[<a href="https://arxiv.org/abs/2611.34849">论文</a>] [<a href="https://github.com/Real2SimHub/Real2SimLab">代码 ★46</a>] [<a href="https://real2simhub.github.io/Real2SimLab/">主页</a>] · A1 C · A3 S2 · A5 ∅</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.34538.webp" width="220"></td><td><b>Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation</b><br><sub>Yanran Jiang et al. · 2026-11-25</sub><br>DTU-Bench 在 40 个 LIBERO 任务修订中于执行途中更改指令，13 种 VLA 配置在原始任务上的平均成功率为 95.8%，但在执行中更换目标物体时仅为 1.6%。<br><sub>[<a href="https://arxiv.org/abs/2611.34538">论文</a>] [<a href="https://dtu-bench.github.io/">主页</a>] · A1 S · A3 S2→S1 · A5 ∅</sub></td></tr>
 </table>
-<details><summary>展开其余 128 条</summary>
+<details><summary>展开其余 129 条</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.34538.webp" width="220"></td><td><b>Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation</b><br><sub>Yanran Jiang et al. · 2026-11-25</sub><br>DTU-Bench 在 40 个 LIBERO 任务修订中于执行途中更改指令，13 种 VLA 配置在原始任务上的平均成功率为 95.8%，但在执行中更换目标物体时仅为 1.6%。<br><sub>[<a href="https://arxiv.org/abs/2611.34538">论文</a>] [<a href="https://dtu-bench.github.io/">主页</a>] · A1 S · A3 S2→S1 · A5 ∅</sub></td></tr>
 <tr><td></td><td><b>AA-Robotics-Sim v0.1</b><br><sub>2026-11-25</sub><br>AA-Robotics-Sim v0.1 让编码智能体 harness 中的 LLM 在十个任务上控制仿真的 Unitree G1 人形机器人，五次练习后只能把笔记、记忆和代码带入留出场景。<br><sub>[<a href="https://artificialanalysis.ai/articles/aa-robotics-sim">主页</a>] · A1 C · A3 S2 · A3g Program · A5 Ctx</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.33390.webp" width="220"></td><td><b>RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints</b><br><sub>Qineng Wang et al. · 2026-11-24</sub><br>RoboARC 提供 90 个 MuJoCo 物理谜题，涵盖六类空间约束，Codex 中的 GPT-6 Astra 在拥有特权仿真状态时能解决 86%，仅凭相机和本体感知且只有一次尝试时解决 43%。<br><sub>[<a href="https://arxiv.org/abs/2611.33390">论文</a>] [<a href="https://github.com/mll-lab-nu/RoboARC">代码 ★6</a>] [<a href="https://roboarc.embodied-first-exam.ai">主页</a>] [<a href="https://huggingface.co/datasets/RoboARC/RoboARC-runs">数据</a>] · A1 C,S · A3 S2→S1 · A5 ∅</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.33143.webp" width="220"></td><td><b>ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification</b><br><sub>Xingjian Ran et al. · 2026-11-24</sub><br>ROAM-Bench 包含 27 个室内场景中的 250 个经过验证的任务，智能体需在运动和碰撞约束下探索与行动，基于仿真状态的独立检查同时评判结果和任务要求的完成情况。<br><sub>[<a href="https://arxiv.org/abs/2611.33143">论文</a>] [<a href="https://github.com/rxjfighting/ROAM-Bench">代码 ★22</a>] [<a href="https://rxjfighting.github.io/ROAM-Bench/">主页</a>] [<a href="https://huggingface.co/datasets/xjran/ROAM-Bench-scenes">数据</a>]</sub></td></tr>

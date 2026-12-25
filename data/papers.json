@@ -1,5 +1,80 @@
 [
  {
+  "id": "arxiv:2612.40532",
+  "type": "paper",
+  "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+  "date": "2026-12-24",
+  "venue": null,
+  "arxiv": "2612.40532",
+  "authors": [
+   "WorldEngine AI Inc.",
+   "Boqian Li",
+   "Changhao Song",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2612.40532",
+   "project": [
+    "https://worldengine.ai/wedex/"
+   ],
+   "code": [
+    "https://github.com/worldEngineDev/WEDex-Harness"
+   ]
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Benchmarks"
+   }
+  ],
+  "kind_hints": [
+   "benchmark"
+  ],
+  "github": [
+   {
+    "repo": "worldEngineDev/WEDex-Harness",
+    "stars": 4,
+    "stars_text": "4",
+    "pushed_at": "2026-12-22",
+    "via": "api",
+    "last_push": "2026-12",
+    "fetched": "2026-12-25"
+   }
+  ],
+  "tags": {
+   "A1": [
+    "T"
+   ],
+   "A2": [
+    "I",
+    "P",
+    "G"
+   ],
+   "A3": [
+    "S2"
+   ],
+   "A4": [],
+   "A5": [
+    "∅"
+   ],
+   "A3g": [
+    "Motion"
+   ]
+  },
+  "tag_source": "manual",
+  "topics": [
+   "benchmark"
+  ],
+  "summary": "WEDex has seven GPT, Claude and Gemini models control a real bimanual robot with two five-fingered hands through one shared tool-calling harness, and across 33 tasks and 4,305 human-judged trials the best model succeeds in 45.2% of its trials.",
+  "summary_zh": "WEDex 让七个 GPT、Claude 和 Gemini 模型通过同一套工具调用 harness 控制带两只五指灵巧手的真实双臂机器人，在 33 个任务、4,305 次人工评判的试验中，最好的模型成功率为 45.2%。",
+  "stresses": "real-world bimanual control with two five-fingered hands by frontier models through one shared harness",
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "benchmarks",
+  "tag_note": "one harness for all models; each decision sees three camera images and a text state report and answers with tool calls",
+  "a3g_source": "manual",
+  "a3g_note": "tool calls locate points, move the arms and shape the hands"
+ },
+ {
   "id": "arxiv:2612.06252",
   "type": "paper",
   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
